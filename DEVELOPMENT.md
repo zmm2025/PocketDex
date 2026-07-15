@@ -15,20 +15,23 @@ Internal notes for building, deploying, and configuring [PocketDex](https://pock
     npm install
     ```
 
-2.  **Download Assets + Card Data**
+2.  **Synchronize Assets + Card Data**
 
-    Data and assets are retrieved from [Serebii.net](https://www.serebii.net/tcgpocket/). Run with no args for a full sync, or pass flags after `--` so npm forwards them to the script:
+    Card details and images come from Limitless, rarity and pack data from `pokemon-tcg-pocket-database`, and pack images from Bulbagarden Archives. See [docs/ASSET_SOURCES.md](docs/ASSET_SOURCES.md) for the full source list. Use these commands:
 
     ```
     npm run assets
-    npm run assets -- --data-only
-    npm run assets -- --assets-only
-    npm run assets -- --limit-cards-per-set N
-    npm run assets -- --set A1,A1a
-    npm run assets -- --keep-cache
+    npm run assets
+    npm run assets-dry
+    npm run assets-data
+    npm run assets-images
+    npm run assets-check
+    npm run assets-test
     ```
 
-    Generated: `assets/data/index.json`, `assets/data/sets/{SET_ID}.json`, card images under `assets/cards/`, set logos and pack art under `assets/sets/`.
+    Generated: `assets/data/index.json`, `assets/data/sets/{SET_ID}.json`, `assets/data/booster-packs.json`, source details at `assets/data/source-manifest.json`, card images under `assets/cards/`, and set logos/pack images under `assets/sets/`.
+
+    `npm run assets-dry` downloads and checks source data without writing generated files. `npm run assets-check` checks the files already saved in the repository without using the network. For less common options such as selected-set updates, run `node scripts/download-assets.mjs --help`.
 
 3.  **Start Development Server**
 

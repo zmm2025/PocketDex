@@ -2,7 +2,7 @@ export enum Rarity {
   COMMON = "Common", // Diamond 1
   UNCOMMON = "Uncommon", // Diamond 2
   RARE = "Rare", // Diamond 3
-  DOUBLE_RARE = "Double Rare", // Star 1
+  DOUBLE_RARE = "Double Rare", // Diamond 4
   ART_RARE = "Art Rare", // Star 1 (Full Art)
   SUPER_RARE = "Super Rare", // Star 2
   ILLUSTRATION_RARE = "Illustration Rare", // Star 3 (Immersive)
