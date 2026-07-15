@@ -37,6 +37,33 @@ export const fetchBulbagardenPackFiles = async (http) => {
 
 const words = (value) => slugify(value).split("-").filter(Boolean);
 
+const PROMO_PACK_DESIGNS = {
+  A: {
+    1: "Pink",
+    2: "Green",
+    3: "Blue",
+    4: "Pink",
+    5: "Green",
+    6: "Blue",
+    7: "Pink",
+    8: "Green",
+    9: "Ultra Beast",
+    10: "Blue",
+    11: "Pink",
+    12: "Green",
+    13: "Blue",
+  },
+  B: {
+    1: "Pink",
+    2: "Green",
+    3: "Blue",
+    4: "Pink",
+    5: "Green",
+    6: "Blue",
+    7: "Pink",
+  },
+};
+
 export const selectPackArtwork = (files, setId, packName, packCount) => {
   const promoMatch = setId.match(/^PROMO-([AB])$/);
   if (promoMatch) {
@@ -47,15 +74,16 @@ export const selectPackArtwork = (files, setId, packName, packCount) => {
     );
     if (exact) return { ...exact, match: "exact" };
 
-    // Archives has generic color icons for some Series B volumes before a
-    // volume-specific wrapper is uploaded. The wrapper colors repeat in order.
-    if (promoMatch[1] === "B") {
-      const colors = ["Pink", "Blue", "Green"];
-      const color = colors[(Number(volume) - 1) % colors.length];
+    // Use the verified design for volumes that do not yet have a
+    // volume-specific wrapper in Archives.
+    const design = PROMO_PACK_DESIGNS[promoMatch[1]]?.[Number(volume)];
+    if (design) {
       const generic = files.find((file) =>
-        new RegExp(`^TCGP Icon Promo Pack B ${color}\\.`, "i").test(file.title),
+        new RegExp(`^TCGP Icon Promo Pack ${promoMatch[1]} ${design}\\.`, "i").test(file.title),
       );
-      if (generic) return { ...generic, match: "generic-color", volume: Number(volume) };
+      if (generic) {
+        return { ...generic, match: "verified-design", volume: Number(volume), design };
+      }
     }
     return undefined;
   }

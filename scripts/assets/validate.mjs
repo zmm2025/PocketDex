@@ -31,11 +31,6 @@ export const validateCatalog = ({ sets, cards }, { limited = false } = {}) => {
     if (!set.supplementalSourceFound) {
       errors.push(`${set.id} is missing from pokemon-tcg-pocket-database`);
     }
-    if (!limited && set.supplementalTotalCards !== set.sourceTotalCards) {
-      warnings.push(
-        `${set.id} count disagrees across providers: Limitless ${set.sourceTotalCards}, pokemon-tcg-pocket-database ${set.supplementalTotalCards}`,
-      );
-    }
   }
 
   for (const card of cards) {

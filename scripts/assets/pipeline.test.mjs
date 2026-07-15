@@ -82,6 +82,7 @@ test("Limitless Pokémon parser covers gameplay fields and relationships", () =>
   assert.deepEqual(card.weakness, { type: "Fire", value: 20 });
   assert.equal(card.illustrator, "MAHOU");
   assert.equal(card.imageUrl, "https://cdn/B3b_001_EN.png");
+  assert.equal(card.imageFallbackUrl, "https://cdn/small.webp");
   assert.deepEqual(card.relatedPrintings, ["B3b-001", "A1-005"]);
 });
 
@@ -131,7 +132,15 @@ test("Bulbagarden pack matcher excludes back images and selects variants", () =>
     { title: "A1 Booster Mewtwo EN.png", url: "mewtwo" },
     { title: "A1 Booster Pikachu EN.png", url: "pikachu" },
     { title: "Promo Pack A Series Vol. 2.png", url: "promo" },
+    { title: "TCGP Icon Promo Pack A Green.png", url: "promo-a-green" },
+    { title: "TCGP Icon Promo Pack A Ultra Beast.png", url: "promo-a-special" },
+    { title: "TCGP Icon Promo Pack B Green.png", url: "promo-b-green" },
+    { title: "TCGP Icon Promo Pack B Blue.png", url: "promo-b-blue" },
   ];
   assert.equal(selectPackArtwork(files, "A1", "Mewtwo", 2)?.url, "mewtwo");
   assert.equal(selectPackArtwork(files, "PROMO-A", "Vol. 2", 10)?.url, "promo");
+  assert.equal(selectPackArtwork(files, "PROMO-A", "Vol. 9", 13)?.url, "promo-a-special");
+  assert.equal(selectPackArtwork(files, "PROMO-B", "B Series Vol. 2", 7)?.url, "promo-b-green");
+  assert.equal(selectPackArtwork(files, "PROMO-B", "B Series Vol. 3", 7)?.url, "promo-b-blue");
+  assert.equal(selectPackArtwork(files, "PROMO-B", "B Series Vol. 6", 7)?.url, "promo-b-blue");
 });

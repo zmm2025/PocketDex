@@ -2,16 +2,16 @@
   "setPacks": {
     "A1": [
       {
-        "id": "pikachu",
-        "name": "Pikachu"
-      },
-      {
         "id": "charizard",
         "name": "Charizard"
       },
       {
         "id": "mewtwo",
         "name": "Mewtwo"
+      },
+      {
+        "id": "pikachu",
+        "name": "Pikachu"
       }
     ],
     "A1a": [
@@ -38,84 +38,927 @@
     ],
     "A2b": [
       {
-        "id": "booster",
-        "name": "Booster"
+        "id": "shining",
+        "name": "Shining"
       }
     ],
     "A3": [
       {
-        "id": "solgaleo",
-        "name": "Solgaleo"
-      },
-      {
         "id": "lunala",
         "name": "Lunala"
+      },
+      {
+        "id": "solgaleo",
+        "name": "Solgaleo"
       }
     ],
     "A3a": [
       {
-        "id": "booster",
-        "name": "Booster"
+        "id": "extradimensional",
+        "name": "Extradimensional"
       }
     ],
     "A3b": [
       {
-        "id": "booster",
-        "name": "Booster"
+        "id": "eevee",
+        "name": "Eevee"
       }
     ],
     "A4": [
       {
-        "id": "lugia",
-        "name": "Lugia"
+        "id": "ho-oh",
+        "name": "Ho-Oh"
       },
       {
-        "id": "ho-oh",
-        "name": "Ho Oh"
+        "id": "lugia",
+        "name": "Lugia"
       }
     ],
     "A4a": [
       {
-        "id": "booster",
-        "name": "Booster"
+        "id": "secluded",
+        "name": "Secluded"
       }
     ],
     "A4b": [
       {
-        "id": "booster",
-        "name": "Booster"
+        "id": "deluxe",
+        "name": "Deluxe"
       }
     ],
     "B1": [
       {
-        "id": "megablaziken",
-        "name": "Megablaziken"
+        "id": "mega-altaria",
+        "name": "Mega Altaria"
       },
       {
-        "id": "megagyarados",
-        "name": "Megagyarados"
+        "id": "mega-blaziken",
+        "name": "Mega Blaziken"
       },
       {
-        "id": "megaaltaria",
-        "name": "Megaaltaria"
+        "id": "mega-gyarados",
+        "name": "Mega Gyarados"
       }
     ],
     "B1a": [
       {
-        "id": "booster",
-        "name": "Booster"
+        "id": "crimson-blaze",
+        "name": "Crimson Blaze"
       }
     ],
-    "B1b": [
+    "B2": [
       {
-        "id": "booster",
-        "name": "Booster"
+        "id": "gardevoir",
+        "name": "Gardevoir"
       }
     ],
-    "PROMO-A": [],
-    "PROMO-B": []
+    "B2a": [
+      {
+        "id": "paldean",
+        "name": "Paldean"
+      }
+    ],
+    "B2b": [
+      {
+        "id": "mega-shine",
+        "name": "Mega Shine"
+      }
+    ],
+    "B3": [
+      {
+        "id": "pulsing-aura",
+        "name": "Pulsing Aura"
+      }
+    ],
+    "B3a": [
+      {
+        "id": "paradox-drive",
+        "name": "Paradox Drive"
+      }
+    ],
+    "B3b": [
+      {
+        "id": "everyday-wonders",
+        "name": "Everyday Wonders"
+      }
+    ],
+    "PROMO-A": [
+      {
+        "id": "vol-1",
+        "name": "Vol. 1"
+      },
+      {
+        "id": "vol-2",
+        "name": "Vol. 2"
+      },
+      {
+        "id": "vol-3",
+        "name": "Vol. 3"
+      },
+      {
+        "id": "vol-4",
+        "name": "Vol. 4"
+      },
+      {
+        "id": "vol-5",
+        "name": "Vol. 5"
+      },
+      {
+        "id": "vol-6",
+        "name": "Vol. 6"
+      },
+      {
+        "id": "vol-7",
+        "name": "Vol. 7"
+      },
+      {
+        "id": "vol-8",
+        "name": "Vol. 8"
+      },
+      {
+        "id": "vol-9",
+        "name": "Vol. 9"
+      },
+      {
+        "id": "vol-10",
+        "name": "Vol. 10"
+      },
+      {
+        "id": "vol-11",
+        "name": "Vol. 11"
+      },
+      {
+        "id": "vol-12",
+        "name": "Vol. 12"
+      },
+      {
+        "id": "vol-13",
+        "name": "Vol. 13"
+      }
+    ],
+    "PROMO-B": [
+      {
+        "id": "b-series-vol-1",
+        "name": "B Series Vol. 1"
+      },
+      {
+        "id": "b-series-vol-2",
+        "name": "B Series Vol. 2"
+      },
+      {
+        "id": "b-series-vol-3",
+        "name": "B Series Vol. 3"
+      },
+      {
+        "id": "b-series-vol-4",
+        "name": "B Series Vol. 4"
+      },
+      {
+        "id": "b-series-vol-5",
+        "name": "B Series Vol. 5"
+      },
+      {
+        "id": "b-series-vol-6",
+        "name": "B Series Vol. 6"
+      },
+      {
+        "id": "b-series-vol-7",
+        "name": "B Series Vol. 7"
+      }
+    ]
   },
   "cardPacks": {
+    "A1-001": [
+      "mewtwo"
+    ],
+    "A1-002": [
+      "mewtwo"
+    ],
+    "A1-003": [
+      "mewtwo"
+    ],
+    "A1-004": [
+      "mewtwo"
+    ],
+    "A1-005": [
+      "pikachu"
+    ],
+    "A1-006": [
+      "pikachu"
+    ],
+    "A1-007": [
+      "pikachu"
+    ],
+    "A1-008": [
+      "mewtwo"
+    ],
+    "A1-009": [
+      "mewtwo"
+    ],
+    "A1-010": [
+      "mewtwo"
+    ],
+    "A1-011": [
+      "charizard"
+    ],
+    "A1-012": [
+      "charizard"
+    ],
+    "A1-013": [
+      "charizard"
+    ],
+    "A1-014": [
+      "pikachu"
+    ],
+    "A1-015": [
+      "pikachu"
+    ],
+    "A1-016": [
+      "mewtwo"
+    ],
+    "A1-017": [
+      "mewtwo"
+    ],
+    "A1-018": [
+      "charizard"
+    ],
+    "A1-019": [
+      "charizard"
+    ],
+    "A1-020": [
+      "charizard"
+    ],
+    "A1-021": [
+      "charizard"
+    ],
+    "A1-022": [
+      "charizard"
+    ],
+    "A1-023": [
+      "charizard"
+    ],
+    "A1-024": [
+      "charizard"
+    ],
+    "A1-025": [
+      "mewtwo"
+    ],
+    "A1-026": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-027": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-028": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-029": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-030": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-031": [
+      "charizard"
+    ],
+    "A1-032": [
+      "charizard"
+    ],
+    "A1-033": [
+      "charizard"
+    ],
+    "A1-034": [
+      "charizard"
+    ],
+    "A1-035": [
+      "charizard"
+    ],
+    "A1-036": [
+      "charizard"
+    ],
+    "A1-037": [
+      "charizard"
+    ],
+    "A1-038": [
+      "charizard"
+    ],
+    "A1-039": [
+      "pikachu"
+    ],
+    "A1-040": [
+      "pikachu"
+    ],
+    "A1-041": [
+      "pikachu"
+    ],
+    "A1-042": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-043": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-044": [
+      "charizard"
+    ],
+    "A1-045": [
+      "charizard"
+    ],
+    "A1-046": [
+      "charizard"
+    ],
+    "A1-047": [
+      "charizard"
+    ],
+    "A1-048": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-049": [
+      "mewtwo"
+    ],
+    "A1-050": [
+      "mewtwo"
+    ],
+    "A1-051": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-052": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-053": [
+      "pikachu"
+    ],
+    "A1-054": [
+      "pikachu"
+    ],
+    "A1-055": [
+      "pikachu"
+    ],
+    "A1-056": [
+      "pikachu"
+    ],
+    "A1-057": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-058": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-059": [
+      "charizard"
+    ],
+    "A1-060": [
+      "charizard"
+    ],
+    "A1-061": [
+      "charizard"
+    ],
+    "A1-062": [
+      "mewtwo"
+    ],
+    "A1-063": [
+      "mewtwo"
+    ],
+    "A1-064": [
+      "pikachu"
+    ],
+    "A1-065": [
+      "pikachu"
+    ],
+    "A1-066": [
+      "mewtwo"
+    ],
+    "A1-067": [
+      "mewtwo"
+    ],
+    "A1-068": [
+      "mewtwo"
+    ],
+    "A1-069": [
+      "mewtwo"
+    ],
+    "A1-070": [
+      "pikachu"
+    ],
+    "A1-071": [
+      "pikachu"
+    ],
+    "A1-072": [
+      "pikachu"
+    ],
+    "A1-073": [
+      "pikachu"
+    ],
+    "A1-074": [
+      "charizard"
+    ],
+    "A1-075": [
+      "charizard"
+    ],
+    "A1-076": [
+      "charizard"
+    ],
+    "A1-077": [
+      "pikachu"
+    ],
+    "A1-078": [
+      "pikachu"
+    ],
+    "A1-079": [
+      "charizard"
+    ],
+    "A1-080": [
+      "mewtwo"
+    ],
+    "A1-081": [
+      "pikachu"
+    ],
+    "A1-082": [
+      "pikachu"
+    ],
+    "A1-083": [
+      "mewtwo"
+    ],
+    "A1-084": [
+      "mewtwo"
+    ],
+    "A1-085": [
+      "charizard"
+    ],
+    "A1-086": [
+      "charizard"
+    ],
+    "A1-087": [
+      "charizard"
+    ],
+    "A1-088": [
+      "charizard"
+    ],
+    "A1-089": [
+      "charizard"
+    ],
+    "A1-090": [
+      "charizard"
+    ],
+    "A1-091": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-092": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-093": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-094": [
+      "pikachu"
+    ],
+    "A1-095": [
+      "pikachu"
+    ],
+    "A1-096": [
+      "pikachu"
+    ],
+    "A1-097": [
+      "pikachu"
+    ],
+    "A1-098": [
+      "pikachu"
+    ],
+    "A1-099": [
+      "pikachu"
+    ],
+    "A1-100": [
+      "pikachu"
+    ],
+    "A1-101": [
+      "pikachu"
+    ],
+    "A1-102": [
+      "pikachu"
+    ],
+    "A1-103": [
+      "pikachu"
+    ],
+    "A1-104": [
+      "pikachu"
+    ],
+    "A1-105": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-106": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-107": [
+      "mewtwo"
+    ],
+    "A1-108": [
+      "mewtwo"
+    ],
+    "A1-109": [
+      "mewtwo"
+    ],
+    "A1-110": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-111": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-112": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-113": [
+      "pikachu"
+    ],
+    "A1-114": [
+      "pikachu"
+    ],
+    "A1-115": [
+      "charizard"
+    ],
+    "A1-116": [
+      "charizard"
+    ],
+    "A1-117": [
+      "charizard"
+    ],
+    "A1-118": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-119": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-120": [
+      "mewtwo"
+    ],
+    "A1-121": [
+      "mewtwo"
+    ],
+    "A1-122": [
+      "mewtwo"
+    ],
+    "A1-123": [
+      "mewtwo"
+    ],
+    "A1-124": [
+      "pikachu"
+    ],
+    "A1-125": [
+      "pikachu"
+    ],
+    "A1-126": [
+      "mewtwo"
+    ],
+    "A1-127": [
+      "mewtwo"
+    ],
+    "A1-128": [
+      "mewtwo"
+    ],
+    "A1-129": [
+      "mewtwo"
+    ],
+    "A1-130": [
+      "mewtwo"
+    ],
+    "A1-131": [
+      "mewtwo"
+    ],
+    "A1-132": [
+      "mewtwo"
+    ],
+    "A1-133": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-134": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-135": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-136": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-137": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-138": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-139": [
+      "pikachu"
+    ],
+    "A1-140": [
+      "pikachu"
+    ],
+    "A1-141": [
+      "charizard"
+    ],
+    "A1-142": [
+      "charizard"
+    ],
+    "A1-143": [
+      "charizard"
+    ],
+    "A1-144": [
+      "charizard"
+    ],
+    "A1-145": [
+      "charizard"
+    ],
+    "A1-146": [
+      "charizard"
+    ],
+    "A1-147": [
+      "pikachu"
+    ],
+    "A1-148": [
+      "pikachu"
+    ],
+    "A1-149": [
+      "pikachu"
+    ],
+    "A1-150": [
+      "pikachu"
+    ],
+    "A1-151": [
+      "mewtwo"
+    ],
+    "A1-152": [
+      "mewtwo"
+    ],
+    "A1-153": [
+      "mewtwo"
+    ],
+    "A1-154": [
+      "mewtwo"
+    ],
+    "A1-155": [
+      "charizard"
+    ],
+    "A1-156": [
+      "mewtwo"
+    ],
+    "A1-157": [
+      "mewtwo"
+    ],
+    "A1-158": [
+      "charizard"
+    ],
+    "A1-159": [
+      "charizard"
+    ],
+    "A1-160": [
+      "pikachu"
+    ],
+    "A1-161": [
+      "pikachu"
+    ],
+    "A1-162": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-163": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-164": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-165": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-166": [
+      "pikachu"
+    ],
+    "A1-167": [
+      "pikachu"
+    ],
+    "A1-168": [
+      "pikachu"
+    ],
+    "A1-169": [
+      "pikachu"
+    ],
+    "A1-170": [
+      "pikachu"
+    ],
+    "A1-171": [
+      "pikachu"
+    ],
+    "A1-172": [
+      "mewtwo"
+    ],
+    "A1-173": [
+      "mewtwo"
+    ],
+    "A1-174": [
+      "mewtwo"
+    ],
+    "A1-175": [
+      "mewtwo"
+    ],
+    "A1-176": [
+      "mewtwo"
+    ],
+    "A1-177": [
+      "mewtwo"
+    ],
+    "A1-178": [
+      "charizard"
+    ],
+    "A1-179": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-180": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-181": [
+      "charizard"
+    ],
+    "A1-182": [
+      "charizard"
+    ],
+    "A1-183": [
+      "mewtwo"
+    ],
+    "A1-184": [
+      "mewtwo"
+    ],
+    "A1-185": [
+      "mewtwo"
+    ],
+    "A1-186": [
+      "mewtwo"
+    ],
+    "A1-187": [
+      "mewtwo"
+    ],
+    "A1-188": [
+      "mewtwo"
+    ],
+    "A1-189": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-190": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-191": [
+      "charizard"
+    ],
+    "A1-192": [
+      "charizard"
+    ],
+    "A1-193": [
+      "pikachu"
+    ],
+    "A1-194": [
+      "pikachu"
+    ],
+    "A1-195": [
+      "pikachu"
+    ],
+    "A1-196": [
+      "charizard"
+    ],
+    "A1-197": [
+      "charizard"
+    ],
+    "A1-198": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-199": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-200": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-201": [
+      "mewtwo"
+    ],
+    "A1-202": [
+      "pikachu"
+    ],
+    "A1-203": [
+      "charizard"
+    ],
+    "A1-204": [
+      "charizard"
+    ],
+    "A1-205": [
+      "mewtwo"
+    ],
+    "A1-206": [
+      "charizard"
+    ],
+    "A1-207": [
+      "mewtwo"
+    ],
+    "A1-208": [
+      "pikachu"
+    ],
+    "A1-209": [
+      "mewtwo"
+    ],
+    "A1-210": [
+      "mewtwo"
+    ],
+    "A1-211": [
+      "pikachu"
+    ],
+    "A1-212": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-213": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-214": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-215": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
     "A1-216": [
       "pikachu"
     ],
@@ -149,6 +992,123 @@
     "A1-226": [
       "pikachu"
     ],
+    "A1-227": [
+      "mewtwo"
+    ],
+    "A1-228": [
+      "charizard"
+    ],
+    "A1-229": [
+      "charizard"
+    ],
+    "A1-230": [
+      "charizard"
+    ],
+    "A1-231": [
+      "charizard"
+    ],
+    "A1-232": [
+      "pikachu"
+    ],
+    "A1-233": [
+      "pikachu"
+    ],
+    "A1-234": [
+      "charizard"
+    ],
+    "A1-235": [
+      "pikachu"
+    ],
+    "A1-236": [
+      "charizard"
+    ],
+    "A1-237": [
+      "charizard"
+    ],
+    "A1-238": [
+      "pikachu"
+    ],
+    "A1-239": [
+      "mewtwo"
+    ],
+    "A1-240": [
+      "pikachu"
+    ],
+    "A1-241": [
+      "pikachu"
+    ],
+    "A1-242": [
+      "mewtwo"
+    ],
+    "A1-243": [
+      "mewtwo"
+    ],
+    "A1-244": [
+      "mewtwo"
+    ],
+    "A1-245": [
+      "mewtwo"
+    ],
+    "A1-246": [
+      "charizard"
+    ],
+    "A1-247": [
+      "mewtwo"
+    ],
+    "A1-248": [
+      "pikachu"
+    ],
+    "A1-249": [
+      "mewtwo"
+    ],
+    "A1-250": [
+      "pikachu"
+    ],
+    "A1-251": [
+      "mewtwo"
+    ],
+    "A1-252": [
+      "charizard"
+    ],
+    "A1-253": [
+      "charizard"
+    ],
+    "A1-254": [
+      "pikachu"
+    ],
+    "A1-255": [
+      "charizard"
+    ],
+    "A1-256": [
+      "pikachu"
+    ],
+    "A1-257": [
+      "charizard"
+    ],
+    "A1-258": [
+      "mewtwo"
+    ],
+    "A1-259": [
+      "pikachu"
+    ],
+    "A1-260": [
+      "pikachu"
+    ],
+    "A1-261": [
+      "mewtwo"
+    ],
+    "A1-262": [
+      "mewtwo"
+    ],
+    "A1-263": [
+      "charizard"
+    ],
+    "A1-264": [
+      "mewtwo"
+    ],
+    "A1-265": [
+      "pikachu"
+    ],
     "A1-266": [
       "charizard"
     ],
@@ -173,6 +1133,234 @@
     "A1-273": [
       "pikachu"
     ],
+    "A1-274": [
+      "charizard"
+    ],
+    "A1-275": [
+      "mewtwo"
+    ],
+    "A1-276": [
+      "pikachu"
+    ],
+    "A1-277": [
+      "mewtwo"
+    ],
+    "A1-278": [
+      "charizard"
+    ],
+    "A1-279": [
+      "pikachu"
+    ],
+    "A1-280": [
+      "charizard"
+    ],
+    "A1-281": [
+      "pikachu"
+    ],
+    "A1-282": [
+      "mewtwo"
+    ],
+    "A1-284": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-285": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1-286": [
+      "charizard",
+      "mewtwo",
+      "pikachu"
+    ],
+    "A1a-001": [
+      "mew"
+    ],
+    "A1a-002": [
+      "mew"
+    ],
+    "A1a-003": [
+      "mew"
+    ],
+    "A1a-004": [
+      "mew"
+    ],
+    "A1a-005": [
+      "mew"
+    ],
+    "A1a-006": [
+      "mew"
+    ],
+    "A1a-007": [
+      "mew"
+    ],
+    "A1a-008": [
+      "mew"
+    ],
+    "A1a-009": [
+      "mew"
+    ],
+    "A1a-010": [
+      "mew"
+    ],
+    "A1a-011": [
+      "mew"
+    ],
+    "A1a-012": [
+      "mew"
+    ],
+    "A1a-013": [
+      "mew"
+    ],
+    "A1a-014": [
+      "mew"
+    ],
+    "A1a-015": [
+      "mew"
+    ],
+    "A1a-016": [
+      "mew"
+    ],
+    "A1a-017": [
+      "mew"
+    ],
+    "A1a-018": [
+      "mew"
+    ],
+    "A1a-019": [
+      "mew"
+    ],
+    "A1a-020": [
+      "mew"
+    ],
+    "A1a-021": [
+      "mew"
+    ],
+    "A1a-022": [
+      "mew"
+    ],
+    "A1a-023": [
+      "mew"
+    ],
+    "A1a-024": [
+      "mew"
+    ],
+    "A1a-025": [
+      "mew"
+    ],
+    "A1a-026": [
+      "mew"
+    ],
+    "A1a-027": [
+      "mew"
+    ],
+    "A1a-028": [
+      "mew"
+    ],
+    "A1a-029": [
+      "mew"
+    ],
+    "A1a-030": [
+      "mew"
+    ],
+    "A1a-031": [
+      "mew"
+    ],
+    "A1a-032": [
+      "mew"
+    ],
+    "A1a-033": [
+      "mew"
+    ],
+    "A1a-034": [
+      "mew"
+    ],
+    "A1a-035": [
+      "mew"
+    ],
+    "A1a-036": [
+      "mew"
+    ],
+    "A1a-037": [
+      "mew"
+    ],
+    "A1a-038": [
+      "mew"
+    ],
+    "A1a-039": [
+      "mew"
+    ],
+    "A1a-040": [
+      "mew"
+    ],
+    "A1a-041": [
+      "mew"
+    ],
+    "A1a-042": [
+      "mew"
+    ],
+    "A1a-043": [
+      "mew"
+    ],
+    "A1a-044": [
+      "mew"
+    ],
+    "A1a-045": [
+      "mew"
+    ],
+    "A1a-046": [
+      "mew"
+    ],
+    "A1a-047": [
+      "mew"
+    ],
+    "A1a-048": [
+      "mew"
+    ],
+    "A1a-049": [
+      "mew"
+    ],
+    "A1a-050": [
+      "mew"
+    ],
+    "A1a-051": [
+      "mew"
+    ],
+    "A1a-052": [
+      "mew"
+    ],
+    "A1a-053": [
+      "mew"
+    ],
+    "A1a-054": [
+      "mew"
+    ],
+    "A1a-055": [
+      "mew"
+    ],
+    "A1a-056": [
+      "mew"
+    ],
+    "A1a-057": [
+      "mew"
+    ],
+    "A1a-058": [
+      "mew"
+    ],
+    "A1a-059": [
+      "mew"
+    ],
+    "A1a-060": [
+      "mew"
+    ],
+    "A1a-061": [
+      "mew"
+    ],
+    "A1a-062": [
+      "mew"
+    ],
     "A1a-063": [
       "mew"
     ],
@@ -191,6 +1379,39 @@
     "A1a-068": [
       "mew"
     ],
+    "A1a-069": [
+      "mew"
+    ],
+    "A1a-070": [
+      "mew"
+    ],
+    "A1a-071": [
+      "mew"
+    ],
+    "A1a-072": [
+      "mew"
+    ],
+    "A1a-073": [
+      "mew"
+    ],
+    "A1a-074": [
+      "mew"
+    ],
+    "A1a-075": [
+      "mew"
+    ],
+    "A1a-076": [
+      "mew"
+    ],
+    "A1a-077": [
+      "mew"
+    ],
+    "A1a-078": [
+      "mew"
+    ],
+    "A1a-079": [
+      "mew"
+    ],
     "A1a-080": [
       "mew"
     ],
@@ -199,6 +1420,490 @@
     ],
     "A1a-082": [
       "mew"
+    ],
+    "A1a-083": [
+      "mew"
+    ],
+    "A1a-084": [
+      "mew"
+    ],
+    "A1a-085": [
+      "mew"
+    ],
+    "A1a-086": [
+      "mew"
+    ],
+    "A2-001": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-002": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-003": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-004": [
+      "dialga"
+    ],
+    "A2-005": [
+      "dialga"
+    ],
+    "A2-006": [
+      "dialga"
+    ],
+    "A2-007": [
+      "dialga"
+    ],
+    "A2-008": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-009": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-010": [
+      "palkia"
+    ],
+    "A2-011": [
+      "palkia"
+    ],
+    "A2-012": [
+      "palkia"
+    ],
+    "A2-013": [
+      "palkia"
+    ],
+    "A2-014": [
+      "palkia"
+    ],
+    "A2-015": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-016": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-017": [
+      "dialga"
+    ],
+    "A2-018": [
+      "dialga"
+    ],
+    "A2-019": [
+      "palkia"
+    ],
+    "A2-020": [
+      "dialga"
+    ],
+    "A2-021": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-022": [
+      "dialga"
+    ],
+    "A2-023": [
+      "palkia"
+    ],
+    "A2-024": [
+      "palkia"
+    ],
+    "A2-025": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-026": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-027": [
+      "palkia"
+    ],
+    "A2-028": [
+      "palkia"
+    ],
+    "A2-029": [
+      "palkia"
+    ],
+    "A2-030": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-031": [
+      "dialga"
+    ],
+    "A2-032": [
+      "dialga"
+    ],
+    "A2-033": [
+      "dialga"
+    ],
+    "A2-034": [
+      "palkia"
+    ],
+    "A2-035": [
+      "palkia"
+    ],
+    "A2-036": [
+      "palkia"
+    ],
+    "A2-037": [
+      "palkia"
+    ],
+    "A2-038": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-039": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-040": [
+      "palkia"
+    ],
+    "A2-041": [
+      "palkia"
+    ],
+    "A2-042": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-043": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-044": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-045": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-046": [
+      "palkia"
+    ],
+    "A2-047": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-048": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-049": [
+      "palkia"
+    ],
+    "A2-050": [
+      "palkia"
+    ],
+    "A2-051": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-052": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-053": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-054": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-055": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-056": [
+      "dialga"
+    ],
+    "A2-057": [
+      "dialga"
+    ],
+    "A2-058": [
+      "dialga"
+    ],
+    "A2-059": [
+      "dialga"
+    ],
+    "A2-060": [
+      "dialga"
+    ],
+    "A2-061": [
+      "dialga"
+    ],
+    "A2-062": [
+      "palkia"
+    ],
+    "A2-063": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-064": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-065": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-066": [
+      "palkia"
+    ],
+    "A2-067": [
+      "palkia"
+    ],
+    "A2-068": [
+      "dialga"
+    ],
+    "A2-069": [
+      "dialga"
+    ],
+    "A2-070": [
+      "dialga"
+    ],
+    "A2-071": [
+      "dialga"
+    ],
+    "A2-072": [
+      "dialga"
+    ],
+    "A2-073": [
+      "dialga"
+    ],
+    "A2-074": [
+      "dialga"
+    ],
+    "A2-075": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-076": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-077": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-078": [
+      "palkia"
+    ],
+    "A2-079": [
+      "palkia"
+    ],
+    "A2-080": [
+      "palkia"
+    ],
+    "A2-081": [
+      "palkia"
+    ],
+    "A2-082": [
+      "palkia"
+    ],
+    "A2-083": [
+      "dialga"
+    ],
+    "A2-084": [
+      "dialga"
+    ],
+    "A2-085": [
+      "dialga"
+    ],
+    "A2-086": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-087": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-088": [
+      "dialga"
+    ],
+    "A2-089": [
+      "dialga"
+    ],
+    "A2-090": [
+      "dialga"
+    ],
+    "A2-091": [
+      "dialga"
+    ],
+    "A2-092": [
+      "dialga"
+    ],
+    "A2-093": [
+      "palkia"
+    ],
+    "A2-094": [
+      "palkia"
+    ],
+    "A2-095": [
+      "dialga"
+    ],
+    "A2-096": [
+      "dialga"
+    ],
+    "A2-097": [
+      "dialga"
+    ],
+    "A2-098": [
+      "palkia"
+    ],
+    "A2-099": [
+      "palkia"
+    ],
+    "A2-100": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-101": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-102": [
+      "dialga"
+    ],
+    "A2-103": [
+      "dialga"
+    ],
+    "A2-104": [
+      "palkia"
+    ],
+    "A2-105": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-106": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-107": [
+      "dialga"
+    ],
+    "A2-108": [
+      "dialga"
+    ],
+    "A2-109": [
+      "dialga"
+    ],
+    "A2-110": [
+      "dialga"
+    ],
+    "A2-111": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-112": [
+      "dialga"
+    ],
+    "A2-113": [
+      "palkia"
+    ],
+    "A2-114": [
+      "palkia"
+    ],
+    "A2-115": [
+      "palkia"
+    ],
+    "A2-116": [
+      "dialga"
+    ],
+    "A2-117": [
+      "dialga"
+    ],
+    "A2-118": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-119": [
+      "dialga"
+    ],
+    "A2-120": [
+      "dialga"
+    ],
+    "A2-121": [
+      "palkia"
+    ],
+    "A2-122": [
+      "palkia"
+    ],
+    "A2-123": [
+      "palkia"
+    ],
+    "A2-124": [
+      "palkia"
+    ],
+    "A2-125": [
+      "palkia"
+    ],
+    "A2-126": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-127": [
+      "palkia"
+    ],
+    "A2-128": [
+      "palkia"
+    ],
+    "A2-129": [
+      "palkia"
+    ],
+    "A2-130": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-131": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-132": [
+      "palkia"
+    ],
+    "A2-133": [
+      "palkia"
+    ],
+    "A2-134": [
+      "palkia"
+    ],
+    "A2-135": [
+      "dialga"
+    ],
+    "A2-136": [
+      "dialga"
+    ],
+    "A2-137": [
+      "dialga"
+    ],
+    "A2-138": [
+      "dialga"
+    ],
+    "A2-139": [
+      "palkia"
+    ],
+    "A2-140": [
+      "palkia"
+    ],
+    "A2-141": [
+      "palkia"
+    ],
+    "A2-142": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-143": [
+      "dialga",
+      "palkia"
     ],
     "A2-144": [
       "dialga"
@@ -236,6 +1941,108 @@
     "A2-155": [
       "palkia"
     ],
+    "A2-156": [
+      "dialga"
+    ],
+    "A2-157": [
+      "dialga"
+    ],
+    "A2-158": [
+      "palkia"
+    ],
+    "A2-159": [
+      "dialga"
+    ],
+    "A2-160": [
+      "dialga"
+    ],
+    "A2-161": [
+      "palkia"
+    ],
+    "A2-162": [
+      "palkia"
+    ],
+    "A2-163": [
+      "dialga"
+    ],
+    "A2-164": [
+      "palkia"
+    ],
+    "A2-165": [
+      "dialga"
+    ],
+    "A2-166": [
+      "dialga"
+    ],
+    "A2-167": [
+      "palkia"
+    ],
+    "A2-168": [
+      "palkia"
+    ],
+    "A2-169": [
+      "palkia"
+    ],
+    "A2-170": [
+      "dialga"
+    ],
+    "A2-171": [
+      "palkia"
+    ],
+    "A2-172": [
+      "palkia"
+    ],
+    "A2-173": [
+      "dialga"
+    ],
+    "A2-174": [
+      "dialga"
+    ],
+    "A2-175": [
+      "palkia"
+    ],
+    "A2-176": [
+      "palkia"
+    ],
+    "A2-177": [
+      "dialga"
+    ],
+    "A2-178": [
+      "palkia"
+    ],
+    "A2-179": [
+      "dialga"
+    ],
+    "A2-180": [
+      "dialga"
+    ],
+    "A2-181": [
+      "palkia"
+    ],
+    "A2-182": [
+      "palkia"
+    ],
+    "A2-183": [
+      "dialga"
+    ],
+    "A2-184": [
+      "palkia"
+    ],
+    "A2-185": [
+      "dialga"
+    ],
+    "A2-186": [
+      "palkia"
+    ],
+    "A2-187": [
+      "dialga"
+    ],
+    "A2-188": [
+      "dialga"
+    ],
+    "A2-189": [
+      "palkia"
+    ],
     "A2-190": [
       "palkia"
     ],
@@ -254,6 +2061,257 @@
     "A2-195": [
       "palkia"
     ],
+    "A2-196": [
+      "dialga"
+    ],
+    "A2-197": [
+      "palkia"
+    ],
+    "A2-198": [
+      "dialga"
+    ],
+    "A2-199": [
+      "palkia"
+    ],
+    "A2-200": [
+      "dialga"
+    ],
+    "A2-201": [
+      "palkia"
+    ],
+    "A2-202": [
+      "dialga"
+    ],
+    "A2-203": [
+      "palkia"
+    ],
+    "A2-204": [
+      "palkia"
+    ],
+    "A2-205": [
+      "dialga"
+    ],
+    "A2-206": [
+      "dialga",
+      "palkia"
+    ],
+    "A2-207": [
+      "dialga",
+      "palkia"
+    ],
+    "A2a-001": [
+      "arceus"
+    ],
+    "A2a-002": [
+      "arceus"
+    ],
+    "A2a-003": [
+      "arceus"
+    ],
+    "A2a-004": [
+      "arceus"
+    ],
+    "A2a-005": [
+      "arceus"
+    ],
+    "A2a-006": [
+      "arceus"
+    ],
+    "A2a-007": [
+      "arceus"
+    ],
+    "A2a-008": [
+      "arceus"
+    ],
+    "A2a-009": [
+      "arceus"
+    ],
+    "A2a-010": [
+      "arceus"
+    ],
+    "A2a-011": [
+      "arceus"
+    ],
+    "A2a-012": [
+      "arceus"
+    ],
+    "A2a-013": [
+      "arceus"
+    ],
+    "A2a-014": [
+      "arceus"
+    ],
+    "A2a-015": [
+      "arceus"
+    ],
+    "A2a-016": [
+      "arceus"
+    ],
+    "A2a-017": [
+      "arceus"
+    ],
+    "A2a-018": [
+      "arceus"
+    ],
+    "A2a-019": [
+      "arceus"
+    ],
+    "A2a-020": [
+      "arceus"
+    ],
+    "A2a-021": [
+      "arceus"
+    ],
+    "A2a-022": [
+      "arceus"
+    ],
+    "A2a-023": [
+      "arceus"
+    ],
+    "A2a-024": [
+      "arceus"
+    ],
+    "A2a-025": [
+      "arceus"
+    ],
+    "A2a-026": [
+      "arceus"
+    ],
+    "A2a-027": [
+      "arceus"
+    ],
+    "A2a-028": [
+      "arceus"
+    ],
+    "A2a-029": [
+      "arceus"
+    ],
+    "A2a-030": [
+      "arceus"
+    ],
+    "A2a-031": [
+      "arceus"
+    ],
+    "A2a-032": [
+      "arceus"
+    ],
+    "A2a-033": [
+      "arceus"
+    ],
+    "A2a-034": [
+      "arceus"
+    ],
+    "A2a-035": [
+      "arceus"
+    ],
+    "A2a-036": [
+      "arceus"
+    ],
+    "A2a-037": [
+      "arceus"
+    ],
+    "A2a-038": [
+      "arceus"
+    ],
+    "A2a-039": [
+      "arceus"
+    ],
+    "A2a-040": [
+      "arceus"
+    ],
+    "A2a-041": [
+      "arceus"
+    ],
+    "A2a-042": [
+      "arceus"
+    ],
+    "A2a-043": [
+      "arceus"
+    ],
+    "A2a-044": [
+      "arceus"
+    ],
+    "A2a-045": [
+      "arceus"
+    ],
+    "A2a-046": [
+      "arceus"
+    ],
+    "A2a-047": [
+      "arceus"
+    ],
+    "A2a-048": [
+      "arceus"
+    ],
+    "A2a-049": [
+      "arceus"
+    ],
+    "A2a-050": [
+      "arceus"
+    ],
+    "A2a-051": [
+      "arceus"
+    ],
+    "A2a-052": [
+      "arceus"
+    ],
+    "A2a-053": [
+      "arceus"
+    ],
+    "A2a-054": [
+      "arceus"
+    ],
+    "A2a-055": [
+      "arceus"
+    ],
+    "A2a-056": [
+      "arceus"
+    ],
+    "A2a-057": [
+      "arceus"
+    ],
+    "A2a-058": [
+      "arceus"
+    ],
+    "A2a-059": [
+      "arceus"
+    ],
+    "A2a-060": [
+      "arceus"
+    ],
+    "A2a-061": [
+      "arceus"
+    ],
+    "A2a-062": [
+      "arceus"
+    ],
+    "A2a-063": [
+      "arceus"
+    ],
+    "A2a-064": [
+      "arceus"
+    ],
+    "A2a-065": [
+      "arceus"
+    ],
+    "A2a-066": [
+      "arceus"
+    ],
+    "A2a-067": [
+      "arceus"
+    ],
+    "A2a-068": [
+      "arceus"
+    ],
+    "A2a-069": [
+      "arceus"
+    ],
+    "A2a-070": [
+      "arceus"
+    ],
+    "A2a-071": [
+      "arceus"
+    ],
     "A2a-072": [
       "arceus"
     ],
@@ -264,6 +2322,39 @@
       "arceus"
     ],
     "A2a-075": [
+      "arceus"
+    ],
+    "A2a-076": [
+      "arceus"
+    ],
+    "A2a-077": [
+      "arceus"
+    ],
+    "A2a-078": [
+      "arceus"
+    ],
+    "A2a-079": [
+      "arceus"
+    ],
+    "A2a-080": [
+      "arceus"
+    ],
+    "A2a-081": [
+      "arceus"
+    ],
+    "A2a-082": [
+      "arceus"
+    ],
+    "A2a-083": [
+      "arceus"
+    ],
+    "A2a-084": [
+      "arceus"
+    ],
+    "A2a-085": [
+      "arceus"
+    ],
+    "A2a-086": [
       "arceus"
     ],
     "A2a-087": [
@@ -278,32 +2369,816 @@
     "A2a-090": [
       "arceus"
     ],
+    "A2a-091": [
+      "arceus"
+    ],
+    "A2a-092": [
+      "arceus"
+    ],
+    "A2a-093": [
+      "arceus"
+    ],
+    "A2a-094": [
+      "arceus"
+    ],
+    "A2a-095": [
+      "arceus"
+    ],
+    "A2a-096": [
+      "arceus"
+    ],
+    "A2b-001": [
+      "shining"
+    ],
+    "A2b-002": [
+      "shining"
+    ],
+    "A2b-003": [
+      "shining"
+    ],
+    "A2b-004": [
+      "shining"
+    ],
+    "A2b-005": [
+      "shining"
+    ],
+    "A2b-006": [
+      "shining"
+    ],
+    "A2b-007": [
+      "shining"
+    ],
+    "A2b-008": [
+      "shining"
+    ],
+    "A2b-009": [
+      "shining"
+    ],
+    "A2b-010": [
+      "shining"
+    ],
+    "A2b-011": [
+      "shining"
+    ],
+    "A2b-012": [
+      "shining"
+    ],
+    "A2b-013": [
+      "shining"
+    ],
+    "A2b-014": [
+      "shining"
+    ],
+    "A2b-015": [
+      "shining"
+    ],
+    "A2b-016": [
+      "shining"
+    ],
+    "A2b-017": [
+      "shining"
+    ],
+    "A2b-018": [
+      "shining"
+    ],
+    "A2b-019": [
+      "shining"
+    ],
+    "A2b-020": [
+      "shining"
+    ],
+    "A2b-021": [
+      "shining"
+    ],
+    "A2b-022": [
+      "shining"
+    ],
+    "A2b-023": [
+      "shining"
+    ],
+    "A2b-024": [
+      "shining"
+    ],
+    "A2b-025": [
+      "shining"
+    ],
+    "A2b-026": [
+      "shining"
+    ],
+    "A2b-027": [
+      "shining"
+    ],
+    "A2b-028": [
+      "shining"
+    ],
+    "A2b-029": [
+      "shining"
+    ],
+    "A2b-030": [
+      "shining"
+    ],
+    "A2b-031": [
+      "shining"
+    ],
+    "A2b-032": [
+      "shining"
+    ],
+    "A2b-033": [
+      "shining"
+    ],
+    "A2b-034": [
+      "shining"
+    ],
+    "A2b-035": [
+      "shining"
+    ],
+    "A2b-036": [
+      "shining"
+    ],
+    "A2b-037": [
+      "shining"
+    ],
+    "A2b-038": [
+      "shining"
+    ],
+    "A2b-039": [
+      "shining"
+    ],
+    "A2b-040": [
+      "shining"
+    ],
+    "A2b-041": [
+      "shining"
+    ],
+    "A2b-042": [
+      "shining"
+    ],
+    "A2b-043": [
+      "shining"
+    ],
+    "A2b-044": [
+      "shining"
+    ],
+    "A2b-045": [
+      "shining"
+    ],
+    "A2b-046": [
+      "shining"
+    ],
+    "A2b-047": [
+      "shining"
+    ],
+    "A2b-048": [
+      "shining"
+    ],
+    "A2b-049": [
+      "shining"
+    ],
+    "A2b-050": [
+      "shining"
+    ],
+    "A2b-051": [
+      "shining"
+    ],
+    "A2b-052": [
+      "shining"
+    ],
+    "A2b-053": [
+      "shining"
+    ],
+    "A2b-054": [
+      "shining"
+    ],
+    "A2b-055": [
+      "shining"
+    ],
+    "A2b-056": [
+      "shining"
+    ],
+    "A2b-057": [
+      "shining"
+    ],
+    "A2b-058": [
+      "shining"
+    ],
+    "A2b-059": [
+      "shining"
+    ],
+    "A2b-060": [
+      "shining"
+    ],
+    "A2b-061": [
+      "shining"
+    ],
+    "A2b-062": [
+      "shining"
+    ],
+    "A2b-063": [
+      "shining"
+    ],
+    "A2b-064": [
+      "shining"
+    ],
+    "A2b-065": [
+      "shining"
+    ],
+    "A2b-066": [
+      "shining"
+    ],
+    "A2b-067": [
+      "shining"
+    ],
+    "A2b-068": [
+      "shining"
+    ],
     "A2b-069": [
-      "booster"
+      "shining"
     ],
     "A2b-070": [
-      "booster"
+      "shining"
     ],
     "A2b-071": [
-      "booster"
+      "shining"
     ],
     "A2b-072": [
-      "booster"
+      "shining"
+    ],
+    "A2b-073": [
+      "shining"
+    ],
+    "A2b-074": [
+      "shining"
+    ],
+    "A2b-075": [
+      "shining"
+    ],
+    "A2b-076": [
+      "shining"
+    ],
+    "A2b-077": [
+      "shining"
+    ],
+    "A2b-078": [
+      "shining"
+    ],
+    "A2b-079": [
+      "shining"
+    ],
+    "A2b-080": [
+      "shining"
+    ],
+    "A2b-081": [
+      "shining"
+    ],
+    "A2b-082": [
+      "shining"
+    ],
+    "A2b-083": [
+      "shining"
+    ],
+    "A2b-084": [
+      "shining"
+    ],
+    "A2b-085": [
+      "shining"
+    ],
+    "A2b-086": [
+      "shining"
+    ],
+    "A2b-087": [
+      "shining"
     ],
     "A2b-088": [
-      "booster"
+      "shining"
     ],
     "A2b-089": [
-      "booster"
+      "shining"
     ],
     "A2b-090": [
-      "booster"
+      "shining"
     ],
     "A2b-091": [
-      "booster"
+      "shining"
+    ],
+    "A2b-092": [
+      "shining"
+    ],
+    "A2b-093": [
+      "shining"
+    ],
+    "A2b-094": [
+      "shining"
+    ],
+    "A2b-095": [
+      "shining"
+    ],
+    "A2b-096": [
+      "shining"
+    ],
+    "A2b-097": [
+      "shining"
+    ],
+    "A2b-098": [
+      "shining"
+    ],
+    "A2b-099": [
+      "shining"
+    ],
+    "A2b-100": [
+      "shining"
+    ],
+    "A2b-101": [
+      "shining"
+    ],
+    "A2b-102": [
+      "shining"
+    ],
+    "A2b-103": [
+      "shining"
+    ],
+    "A2b-104": [
+      "shining"
+    ],
+    "A2b-105": [
+      "shining"
+    ],
+    "A2b-106": [
+      "shining"
+    ],
+    "A2b-107": [
+      "shining"
+    ],
+    "A2b-108": [
+      "shining"
+    ],
+    "A2b-109": [
+      "shining"
+    ],
+    "A2b-110": [
+      "shining"
     ],
     "A2b-111": [
-      "booster"
+      "shining"
+    ],
+    "A3-001": [
+      "lunala"
+    ],
+    "A3-002": [
+      "lunala"
+    ],
+    "A3-003": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-004": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-005": [
+      "lunala"
+    ],
+    "A3-006": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-007": [
+      "solgaleo"
+    ],
+    "A3-008": [
+      "solgaleo"
+    ],
+    "A3-009": [
+      "solgaleo"
+    ],
+    "A3-010": [
+      "lunala"
+    ],
+    "A3-011": [
+      "lunala"
+    ],
+    "A3-012": [
+      "lunala"
+    ],
+    "A3-013": [
+      "lunala"
+    ],
+    "A3-014": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-015": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-016": [
+      "lunala"
+    ],
+    "A3-017": [
+      "lunala"
+    ],
+    "A3-018": [
+      "solgaleo"
+    ],
+    "A3-019": [
+      "solgaleo"
+    ],
+    "A3-020": [
+      "solgaleo"
+    ],
+    "A3-021": [
+      "solgaleo"
+    ],
+    "A3-022": [
+      "solgaleo"
+    ],
+    "A3-023": [
+      "solgaleo"
+    ],
+    "A3-024": [
+      "solgaleo"
+    ],
+    "A3-025": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-026": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-027": [
+      "lunala"
+    ],
+    "A3-028": [
+      "solgaleo"
+    ],
+    "A3-029": [
+      "solgaleo"
+    ],
+    "A3-030": [
+      "solgaleo"
+    ],
+    "A3-031": [
+      "lunala"
+    ],
+    "A3-032": [
+      "solgaleo"
+    ],
+    "A3-033": [
+      "solgaleo"
+    ],
+    "A3-034": [
+      "lunala"
+    ],
+    "A3-035": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-036": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-037": [
+      "lunala"
+    ],
+    "A3-038": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-039": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-040": [
+      "lunala"
+    ],
+    "A3-041": [
+      "lunala"
+    ],
+    "A3-042": [
+      "solgaleo"
+    ],
+    "A3-043": [
+      "solgaleo"
+    ],
+    "A3-044": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-045": [
+      "lunala"
+    ],
+    "A3-046": [
+      "solgaleo"
+    ],
+    "A3-047": [
+      "lunala"
+    ],
+    "A3-048": [
+      "lunala"
+    ],
+    "A3-049": [
+      "solgaleo"
+    ],
+    "A3-050": [
+      "lunala"
+    ],
+    "A3-051": [
+      "lunala"
+    ],
+    "A3-052": [
+      "solgaleo"
+    ],
+    "A3-053": [
+      "solgaleo"
+    ],
+    "A3-054": [
+      "lunala"
+    ],
+    "A3-055": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-056": [
+      "lunala"
+    ],
+    "A3-057": [
+      "solgaleo"
+    ],
+    "A3-058": [
+      "solgaleo"
+    ],
+    "A3-059": [
+      "solgaleo"
+    ],
+    "A3-060": [
+      "solgaleo"
+    ],
+    "A3-061": [
+      "solgaleo"
+    ],
+    "A3-062": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-063": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-064": [
+      "lunala"
+    ],
+    "A3-065": [
+      "lunala"
+    ],
+    "A3-066": [
+      "solgaleo"
+    ],
+    "A3-067": [
+      "lunala"
+    ],
+    "A3-068": [
+      "solgaleo"
+    ],
+    "A3-069": [
+      "solgaleo"
+    ],
+    "A3-070": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-071": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-072": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-073": [
+      "lunala"
+    ],
+    "A3-074": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-075": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-076": [
+      "solgaleo"
+    ],
+    "A3-077": [
+      "lunala"
+    ],
+    "A3-078": [
+      "solgaleo"
+    ],
+    "A3-079": [
+      "solgaleo"
+    ],
+    "A3-080": [
+      "solgaleo"
+    ],
+    "A3-081": [
+      "solgaleo"
+    ],
+    "A3-082": [
+      "solgaleo"
+    ],
+    "A3-083": [
+      "lunala"
+    ],
+    "A3-084": [
+      "lunala"
+    ],
+    "A3-085": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-086": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-087": [
+      "lunala"
+    ],
+    "A3-088": [
+      "lunala"
+    ],
+    "A3-089": [
+      "lunala"
+    ],
+    "A3-090": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-091": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-092": [
+      "solgaleo"
+    ],
+    "A3-093": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-094": [
+      "lunala"
+    ],
+    "A3-095": [
+      "lunala"
+    ],
+    "A3-096": [
+      "lunala"
+    ],
+    "A3-097": [
+      "solgaleo"
+    ],
+    "A3-098": [
+      "lunala"
+    ],
+    "A3-099": [
+      "solgaleo"
+    ],
+    "A3-100": [
+      "solgaleo"
+    ],
+    "A3-101": [
+      "lunala"
+    ],
+    "A3-102": [
+      "solgaleo"
+    ],
+    "A3-103": [
+      "solgaleo"
+    ],
+    "A3-104": [
+      "lunala"
+    ],
+    "A3-105": [
+      "lunala"
+    ],
+    "A3-106": [
+      "lunala"
+    ],
+    "A3-107": [
+      "lunala"
+    ],
+    "A3-108": [
+      "solgaleo"
+    ],
+    "A3-109": [
+      "solgaleo"
+    ],
+    "A3-110": [
+      "lunala"
+    ],
+    "A3-111": [
+      "lunala"
+    ],
+    "A3-112": [
+      "lunala"
+    ],
+    "A3-113": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-114": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-115": [
+      "lunala"
+    ],
+    "A3-116": [
+      "lunala"
+    ],
+    "A3-117": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-118": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-119": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-120": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-121": [
+      "solgaleo"
+    ],
+    "A3-122": [
+      "solgaleo"
+    ],
+    "A3-123": [
+      "solgaleo"
+    ],
+    "A3-124": [
+      "solgaleo"
+    ],
+    "A3-125": [
+      "lunala"
+    ],
+    "A3-126": [
+      "lunala"
+    ],
+    "A3-127": [
+      "lunala"
+    ],
+    "A3-128": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-129": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-130": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-131": [
+      "solgaleo"
+    ],
+    "A3-132": [
+      "solgaleo"
+    ],
+    "A3-133": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-134": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-135": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-136": [
+      "solgaleo"
+    ],
+    "A3-137": [
+      "solgaleo"
+    ],
+    "A3-138": [
+      "lunala"
+    ],
+    "A3-139": [
+      "lunala"
+    ],
+    "A3-140": [
+      "lunala"
+    ],
+    "A3-141": [
+      "solgaleo"
     ],
     "A3-142": [
       "solgaleo",
@@ -349,6 +3224,108 @@
     "A3-155": [
       "solgaleo"
     ],
+    "A3-156": [
+      "lunala"
+    ],
+    "A3-157": [
+      "lunala"
+    ],
+    "A3-158": [
+      "solgaleo"
+    ],
+    "A3-159": [
+      "solgaleo"
+    ],
+    "A3-160": [
+      "lunala"
+    ],
+    "A3-161": [
+      "lunala"
+    ],
+    "A3-162": [
+      "lunala"
+    ],
+    "A3-163": [
+      "lunala"
+    ],
+    "A3-164": [
+      "lunala"
+    ],
+    "A3-165": [
+      "solgaleo"
+    ],
+    "A3-166": [
+      "solgaleo"
+    ],
+    "A3-167": [
+      "solgaleo"
+    ],
+    "A3-168": [
+      "solgaleo"
+    ],
+    "A3-169": [
+      "solgaleo"
+    ],
+    "A3-170": [
+      "lunala"
+    ],
+    "A3-171": [
+      "lunala"
+    ],
+    "A3-172": [
+      "solgaleo"
+    ],
+    "A3-173": [
+      "solgaleo"
+    ],
+    "A3-174": [
+      "lunala"
+    ],
+    "A3-175": [
+      "solgaleo"
+    ],
+    "A3-176": [
+      "solgaleo"
+    ],
+    "A3-177": [
+      "lunala"
+    ],
+    "A3-178": [
+      "lunala"
+    ],
+    "A3-179": [
+      "solgaleo"
+    ],
+    "A3-180": [
+      "lunala"
+    ],
+    "A3-181": [
+      "solgaleo"
+    ],
+    "A3-182": [
+      "solgaleo"
+    ],
+    "A3-183": [
+      "solgaleo"
+    ],
+    "A3-184": [
+      "lunala"
+    ],
+    "A3-185": [
+      "solgaleo"
+    ],
+    "A3-186": [
+      "lunala"
+    ],
+    "A3-187": [
+      "lunala"
+    ],
+    "A3-188": [
+      "lunala"
+    ],
+    "A3-189": [
+      "solgaleo"
+    ],
     "A3-190": [
       "lunala"
     ],
@@ -373,62 +3350,1241 @@
     "A3-197": [
       "solgaleo"
     ],
+    "A3-198": [
+      "lunala"
+    ],
+    "A3-199": [
+      "solgaleo"
+    ],
+    "A3-200": [
+      "solgaleo"
+    ],
+    "A3-201": [
+      "solgaleo"
+    ],
+    "A3-202": [
+      "lunala"
+    ],
+    "A3-203": [
+      "solgaleo"
+    ],
+    "A3-204": [
+      "lunala"
+    ],
+    "A3-205": [
+      "lunala"
+    ],
+    "A3-206": [
+      "lunala"
+    ],
+    "A3-207": [
+      "solgaleo"
+    ],
     "A3-208": [
       "lunala"
     ],
     "A3-209": [
       "solgaleo"
     ],
+    "A3-210": [
+      "solgaleo"
+    ],
+    "A3-211": [
+      "solgaleo"
+    ],
+    "A3-212": [
+      "solgaleo"
+    ],
+    "A3-213": [
+      "lunala"
+    ],
+    "A3-214": [
+      "lunala"
+    ],
+    "A3-215": [
+      "lunala"
+    ],
+    "A3-216": [
+      "lunala"
+    ],
+    "A3-217": [
+      "lunala"
+    ],
+    "A3-218": [
+      "solgaleo"
+    ],
+    "A3-219": [
+      "solgaleo"
+    ],
+    "A3-220": [
+      "lunala"
+    ],
+    "A3-221": [
+      "lunala"
+    ],
+    "A3-222": [
+      "lunala"
+    ],
+    "A3-223": [
+      "solgaleo"
+    ],
+    "A3-224": [
+      "solgaleo"
+    ],
+    "A3-225": [
+      "solgaleo"
+    ],
+    "A3-226": [
+      "lunala"
+    ],
+    "A3-227": [
+      "lunala"
+    ],
+    "A3-228": [
+      "solgaleo"
+    ],
+    "A3-229": [
+      "solgaleo"
+    ],
+    "A3-230": [
+      "solgaleo"
+    ],
+    "A3-231": [
+      "lunala"
+    ],
+    "A3-232": [
+      "lunala"
+    ],
+    "A3-233": [
+      "solgaleo"
+    ],
+    "A3-234": [
+      "lunala"
+    ],
+    "A3-235": [
+      "solgaleo"
+    ],
+    "A3-236": [
+      "lunala"
+    ],
+    "A3-237": [
+      "solgaleo"
+    ],
+    "A3-238": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3-239": [
+      "solgaleo",
+      "lunala"
+    ],
+    "A3a-001": [
+      "extradimensional"
+    ],
+    "A3a-002": [
+      "extradimensional"
+    ],
+    "A3a-003": [
+      "extradimensional"
+    ],
+    "A3a-004": [
+      "extradimensional"
+    ],
+    "A3a-005": [
+      "extradimensional"
+    ],
+    "A3a-006": [
+      "extradimensional"
+    ],
+    "A3a-007": [
+      "extradimensional"
+    ],
+    "A3a-008": [
+      "extradimensional"
+    ],
+    "A3a-009": [
+      "extradimensional"
+    ],
+    "A3a-010": [
+      "extradimensional"
+    ],
+    "A3a-011": [
+      "extradimensional"
+    ],
+    "A3a-012": [
+      "extradimensional"
+    ],
+    "A3a-013": [
+      "extradimensional"
+    ],
+    "A3a-014": [
+      "extradimensional"
+    ],
+    "A3a-015": [
+      "extradimensional"
+    ],
+    "A3a-016": [
+      "extradimensional"
+    ],
+    "A3a-017": [
+      "extradimensional"
+    ],
+    "A3a-018": [
+      "extradimensional"
+    ],
+    "A3a-019": [
+      "extradimensional"
+    ],
+    "A3a-020": [
+      "extradimensional"
+    ],
+    "A3a-021": [
+      "extradimensional"
+    ],
+    "A3a-022": [
+      "extradimensional"
+    ],
+    "A3a-023": [
+      "extradimensional"
+    ],
+    "A3a-024": [
+      "extradimensional"
+    ],
+    "A3a-025": [
+      "extradimensional"
+    ],
+    "A3a-026": [
+      "extradimensional"
+    ],
+    "A3a-027": [
+      "extradimensional"
+    ],
+    "A3a-028": [
+      "extradimensional"
+    ],
+    "A3a-029": [
+      "extradimensional"
+    ],
+    "A3a-030": [
+      "extradimensional"
+    ],
+    "A3a-031": [
+      "extradimensional"
+    ],
+    "A3a-032": [
+      "extradimensional"
+    ],
+    "A3a-033": [
+      "extradimensional"
+    ],
+    "A3a-034": [
+      "extradimensional"
+    ],
+    "A3a-035": [
+      "extradimensional"
+    ],
+    "A3a-036": [
+      "extradimensional"
+    ],
+    "A3a-037": [
+      "extradimensional"
+    ],
+    "A3a-038": [
+      "extradimensional"
+    ],
+    "A3a-039": [
+      "extradimensional"
+    ],
+    "A3a-040": [
+      "extradimensional"
+    ],
+    "A3a-041": [
+      "extradimensional"
+    ],
+    "A3a-042": [
+      "extradimensional"
+    ],
+    "A3a-043": [
+      "extradimensional"
+    ],
+    "A3a-044": [
+      "extradimensional"
+    ],
+    "A3a-045": [
+      "extradimensional"
+    ],
+    "A3a-046": [
+      "extradimensional"
+    ],
+    "A3a-047": [
+      "extradimensional"
+    ],
+    "A3a-048": [
+      "extradimensional"
+    ],
+    "A3a-049": [
+      "extradimensional"
+    ],
+    "A3a-050": [
+      "extradimensional"
+    ],
+    "A3a-051": [
+      "extradimensional"
+    ],
+    "A3a-052": [
+      "extradimensional"
+    ],
+    "A3a-053": [
+      "extradimensional"
+    ],
+    "A3a-054": [
+      "extradimensional"
+    ],
+    "A3a-055": [
+      "extradimensional"
+    ],
+    "A3a-056": [
+      "extradimensional"
+    ],
+    "A3a-057": [
+      "extradimensional"
+    ],
+    "A3a-058": [
+      "extradimensional"
+    ],
+    "A3a-059": [
+      "extradimensional"
+    ],
+    "A3a-060": [
+      "extradimensional"
+    ],
+    "A3a-061": [
+      "extradimensional"
+    ],
+    "A3a-062": [
+      "extradimensional"
+    ],
     "A3a-063": [
-      "booster"
+      "extradimensional"
     ],
     "A3a-064": [
-      "booster"
+      "extradimensional"
     ],
     "A3a-065": [
-      "booster"
+      "extradimensional"
     ],
     "A3a-066": [
-      "booster"
+      "extradimensional"
     ],
     "A3a-067": [
-      "booster"
+      "extradimensional"
     ],
     "A3a-068": [
-      "booster"
+      "extradimensional"
     ],
     "A3a-069": [
-      "booster"
+      "extradimensional"
+    ],
+    "A3a-070": [
+      "extradimensional"
+    ],
+    "A3a-071": [
+      "extradimensional"
+    ],
+    "A3a-072": [
+      "extradimensional"
+    ],
+    "A3a-073": [
+      "extradimensional"
+    ],
+    "A3a-074": [
+      "extradimensional"
+    ],
+    "A3a-075": [
+      "extradimensional"
+    ],
+    "A3a-076": [
+      "extradimensional"
+    ],
+    "A3a-077": [
+      "extradimensional"
+    ],
+    "A3a-078": [
+      "extradimensional"
+    ],
+    "A3a-079": [
+      "extradimensional"
+    ],
+    "A3a-080": [
+      "extradimensional"
     ],
     "A3a-081": [
-      "booster"
+      "extradimensional"
     ],
     "A3a-082": [
-      "booster"
+      "extradimensional"
     ],
     "A3a-083": [
-      "booster"
+      "extradimensional"
+    ],
+    "A3a-084": [
+      "extradimensional"
+    ],
+    "A3a-085": [
+      "extradimensional"
+    ],
+    "A3a-086": [
+      "extradimensional"
+    ],
+    "A3a-087": [
+      "extradimensional"
+    ],
+    "A3a-088": [
+      "extradimensional"
+    ],
+    "A3a-089": [
+      "extradimensional"
+    ],
+    "A3a-090": [
+      "extradimensional"
+    ],
+    "A3a-091": [
+      "extradimensional"
+    ],
+    "A3a-092": [
+      "extradimensional"
+    ],
+    "A3a-093": [
+      "extradimensional"
+    ],
+    "A3a-094": [
+      "extradimensional"
+    ],
+    "A3a-095": [
+      "extradimensional"
+    ],
+    "A3a-096": [
+      "extradimensional"
+    ],
+    "A3a-097": [
+      "extradimensional"
+    ],
+    "A3a-098": [
+      "extradimensional"
+    ],
+    "A3a-099": [
+      "extradimensional"
+    ],
+    "A3a-100": [
+      "extradimensional"
+    ],
+    "A3a-101": [
+      "extradimensional"
+    ],
+    "A3a-102": [
+      "extradimensional"
+    ],
+    "A3a-103": [
+      "extradimensional"
+    ],
+    "A3b-001": [
+      "eevee"
+    ],
+    "A3b-002": [
+      "eevee"
+    ],
+    "A3b-003": [
+      "eevee"
+    ],
+    "A3b-004": [
+      "eevee"
+    ],
+    "A3b-005": [
+      "eevee"
+    ],
+    "A3b-006": [
+      "eevee"
+    ],
+    "A3b-007": [
+      "eevee"
+    ],
+    "A3b-008": [
+      "eevee"
+    ],
+    "A3b-009": [
+      "eevee"
+    ],
+    "A3b-010": [
+      "eevee"
+    ],
+    "A3b-011": [
+      "eevee"
+    ],
+    "A3b-012": [
+      "eevee"
+    ],
+    "A3b-013": [
+      "eevee"
+    ],
+    "A3b-014": [
+      "eevee"
+    ],
+    "A3b-015": [
+      "eevee"
+    ],
+    "A3b-016": [
+      "eevee"
+    ],
+    "A3b-017": [
+      "eevee"
+    ],
+    "A3b-018": [
+      "eevee"
+    ],
+    "A3b-019": [
+      "eevee"
+    ],
+    "A3b-020": [
+      "eevee"
+    ],
+    "A3b-021": [
+      "eevee"
+    ],
+    "A3b-022": [
+      "eevee"
+    ],
+    "A3b-023": [
+      "eevee"
+    ],
+    "A3b-024": [
+      "eevee"
+    ],
+    "A3b-025": [
+      "eevee"
+    ],
+    "A3b-026": [
+      "eevee"
+    ],
+    "A3b-027": [
+      "eevee"
+    ],
+    "A3b-028": [
+      "eevee"
+    ],
+    "A3b-029": [
+      "eevee"
+    ],
+    "A3b-030": [
+      "eevee"
+    ],
+    "A3b-031": [
+      "eevee"
+    ],
+    "A3b-032": [
+      "eevee"
+    ],
+    "A3b-033": [
+      "eevee"
+    ],
+    "A3b-034": [
+      "eevee"
+    ],
+    "A3b-035": [
+      "eevee"
+    ],
+    "A3b-036": [
+      "eevee"
+    ],
+    "A3b-037": [
+      "eevee"
+    ],
+    "A3b-038": [
+      "eevee"
+    ],
+    "A3b-039": [
+      "eevee"
+    ],
+    "A3b-040": [
+      "eevee"
+    ],
+    "A3b-041": [
+      "eevee"
+    ],
+    "A3b-042": [
+      "eevee"
+    ],
+    "A3b-043": [
+      "eevee"
+    ],
+    "A3b-044": [
+      "eevee"
+    ],
+    "A3b-045": [
+      "eevee"
+    ],
+    "A3b-046": [
+      "eevee"
+    ],
+    "A3b-047": [
+      "eevee"
+    ],
+    "A3b-048": [
+      "eevee"
+    ],
+    "A3b-049": [
+      "eevee"
+    ],
+    "A3b-050": [
+      "eevee"
+    ],
+    "A3b-051": [
+      "eevee"
+    ],
+    "A3b-052": [
+      "eevee"
+    ],
+    "A3b-053": [
+      "eevee"
+    ],
+    "A3b-054": [
+      "eevee"
+    ],
+    "A3b-055": [
+      "eevee"
+    ],
+    "A3b-056": [
+      "eevee"
+    ],
+    "A3b-057": [
+      "eevee"
+    ],
+    "A3b-058": [
+      "eevee"
+    ],
+    "A3b-059": [
+      "eevee"
+    ],
+    "A3b-060": [
+      "eevee"
+    ],
+    "A3b-061": [
+      "eevee"
+    ],
+    "A3b-062": [
+      "eevee"
+    ],
+    "A3b-063": [
+      "eevee"
+    ],
+    "A3b-064": [
+      "eevee"
+    ],
+    "A3b-065": [
+      "eevee"
     ],
     "A3b-066": [
-      "booster"
+      "eevee"
     ],
     "A3b-067": [
-      "booster"
+      "eevee"
     ],
     "A3b-068": [
-      "booster"
+      "eevee"
     ],
     "A3b-069": [
-      "booster"
+      "eevee"
+    ],
+    "A3b-070": [
+      "eevee"
+    ],
+    "A3b-071": [
+      "eevee"
+    ],
+    "A3b-072": [
+      "eevee"
+    ],
+    "A3b-073": [
+      "eevee"
+    ],
+    "A3b-074": [
+      "eevee"
+    ],
+    "A3b-075": [
+      "eevee"
+    ],
+    "A3b-076": [
+      "eevee"
+    ],
+    "A3b-077": [
+      "eevee"
+    ],
+    "A3b-078": [
+      "eevee"
+    ],
+    "A3b-079": [
+      "eevee"
+    ],
+    "A3b-080": [
+      "eevee"
+    ],
+    "A3b-081": [
+      "eevee"
+    ],
+    "A3b-082": [
+      "eevee"
+    ],
+    "A3b-083": [
+      "eevee"
+    ],
+    "A3b-084": [
+      "eevee"
     ],
     "A3b-085": [
-      "booster"
+      "eevee"
     ],
     "A3b-086": [
-      "booster"
+      "eevee"
+    ],
+    "A3b-087": [
+      "eevee"
+    ],
+    "A3b-088": [
+      "eevee"
+    ],
+    "A3b-089": [
+      "eevee"
+    ],
+    "A3b-090": [
+      "eevee"
+    ],
+    "A3b-091": [
+      "eevee"
+    ],
+    "A3b-092": [
+      "eevee"
+    ],
+    "A3b-093": [
+      "eevee"
+    ],
+    "A3b-094": [
+      "eevee"
+    ],
+    "A3b-095": [
+      "eevee"
+    ],
+    "A3b-096": [
+      "eevee"
+    ],
+    "A3b-097": [
+      "eevee"
+    ],
+    "A3b-098": [
+      "eevee"
+    ],
+    "A3b-099": [
+      "eevee"
+    ],
+    "A3b-100": [
+      "eevee"
+    ],
+    "A3b-101": [
+      "eevee"
+    ],
+    "A3b-102": [
+      "eevee"
+    ],
+    "A3b-103": [
+      "eevee"
+    ],
+    "A3b-104": [
+      "eevee"
+    ],
+    "A3b-105": [
+      "eevee"
+    ],
+    "A3b-106": [
+      "eevee"
     ],
     "A3b-107": [
-      "booster"
+      "eevee"
+    ],
+    "A4-001": [
+      "lugia"
+    ],
+    "A4-002": [
+      "lugia"
+    ],
+    "A4-003": [
+      "lugia"
+    ],
+    "A4-004": [
+      "ho-oh"
+    ],
+    "A4-005": [
+      "ho-oh"
+    ],
+    "A4-006": [
+      "lugia"
+    ],
+    "A4-007": [
+      "lugia"
+    ],
+    "A4-008": [
+      "lugia"
+    ],
+    "A4-009": [
+      "lugia"
+    ],
+    "A4-010": [
+      "lugia"
+    ],
+    "A4-011": [
+      "lugia"
+    ],
+    "A4-012": [
+      "lugia"
+    ],
+    "A4-013": [
+      "ho-oh"
+    ],
+    "A4-014": [
+      "ho-oh"
+    ],
+    "A4-015": [
+      "ho-oh"
+    ],
+    "A4-016": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-017": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-018": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-019": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-020": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-021": [
+      "lugia"
+    ],
+    "A4-022": [
+      "ho-oh"
+    ],
+    "A4-023": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-024": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-025": [
+      "lugia"
+    ],
+    "A4-026": [
+      "lugia"
+    ],
+    "A4-027": [
+      "lugia"
+    ],
+    "A4-028": [
+      "lugia"
+    ],
+    "A4-029": [
+      "lugia"
+    ],
+    "A4-030": [
+      "ho-oh"
+    ],
+    "A4-031": [
+      "ho-oh"
+    ],
+    "A4-032": [
+      "ho-oh"
+    ],
+    "A4-033": [
+      "ho-oh"
+    ],
+    "A4-034": [
+      "ho-oh"
+    ],
+    "A4-035": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-036": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-037": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-038": [
+      "lugia"
+    ],
+    "A4-039": [
+      "lugia"
+    ],
+    "A4-040": [
+      "lugia"
+    ],
+    "A4-041": [
+      "lugia"
+    ],
+    "A4-042": [
+      "lugia"
+    ],
+    "A4-043": [
+      "lugia"
+    ],
+    "A4-044": [
+      "lugia"
+    ],
+    "A4-045": [
+      "lugia"
+    ],
+    "A4-046": [
+      "ho-oh"
+    ],
+    "A4-047": [
+      "ho-oh"
+    ],
+    "A4-048": [
+      "ho-oh"
+    ],
+    "A4-049": [
+      "ho-oh"
+    ],
+    "A4-050": [
+      "ho-oh"
+    ],
+    "A4-051": [
+      "lugia"
+    ],
+    "A4-052": [
+      "lugia"
+    ],
+    "A4-053": [
+      "lugia"
+    ],
+    "A4-054": [
+      "lugia"
+    ],
+    "A4-055": [
+      "lugia"
+    ],
+    "A4-056": [
+      "lugia"
+    ],
+    "A4-057": [
+      "ho-oh"
+    ],
+    "A4-058": [
+      "lugia"
+    ],
+    "A4-059": [
+      "lugia"
+    ],
+    "A4-060": [
+      "lugia"
+    ],
+    "A4-061": [
+      "lugia"
+    ],
+    "A4-062": [
+      "ho-oh"
+    ],
+    "A4-063": [
+      "ho-oh"
+    ],
+    "A4-064": [
+      "lugia"
+    ],
+    "A4-065": [
+      "lugia"
+    ],
+    "A4-066": [
+      "lugia"
+    ],
+    "A4-067": [
+      "lugia"
+    ],
+    "A4-068": [
+      "lugia"
+    ],
+    "A4-069": [
+      "lugia"
+    ],
+    "A4-070": [
+      "lugia"
+    ],
+    "A4-071": [
+      "ho-oh"
+    ],
+    "A4-072": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-073": [
+      "lugia"
+    ],
+    "A4-074": [
+      "lugia"
+    ],
+    "A4-075": [
+      "ho-oh"
+    ],
+    "A4-076": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-077": [
+      "lugia"
+    ],
+    "A4-078": [
+      "ho-oh"
+    ],
+    "A4-079": [
+      "ho-oh"
+    ],
+    "A4-080": [
+      "ho-oh"
+    ],
+    "A4-081": [
+      "lugia"
+    ],
+    "A4-082": [
+      "lugia"
+    ],
+    "A4-083": [
+      "lugia"
+    ],
+    "A4-084": [
+      "ho-oh"
+    ],
+    "A4-085": [
+      "lugia"
+    ],
+    "A4-086": [
+      "lugia"
+    ],
+    "A4-087": [
+      "ho-oh"
+    ],
+    "A4-088": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-089": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-090": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-091": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-092": [
+      "ho-oh"
+    ],
+    "A4-093": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-094": [
+      "ho-oh"
+    ],
+    "A4-095": [
+      "ho-oh"
+    ],
+    "A4-096": [
+      "ho-oh"
+    ],
+    "A4-097": [
+      "ho-oh"
+    ],
+    "A4-098": [
+      "ho-oh"
+    ],
+    "A4-099": [
+      "ho-oh"
+    ],
+    "A4-100": [
+      "ho-oh"
+    ],
+    "A4-101": [
+      "ho-oh"
+    ],
+    "A4-102": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-103": [
+      "ho-oh"
+    ],
+    "A4-104": [
+      "ho-oh"
+    ],
+    "A4-105": [
+      "lugia"
+    ],
+    "A4-106": [
+      "lugia"
+    ],
+    "A4-107": [
+      "ho-oh"
+    ],
+    "A4-108": [
+      "ho-oh"
+    ],
+    "A4-109": [
+      "ho-oh"
+    ],
+    "A4-110": [
+      "ho-oh"
+    ],
+    "A4-111": [
+      "ho-oh"
+    ],
+    "A4-112": [
+      "ho-oh"
+    ],
+    "A4-113": [
+      "lugia"
+    ],
+    "A4-114": [
+      "lugia"
+    ],
+    "A4-115": [
+      "lugia"
+    ],
+    "A4-116": [
+      "lugia"
+    ],
+    "A4-117": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-118": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-119": [
+      "ho-oh"
+    ],
+    "A4-120": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-121": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-122": [
+      "ho-oh"
+    ],
+    "A4-123": [
+      "lugia"
+    ],
+    "A4-124": [
+      "ho-oh"
+    ],
+    "A4-125": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-126": [
+      "ho-oh"
+    ],
+    "A4-127": [
+      "ho-oh"
+    ],
+    "A4-128": [
+      "ho-oh"
+    ],
+    "A4-129": [
+      "ho-oh"
+    ],
+    "A4-130": [
+      "ho-oh"
+    ],
+    "A4-131": [
+      "ho-oh"
+    ],
+    "A4-132": [
+      "ho-oh"
+    ],
+    "A4-133": [
+      "ho-oh"
+    ],
+    "A4-134": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-135": [
+      "lugia"
+    ],
+    "A4-136": [
+      "lugia"
+    ],
+    "A4-137": [
+      "lugia"
+    ],
+    "A4-138": [
+      "ho-oh"
+    ],
+    "A4-139": [
+      "ho-oh"
+    ],
+    "A4-140": [
+      "ho-oh"
+    ],
+    "A4-141": [
+      "ho-oh"
+    ],
+    "A4-142": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-143": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-144": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-145": [
+      "ho-oh"
+    ],
+    "A4-146": [
+      "ho-oh"
+    ],
+    "A4-147": [
+      "ho-oh"
+    ],
+    "A4-148": [
+      "lugia"
+    ],
+    "A4-149": [
+      "lugia"
+    ],
+    "A4-150": [
+      "lugia",
+      "ho-oh"
     ],
     "A4-151": [
       "lugia"
@@ -443,8 +4599,8 @@
       "ho-oh"
     ],
     "A4-155": [
-      "ho-oh",
-      "lugia"
+      "lugia",
+      "ho-oh"
     ],
     "A4-156": [
       "lugia"
@@ -464,6 +4620,108 @@
     "A4-161": [
       "ho-oh"
     ],
+    "A4-162": [
+      "lugia"
+    ],
+    "A4-163": [
+      "lugia"
+    ],
+    "A4-164": [
+      "ho-oh"
+    ],
+    "A4-165": [
+      "lugia"
+    ],
+    "A4-166": [
+      "ho-oh"
+    ],
+    "A4-167": [
+      "ho-oh"
+    ],
+    "A4-168": [
+      "lugia"
+    ],
+    "A4-169": [
+      "lugia"
+    ],
+    "A4-170": [
+      "ho-oh"
+    ],
+    "A4-171": [
+      "lugia"
+    ],
+    "A4-172": [
+      "lugia"
+    ],
+    "A4-173": [
+      "ho-oh"
+    ],
+    "A4-174": [
+      "lugia"
+    ],
+    "A4-175": [
+      "lugia"
+    ],
+    "A4-176": [
+      "ho-oh"
+    ],
+    "A4-177": [
+      "ho-oh"
+    ],
+    "A4-178": [
+      "lugia"
+    ],
+    "A4-179": [
+      "ho-oh"
+    ],
+    "A4-180": [
+      "lugia"
+    ],
+    "A4-181": [
+      "ho-oh"
+    ],
+    "A4-182": [
+      "ho-oh"
+    ],
+    "A4-183": [
+      "ho-oh"
+    ],
+    "A4-184": [
+      "lugia"
+    ],
+    "A4-185": [
+      "ho-oh"
+    ],
+    "A4-186": [
+      "lugia"
+    ],
+    "A4-187": [
+      "ho-oh"
+    ],
+    "A4-188": [
+      "lugia"
+    ],
+    "A4-189": [
+      "lugia"
+    ],
+    "A4-190": [
+      "lugia"
+    ],
+    "A4-191": [
+      "ho-oh"
+    ],
+    "A4-192": [
+      "ho-oh"
+    ],
+    "A4-193": [
+      "ho-oh"
+    ],
+    "A4-194": [
+      "ho-oh"
+    ],
+    "A4-195": [
+      "lugia"
+    ],
     "A4-196": [
       "lugia"
     ],
@@ -482,318 +4740,6116 @@
     "A4-201": [
       "ho-oh"
     ],
+    "A4-202": [
+      "lugia"
+    ],
+    "A4-203": [
+      "lugia"
+    ],
+    "A4-204": [
+      "lugia"
+    ],
+    "A4-205": [
+      "lugia"
+    ],
+    "A4-206": [
+      "ho-oh"
+    ],
+    "A4-207": [
+      "ho-oh"
+    ],
+    "A4-208": [
+      "ho-oh"
+    ],
+    "A4-209": [
+      "ho-oh"
+    ],
+    "A4-210": [
+      "ho-oh"
+    ],
+    "A4-211": [
+      "lugia"
+    ],
+    "A4-212": [
+      "ho-oh"
+    ],
+    "A4-213": [
+      "ho-oh"
+    ],
+    "A4-214": [
+      "lugia"
+    ],
+    "A4-215": [
+      "lugia"
+    ],
+    "A4-216": [
+      "lugia"
+    ],
+    "A4-217": [
+      "lugia"
+    ],
+    "A4-218": [
+      "lugia"
+    ],
+    "A4-219": [
+      "lugia"
+    ],
+    "A4-220": [
+      "ho-oh"
+    ],
+    "A4-221": [
+      "ho-oh"
+    ],
+    "A4-222": [
+      "ho-oh"
+    ],
+    "A4-223": [
+      "lugia"
+    ],
+    "A4-224": [
+      "lugia"
+    ],
+    "A4-225": [
+      "lugia"
+    ],
+    "A4-226": [
+      "ho-oh"
+    ],
+    "A4-227": [
+      "ho-oh"
+    ],
+    "A4-228": [
+      "ho-oh"
+    ],
+    "A4-229": [
+      "lugia"
+    ],
+    "A4-230": [
+      "ho-oh"
+    ],
+    "A4-231": [
+      "ho-oh"
+    ],
+    "A4-232": [
+      "ho-oh"
+    ],
+    "A4-233": [
+      "ho-oh"
+    ],
+    "A4-234": [
+      "lugia"
+    ],
+    "A4-235": [
+      "lugia"
+    ],
+    "A4-236": [
+      "lugia"
+    ],
+    "A4-237": [
+      "ho-oh"
+    ],
+    "A4-238": [
+      "lugia"
+    ],
+    "A4-239": [
+      "ho-oh"
+    ],
+    "A4-240": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4-241": [
+      "lugia",
+      "ho-oh"
+    ],
+    "A4a-001": [
+      "secluded"
+    ],
+    "A4a-002": [
+      "secluded"
+    ],
+    "A4a-003": [
+      "secluded"
+    ],
+    "A4a-004": [
+      "secluded"
+    ],
+    "A4a-005": [
+      "secluded"
+    ],
+    "A4a-006": [
+      "secluded"
+    ],
+    "A4a-007": [
+      "secluded"
+    ],
+    "A4a-008": [
+      "secluded"
+    ],
+    "A4a-009": [
+      "secluded"
+    ],
+    "A4a-010": [
+      "secluded"
+    ],
+    "A4a-011": [
+      "secluded"
+    ],
+    "A4a-012": [
+      "secluded"
+    ],
+    "A4a-013": [
+      "secluded"
+    ],
+    "A4a-014": [
+      "secluded"
+    ],
+    "A4a-015": [
+      "secluded"
+    ],
+    "A4a-016": [
+      "secluded"
+    ],
+    "A4a-017": [
+      "secluded"
+    ],
+    "A4a-018": [
+      "secluded"
+    ],
+    "A4a-019": [
+      "secluded"
+    ],
+    "A4a-020": [
+      "secluded"
+    ],
+    "A4a-021": [
+      "secluded"
+    ],
+    "A4a-022": [
+      "secluded"
+    ],
+    "A4a-023": [
+      "secluded"
+    ],
+    "A4a-024": [
+      "secluded"
+    ],
+    "A4a-025": [
+      "secluded"
+    ],
+    "A4a-026": [
+      "secluded"
+    ],
+    "A4a-027": [
+      "secluded"
+    ],
+    "A4a-028": [
+      "secluded"
+    ],
+    "A4a-029": [
+      "secluded"
+    ],
+    "A4a-030": [
+      "secluded"
+    ],
+    "A4a-031": [
+      "secluded"
+    ],
+    "A4a-032": [
+      "secluded"
+    ],
+    "A4a-033": [
+      "secluded"
+    ],
+    "A4a-034": [
+      "secluded"
+    ],
+    "A4a-035": [
+      "secluded"
+    ],
+    "A4a-036": [
+      "secluded"
+    ],
+    "A4a-037": [
+      "secluded"
+    ],
+    "A4a-038": [
+      "secluded"
+    ],
+    "A4a-039": [
+      "secluded"
+    ],
+    "A4a-040": [
+      "secluded"
+    ],
+    "A4a-041": [
+      "secluded"
+    ],
+    "A4a-042": [
+      "secluded"
+    ],
+    "A4a-043": [
+      "secluded"
+    ],
+    "A4a-044": [
+      "secluded"
+    ],
+    "A4a-045": [
+      "secluded"
+    ],
+    "A4a-046": [
+      "secluded"
+    ],
+    "A4a-047": [
+      "secluded"
+    ],
+    "A4a-048": [
+      "secluded"
+    ],
+    "A4a-049": [
+      "secluded"
+    ],
+    "A4a-050": [
+      "secluded"
+    ],
+    "A4a-051": [
+      "secluded"
+    ],
+    "A4a-052": [
+      "secluded"
+    ],
+    "A4a-053": [
+      "secluded"
+    ],
+    "A4a-054": [
+      "secluded"
+    ],
+    "A4a-055": [
+      "secluded"
+    ],
+    "A4a-056": [
+      "secluded"
+    ],
+    "A4a-057": [
+      "secluded"
+    ],
+    "A4a-058": [
+      "secluded"
+    ],
+    "A4a-059": [
+      "secluded"
+    ],
+    "A4a-060": [
+      "secluded"
+    ],
+    "A4a-061": [
+      "secluded"
+    ],
+    "A4a-062": [
+      "secluded"
+    ],
+    "A4a-063": [
+      "secluded"
+    ],
+    "A4a-064": [
+      "secluded"
+    ],
+    "A4a-065": [
+      "secluded"
+    ],
+    "A4a-066": [
+      "secluded"
+    ],
     "A4a-067": [
-      "booster"
+      "secluded"
     ],
     "A4a-068": [
-      "booster"
+      "secluded"
     ],
     "A4a-069": [
-      "booster"
+      "secluded"
     ],
     "A4a-070": [
-      "booster"
+      "secluded"
     ],
     "A4a-071": [
-      "booster"
+      "secluded"
+    ],
+    "A4a-072": [
+      "secluded"
+    ],
+    "A4a-073": [
+      "secluded"
+    ],
+    "A4a-074": [
+      "secluded"
+    ],
+    "A4a-075": [
+      "secluded"
+    ],
+    "A4a-076": [
+      "secluded"
+    ],
+    "A4a-077": [
+      "secluded"
+    ],
+    "A4a-078": [
+      "secluded"
+    ],
+    "A4a-079": [
+      "secluded"
+    ],
+    "A4a-080": [
+      "secluded"
+    ],
+    "A4a-081": [
+      "secluded"
+    ],
+    "A4a-082": [
+      "secluded"
     ],
     "A4a-083": [
-      "booster"
+      "secluded"
     ],
     "A4a-084": [
-      "booster"
+      "secluded"
     ],
     "A4a-085": [
-      "booster"
+      "secluded"
+    ],
+    "A4a-086": [
+      "secluded"
+    ],
+    "A4a-087": [
+      "secluded"
+    ],
+    "A4a-088": [
+      "secluded"
+    ],
+    "A4a-089": [
+      "secluded"
+    ],
+    "A4a-090": [
+      "secluded"
+    ],
+    "A4a-091": [
+      "secluded"
+    ],
+    "A4a-092": [
+      "secluded"
+    ],
+    "A4a-093": [
+      "secluded"
+    ],
+    "A4a-094": [
+      "secluded"
+    ],
+    "A4a-095": [
+      "secluded"
+    ],
+    "A4a-096": [
+      "secluded"
+    ],
+    "A4a-097": [
+      "secluded"
+    ],
+    "A4a-098": [
+      "secluded"
+    ],
+    "A4a-099": [
+      "secluded"
+    ],
+    "A4a-100": [
+      "secluded"
+    ],
+    "A4a-101": [
+      "secluded"
+    ],
+    "A4a-102": [
+      "secluded"
+    ],
+    "A4a-103": [
+      "secluded"
+    ],
+    "A4a-104": [
+      "secluded"
+    ],
+    "A4a-105": [
+      "secluded"
+    ],
+    "A4b-001": [
+      "deluxe"
+    ],
+    "A4b-002": [
+      "deluxe"
+    ],
+    "A4b-003": [
+      "deluxe"
+    ],
+    "A4b-004": [
+      "deluxe"
+    ],
+    "A4b-005": [
+      "deluxe"
+    ],
+    "A4b-006": [
+      "deluxe"
+    ],
+    "A4b-007": [
+      "deluxe"
+    ],
+    "A4b-008": [
+      "deluxe"
+    ],
+    "A4b-009": [
+      "deluxe"
+    ],
+    "A4b-010": [
+      "deluxe"
+    ],
+    "A4b-011": [
+      "deluxe"
+    ],
+    "A4b-012": [
+      "deluxe"
+    ],
+    "A4b-013": [
+      "deluxe"
+    ],
+    "A4b-014": [
+      "deluxe"
+    ],
+    "A4b-015": [
+      "deluxe"
+    ],
+    "A4b-016": [
+      "deluxe"
+    ],
+    "A4b-017": [
+      "deluxe"
+    ],
+    "A4b-018": [
+      "deluxe"
+    ],
+    "A4b-019": [
+      "deluxe"
+    ],
+    "A4b-020": [
+      "deluxe"
+    ],
+    "A4b-021": [
+      "deluxe"
+    ],
+    "A4b-022": [
+      "deluxe"
+    ],
+    "A4b-023": [
+      "deluxe"
+    ],
+    "A4b-024": [
+      "deluxe"
+    ],
+    "A4b-025": [
+      "deluxe"
+    ],
+    "A4b-026": [
+      "deluxe"
+    ],
+    "A4b-027": [
+      "deluxe"
+    ],
+    "A4b-028": [
+      "deluxe"
+    ],
+    "A4b-029": [
+      "deluxe"
+    ],
+    "A4b-030": [
+      "deluxe"
+    ],
+    "A4b-031": [
+      "deluxe"
+    ],
+    "A4b-032": [
+      "deluxe"
+    ],
+    "A4b-033": [
+      "deluxe"
+    ],
+    "A4b-034": [
+      "deluxe"
+    ],
+    "A4b-035": [
+      "deluxe"
+    ],
+    "A4b-036": [
+      "deluxe"
+    ],
+    "A4b-037": [
+      "deluxe"
+    ],
+    "A4b-038": [
+      "deluxe"
+    ],
+    "A4b-039": [
+      "deluxe"
+    ],
+    "A4b-040": [
+      "deluxe"
+    ],
+    "A4b-041": [
+      "deluxe"
+    ],
+    "A4b-042": [
+      "deluxe"
+    ],
+    "A4b-043": [
+      "deluxe"
+    ],
+    "A4b-044": [
+      "deluxe"
+    ],
+    "A4b-045": [
+      "deluxe"
+    ],
+    "A4b-046": [
+      "deluxe"
+    ],
+    "A4b-047": [
+      "deluxe"
+    ],
+    "A4b-048": [
+      "deluxe"
+    ],
+    "A4b-049": [
+      "deluxe"
+    ],
+    "A4b-050": [
+      "deluxe"
+    ],
+    "A4b-051": [
+      "deluxe"
+    ],
+    "A4b-052": [
+      "deluxe"
+    ],
+    "A4b-053": [
+      "deluxe"
+    ],
+    "A4b-054": [
+      "deluxe"
+    ],
+    "A4b-055": [
+      "deluxe"
+    ],
+    "A4b-056": [
+      "deluxe"
+    ],
+    "A4b-057": [
+      "deluxe"
+    ],
+    "A4b-058": [
+      "deluxe"
+    ],
+    "A4b-059": [
+      "deluxe"
+    ],
+    "A4b-060": [
+      "deluxe"
+    ],
+    "A4b-061": [
+      "deluxe"
+    ],
+    "A4b-062": [
+      "deluxe"
+    ],
+    "A4b-063": [
+      "deluxe"
+    ],
+    "A4b-064": [
+      "deluxe"
+    ],
+    "A4b-065": [
+      "deluxe"
+    ],
+    "A4b-066": [
+      "deluxe"
+    ],
+    "A4b-067": [
+      "deluxe"
+    ],
+    "A4b-068": [
+      "deluxe"
+    ],
+    "A4b-069": [
+      "deluxe"
+    ],
+    "A4b-070": [
+      "deluxe"
+    ],
+    "A4b-071": [
+      "deluxe"
+    ],
+    "A4b-072": [
+      "deluxe"
+    ],
+    "A4b-073": [
+      "deluxe"
+    ],
+    "A4b-074": [
+      "deluxe"
+    ],
+    "A4b-075": [
+      "deluxe"
+    ],
+    "A4b-076": [
+      "deluxe"
+    ],
+    "A4b-077": [
+      "deluxe"
+    ],
+    "A4b-078": [
+      "deluxe"
+    ],
+    "A4b-079": [
+      "deluxe"
+    ],
+    "A4b-080": [
+      "deluxe"
+    ],
+    "A4b-081": [
+      "deluxe"
+    ],
+    "A4b-082": [
+      "deluxe"
+    ],
+    "A4b-083": [
+      "deluxe"
+    ],
+    "A4b-084": [
+      "deluxe"
+    ],
+    "A4b-085": [
+      "deluxe"
+    ],
+    "A4b-086": [
+      "deluxe"
+    ],
+    "A4b-087": [
+      "deluxe"
+    ],
+    "A4b-088": [
+      "deluxe"
+    ],
+    "A4b-089": [
+      "deluxe"
+    ],
+    "A4b-090": [
+      "deluxe"
+    ],
+    "A4b-091": [
+      "deluxe"
+    ],
+    "A4b-092": [
+      "deluxe"
+    ],
+    "A4b-093": [
+      "deluxe"
+    ],
+    "A4b-094": [
+      "deluxe"
+    ],
+    "A4b-095": [
+      "deluxe"
+    ],
+    "A4b-096": [
+      "deluxe"
+    ],
+    "A4b-097": [
+      "deluxe"
+    ],
+    "A4b-098": [
+      "deluxe"
+    ],
+    "A4b-099": [
+      "deluxe"
+    ],
+    "A4b-100": [
+      "deluxe"
+    ],
+    "A4b-101": [
+      "deluxe"
+    ],
+    "A4b-102": [
+      "deluxe"
+    ],
+    "A4b-103": [
+      "deluxe"
+    ],
+    "A4b-104": [
+      "deluxe"
+    ],
+    "A4b-105": [
+      "deluxe"
+    ],
+    "A4b-106": [
+      "deluxe"
+    ],
+    "A4b-107": [
+      "deluxe"
+    ],
+    "A4b-108": [
+      "deluxe"
+    ],
+    "A4b-109": [
+      "deluxe"
+    ],
+    "A4b-110": [
+      "deluxe"
+    ],
+    "A4b-111": [
+      "deluxe"
+    ],
+    "A4b-112": [
+      "deluxe"
+    ],
+    "A4b-113": [
+      "deluxe"
+    ],
+    "A4b-114": [
+      "deluxe"
+    ],
+    "A4b-115": [
+      "deluxe"
+    ],
+    "A4b-116": [
+      "deluxe"
+    ],
+    "A4b-117": [
+      "deluxe"
+    ],
+    "A4b-118": [
+      "deluxe"
+    ],
+    "A4b-119": [
+      "deluxe"
+    ],
+    "A4b-120": [
+      "deluxe"
+    ],
+    "A4b-121": [
+      "deluxe"
+    ],
+    "A4b-122": [
+      "deluxe"
+    ],
+    "A4b-123": [
+      "deluxe"
+    ],
+    "A4b-124": [
+      "deluxe"
+    ],
+    "A4b-125": [
+      "deluxe"
+    ],
+    "A4b-126": [
+      "deluxe"
+    ],
+    "A4b-127": [
+      "deluxe"
+    ],
+    "A4b-128": [
+      "deluxe"
+    ],
+    "A4b-129": [
+      "deluxe"
+    ],
+    "A4b-130": [
+      "deluxe"
+    ],
+    "A4b-131": [
+      "deluxe"
+    ],
+    "A4b-132": [
+      "deluxe"
+    ],
+    "A4b-133": [
+      "deluxe"
+    ],
+    "A4b-134": [
+      "deluxe"
+    ],
+    "A4b-135": [
+      "deluxe"
+    ],
+    "A4b-136": [
+      "deluxe"
+    ],
+    "A4b-137": [
+      "deluxe"
+    ],
+    "A4b-138": [
+      "deluxe"
+    ],
+    "A4b-139": [
+      "deluxe"
+    ],
+    "A4b-140": [
+      "deluxe"
+    ],
+    "A4b-141": [
+      "deluxe"
+    ],
+    "A4b-142": [
+      "deluxe"
+    ],
+    "A4b-143": [
+      "deluxe"
+    ],
+    "A4b-144": [
+      "deluxe"
+    ],
+    "A4b-145": [
+      "deluxe"
+    ],
+    "A4b-146": [
+      "deluxe"
+    ],
+    "A4b-147": [
+      "deluxe"
+    ],
+    "A4b-148": [
+      "deluxe"
+    ],
+    "A4b-149": [
+      "deluxe"
+    ],
+    "A4b-150": [
+      "deluxe"
+    ],
+    "A4b-151": [
+      "deluxe"
+    ],
+    "A4b-152": [
+      "deluxe"
+    ],
+    "A4b-153": [
+      "deluxe"
+    ],
+    "A4b-154": [
+      "deluxe"
+    ],
+    "A4b-155": [
+      "deluxe"
+    ],
+    "A4b-156": [
+      "deluxe"
+    ],
+    "A4b-157": [
+      "deluxe"
+    ],
+    "A4b-158": [
+      "deluxe"
+    ],
+    "A4b-159": [
+      "deluxe"
+    ],
+    "A4b-160": [
+      "deluxe"
+    ],
+    "A4b-161": [
+      "deluxe"
+    ],
+    "A4b-162": [
+      "deluxe"
+    ],
+    "A4b-163": [
+      "deluxe"
+    ],
+    "A4b-164": [
+      "deluxe"
+    ],
+    "A4b-165": [
+      "deluxe"
+    ],
+    "A4b-166": [
+      "deluxe"
+    ],
+    "A4b-167": [
+      "deluxe"
+    ],
+    "A4b-168": [
+      "deluxe"
+    ],
+    "A4b-169": [
+      "deluxe"
+    ],
+    "A4b-170": [
+      "deluxe"
+    ],
+    "A4b-171": [
+      "deluxe"
+    ],
+    "A4b-172": [
+      "deluxe"
+    ],
+    "A4b-173": [
+      "deluxe"
+    ],
+    "A4b-174": [
+      "deluxe"
+    ],
+    "A4b-175": [
+      "deluxe"
+    ],
+    "A4b-176": [
+      "deluxe"
+    ],
+    "A4b-177": [
+      "deluxe"
+    ],
+    "A4b-178": [
+      "deluxe"
+    ],
+    "A4b-179": [
+      "deluxe"
+    ],
+    "A4b-180": [
+      "deluxe"
+    ],
+    "A4b-181": [
+      "deluxe"
+    ],
+    "A4b-182": [
+      "deluxe"
+    ],
+    "A4b-183": [
+      "deluxe"
+    ],
+    "A4b-184": [
+      "deluxe"
+    ],
+    "A4b-185": [
+      "deluxe"
+    ],
+    "A4b-186": [
+      "deluxe"
+    ],
+    "A4b-187": [
+      "deluxe"
+    ],
+    "A4b-188": [
+      "deluxe"
+    ],
+    "A4b-189": [
+      "deluxe"
+    ],
+    "A4b-190": [
+      "deluxe"
+    ],
+    "A4b-191": [
+      "deluxe"
+    ],
+    "A4b-192": [
+      "deluxe"
+    ],
+    "A4b-193": [
+      "deluxe"
+    ],
+    "A4b-194": [
+      "deluxe"
+    ],
+    "A4b-195": [
+      "deluxe"
+    ],
+    "A4b-196": [
+      "deluxe"
+    ],
+    "A4b-197": [
+      "deluxe"
+    ],
+    "A4b-198": [
+      "deluxe"
+    ],
+    "A4b-199": [
+      "deluxe"
+    ],
+    "A4b-200": [
+      "deluxe"
+    ],
+    "A4b-201": [
+      "deluxe"
+    ],
+    "A4b-202": [
+      "deluxe"
+    ],
+    "A4b-203": [
+      "deluxe"
+    ],
+    "A4b-204": [
+      "deluxe"
+    ],
+    "A4b-205": [
+      "deluxe"
+    ],
+    "A4b-206": [
+      "deluxe"
+    ],
+    "A4b-207": [
+      "deluxe"
+    ],
+    "A4b-208": [
+      "deluxe"
+    ],
+    "A4b-209": [
+      "deluxe"
+    ],
+    "A4b-210": [
+      "deluxe"
+    ],
+    "A4b-211": [
+      "deluxe"
+    ],
+    "A4b-212": [
+      "deluxe"
+    ],
+    "A4b-213": [
+      "deluxe"
+    ],
+    "A4b-214": [
+      "deluxe"
+    ],
+    "A4b-215": [
+      "deluxe"
+    ],
+    "A4b-216": [
+      "deluxe"
+    ],
+    "A4b-217": [
+      "deluxe"
+    ],
+    "A4b-218": [
+      "deluxe"
+    ],
+    "A4b-219": [
+      "deluxe"
+    ],
+    "A4b-220": [
+      "deluxe"
+    ],
+    "A4b-221": [
+      "deluxe"
+    ],
+    "A4b-222": [
+      "deluxe"
+    ],
+    "A4b-223": [
+      "deluxe"
+    ],
+    "A4b-224": [
+      "deluxe"
+    ],
+    "A4b-225": [
+      "deluxe"
+    ],
+    "A4b-226": [
+      "deluxe"
+    ],
+    "A4b-227": [
+      "deluxe"
+    ],
+    "A4b-228": [
+      "deluxe"
+    ],
+    "A4b-229": [
+      "deluxe"
+    ],
+    "A4b-230": [
+      "deluxe"
+    ],
+    "A4b-231": [
+      "deluxe"
+    ],
+    "A4b-232": [
+      "deluxe"
+    ],
+    "A4b-233": [
+      "deluxe"
+    ],
+    "A4b-234": [
+      "deluxe"
+    ],
+    "A4b-235": [
+      "deluxe"
+    ],
+    "A4b-236": [
+      "deluxe"
+    ],
+    "A4b-237": [
+      "deluxe"
+    ],
+    "A4b-238": [
+      "deluxe"
+    ],
+    "A4b-239": [
+      "deluxe"
+    ],
+    "A4b-240": [
+      "deluxe"
+    ],
+    "A4b-241": [
+      "deluxe"
+    ],
+    "A4b-242": [
+      "deluxe"
+    ],
+    "A4b-243": [
+      "deluxe"
+    ],
+    "A4b-244": [
+      "deluxe"
+    ],
+    "A4b-245": [
+      "deluxe"
+    ],
+    "A4b-246": [
+      "deluxe"
+    ],
+    "A4b-247": [
+      "deluxe"
+    ],
+    "A4b-248": [
+      "deluxe"
+    ],
+    "A4b-249": [
+      "deluxe"
+    ],
+    "A4b-250": [
+      "deluxe"
+    ],
+    "A4b-251": [
+      "deluxe"
+    ],
+    "A4b-252": [
+      "deluxe"
+    ],
+    "A4b-253": [
+      "deluxe"
+    ],
+    "A4b-254": [
+      "deluxe"
+    ],
+    "A4b-255": [
+      "deluxe"
+    ],
+    "A4b-256": [
+      "deluxe"
+    ],
+    "A4b-257": [
+      "deluxe"
+    ],
+    "A4b-258": [
+      "deluxe"
+    ],
+    "A4b-259": [
+      "deluxe"
+    ],
+    "A4b-260": [
+      "deluxe"
+    ],
+    "A4b-261": [
+      "deluxe"
+    ],
+    "A4b-262": [
+      "deluxe"
+    ],
+    "A4b-263": [
+      "deluxe"
+    ],
+    "A4b-264": [
+      "deluxe"
+    ],
+    "A4b-265": [
+      "deluxe"
+    ],
+    "A4b-266": [
+      "deluxe"
+    ],
+    "A4b-267": [
+      "deluxe"
+    ],
+    "A4b-268": [
+      "deluxe"
+    ],
+    "A4b-269": [
+      "deluxe"
+    ],
+    "A4b-270": [
+      "deluxe"
+    ],
+    "A4b-271": [
+      "deluxe"
+    ],
+    "A4b-272": [
+      "deluxe"
+    ],
+    "A4b-273": [
+      "deluxe"
+    ],
+    "A4b-274": [
+      "deluxe"
+    ],
+    "A4b-275": [
+      "deluxe"
+    ],
+    "A4b-276": [
+      "deluxe"
+    ],
+    "A4b-277": [
+      "deluxe"
+    ],
+    "A4b-278": [
+      "deluxe"
+    ],
+    "A4b-279": [
+      "deluxe"
+    ],
+    "A4b-280": [
+      "deluxe"
+    ],
+    "A4b-281": [
+      "deluxe"
+    ],
+    "A4b-282": [
+      "deluxe"
+    ],
+    "A4b-283": [
+      "deluxe"
+    ],
+    "A4b-284": [
+      "deluxe"
+    ],
+    "A4b-285": [
+      "deluxe"
+    ],
+    "A4b-286": [
+      "deluxe"
+    ],
+    "A4b-287": [
+      "deluxe"
+    ],
+    "A4b-288": [
+      "deluxe"
+    ],
+    "A4b-289": [
+      "deluxe"
+    ],
+    "A4b-290": [
+      "deluxe"
+    ],
+    "A4b-291": [
+      "deluxe"
+    ],
+    "A4b-292": [
+      "deluxe"
+    ],
+    "A4b-293": [
+      "deluxe"
+    ],
+    "A4b-294": [
+      "deluxe"
+    ],
+    "A4b-295": [
+      "deluxe"
+    ],
+    "A4b-296": [
+      "deluxe"
+    ],
+    "A4b-297": [
+      "deluxe"
+    ],
+    "A4b-298": [
+      "deluxe"
+    ],
+    "A4b-299": [
+      "deluxe"
+    ],
+    "A4b-300": [
+      "deluxe"
+    ],
+    "A4b-301": [
+      "deluxe"
+    ],
+    "A4b-302": [
+      "deluxe"
+    ],
+    "A4b-303": [
+      "deluxe"
+    ],
+    "A4b-304": [
+      "deluxe"
+    ],
+    "A4b-305": [
+      "deluxe"
+    ],
+    "A4b-306": [
+      "deluxe"
+    ],
+    "A4b-307": [
+      "deluxe"
     ],
     "A4b-308": [
-      "booster"
+      "deluxe"
     ],
     "A4b-309": [
-      "booster"
+      "deluxe"
     ],
     "A4b-310": [
-      "booster"
+      "deluxe"
     ],
     "A4b-311": [
-      "booster"
+      "deluxe"
     ],
     "A4b-312": [
-      "booster"
+      "deluxe"
     ],
     "A4b-313": [
-      "booster"
+      "deluxe"
     ],
     "A4b-314": [
-      "booster"
+      "deluxe"
     ],
     "A4b-315": [
-      "booster"
+      "deluxe"
     ],
     "A4b-316": [
-      "booster"
+      "deluxe"
     ],
     "A4b-317": [
-      "booster"
+      "deluxe"
     ],
     "A4b-318": [
-      "booster"
+      "deluxe"
     ],
     "A4b-319": [
-      "booster"
+      "deluxe"
     ],
     "A4b-320": [
-      "booster"
+      "deluxe"
     ],
     "A4b-321": [
-      "booster"
+      "deluxe"
     ],
     "A4b-322": [
-      "booster"
+      "deluxe"
     ],
     "A4b-323": [
-      "booster"
+      "deluxe"
     ],
     "A4b-324": [
-      "booster"
+      "deluxe"
     ],
     "A4b-325": [
-      "booster"
+      "deluxe"
     ],
     "A4b-326": [
-      "booster"
+      "deluxe"
     ],
     "A4b-327": [
-      "booster"
+      "deluxe"
     ],
     "A4b-328": [
-      "booster"
+      "deluxe"
     ],
     "A4b-329": [
-      "booster"
+      "deluxe"
     ],
     "A4b-330": [
-      "booster"
+      "deluxe"
     ],
     "A4b-331": [
-      "booster"
+      "deluxe"
     ],
     "A4b-332": [
-      "booster"
+      "deluxe"
     ],
     "A4b-333": [
-      "booster"
+      "deluxe"
     ],
     "A4b-334": [
-      "booster"
+      "deluxe"
     ],
     "A4b-335": [
-      "booster"
+      "deluxe"
     ],
     "A4b-336": [
-      "booster"
+      "deluxe"
     ],
     "A4b-337": [
-      "booster"
+      "deluxe"
     ],
     "A4b-338": [
-      "booster"
+      "deluxe"
     ],
     "A4b-339": [
-      "booster"
+      "deluxe"
     ],
     "A4b-340": [
-      "booster"
+      "deluxe"
     ],
     "A4b-341": [
-      "booster"
+      "deluxe"
     ],
     "A4b-342": [
-      "booster"
+      "deluxe"
     ],
     "A4b-343": [
-      "booster"
+      "deluxe"
     ],
     "A4b-344": [
-      "booster"
+      "deluxe"
     ],
     "A4b-345": [
-      "booster"
+      "deluxe"
     ],
     "A4b-346": [
-      "booster"
+      "deluxe"
     ],
     "A4b-347": [
-      "booster"
+      "deluxe"
     ],
     "A4b-348": [
-      "booster"
+      "deluxe"
     ],
     "A4b-349": [
-      "booster"
+      "deluxe"
     ],
     "A4b-350": [
-      "booster"
+      "deluxe"
     ],
     "A4b-351": [
-      "booster"
+      "deluxe"
     ],
     "A4b-352": [
-      "booster"
+      "deluxe"
     ],
     "A4b-353": [
-      "booster"
+      "deluxe"
+    ],
+    "A4b-354": [
+      "deluxe"
+    ],
+    "A4b-355": [
+      "deluxe"
+    ],
+    "A4b-356": [
+      "deluxe"
+    ],
+    "A4b-357": [
+      "deluxe"
+    ],
+    "A4b-358": [
+      "deluxe"
+    ],
+    "A4b-359": [
+      "deluxe"
+    ],
+    "A4b-360": [
+      "deluxe"
+    ],
+    "A4b-361": [
+      "deluxe"
+    ],
+    "A4b-362": [
+      "deluxe"
+    ],
+    "A4b-363": [
+      "deluxe"
+    ],
+    "A4b-364": [
+      "deluxe"
+    ],
+    "A4b-365": [
+      "deluxe"
+    ],
+    "A4b-366": [
+      "deluxe"
+    ],
+    "A4b-367": [
+      "deluxe"
+    ],
+    "A4b-368": [
+      "deluxe"
+    ],
+    "A4b-369": [
+      "deluxe"
+    ],
+    "A4b-370": [
+      "deluxe"
+    ],
+    "A4b-371": [
+      "deluxe"
+    ],
+    "A4b-372": [
+      "deluxe"
     ],
     "A4b-373": [
-      "booster"
+      "deluxe"
     ],
     "A4b-374": [
-      "booster"
+      "deluxe"
     ],
     "A4b-375": [
-      "booster"
+      "deluxe"
+    ],
+    "A4b-376": [
+      "deluxe"
+    ],
+    "A4b-377": [
+      "deluxe"
+    ],
+    "A4b-378": [
+      "deluxe"
     ],
     "A4b-379": [
-      "booster"
+      "deluxe"
+    ],
+    "B1-001": [
+      "mega-blaziken"
+    ],
+    "B1-002": [
+      "mega-blaziken"
+    ],
+    "B1-003": [
+      "mega-blaziken"
+    ],
+    "B1-004": [
+      "mega-blaziken"
+    ],
+    "B1-005": [
+      "mega-blaziken"
+    ],
+    "B1-006": [
+      "mega-blaziken"
+    ],
+    "B1-007": [
+      "mega-blaziken"
+    ],
+    "B1-008": [
+      "mega-blaziken"
+    ],
+    "B1-009": [
+      "mega-blaziken"
+    ],
+    "B1-010": [
+      "mega-blaziken"
+    ],
+    "B1-011": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-012": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-013": [
+      "mega-gyarados"
+    ],
+    "B1-014": [
+      "mega-gyarados"
+    ],
+    "B1-015": [
+      "mega-altaria"
+    ],
+    "B1-016": [
+      "mega-altaria"
+    ],
+    "B1-017": [
+      "mega-altaria"
+    ],
+    "B1-018": [
+      "mega-altaria"
+    ],
+    "B1-019": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-020": [
+      "mega-altaria"
+    ],
+    "B1-021": [
+      "mega-altaria"
+    ],
+    "B1-022": [
+      "mega-altaria"
+    ],
+    "B1-023": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-024": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-025": [
+      "mega-altaria"
+    ],
+    "B1-026": [
+      "mega-altaria"
+    ],
+    "B1-027": [
+      "mega-altaria"
+    ],
+    "B1-028": [
+      "mega-blaziken"
+    ],
+    "B1-029": [
+      "mega-blaziken"
+    ],
+    "B1-030": [
+      "mega-blaziken"
+    ],
+    "B1-031": [
+      "mega-blaziken"
+    ],
+    "B1-032": [
+      "mega-blaziken"
+    ],
+    "B1-033": [
+      "mega-blaziken"
+    ],
+    "B1-034": [
+      "mega-blaziken"
+    ],
+    "B1-035": [
+      "mega-blaziken"
+    ],
+    "B1-036": [
+      "mega-blaziken"
+    ],
+    "B1-037": [
+      "mega-blaziken"
+    ],
+    "B1-038": [
+      "mega-blaziken"
+    ],
+    "B1-039": [
+      "mega-gyarados"
+    ],
+    "B1-040": [
+      "mega-gyarados"
+    ],
+    "B1-041": [
+      "mega-altaria"
+    ],
+    "B1-042": [
+      "mega-altaria"
+    ],
+    "B1-043": [
+      "mega-altaria"
+    ],
+    "B1-044": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-045": [
+      "mega-blaziken"
+    ],
+    "B1-046": [
+      "mega-blaziken"
+    ],
+    "B1-047": [
+      "mega-gyarados"
+    ],
+    "B1-048": [
+      "mega-blaziken"
+    ],
+    "B1-049": [
+      "mega-blaziken"
+    ],
+    "B1-050": [
+      "mega-gyarados"
+    ],
+    "B1-051": [
+      "mega-gyarados"
+    ],
+    "B1-052": [
+      "mega-gyarados"
+    ],
+    "B1-053": [
+      "mega-altaria"
+    ],
+    "B1-054": [
+      "mega-altaria"
+    ],
+    "B1-055": [
+      "mega-altaria"
+    ],
+    "B1-056": [
+      "mega-gyarados"
+    ],
+    "B1-057": [
+      "mega-gyarados"
+    ],
+    "B1-058": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-059": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-060": [
+      "mega-altaria"
+    ],
+    "B1-061": [
+      "mega-altaria"
+    ],
+    "B1-062": [
+      "mega-altaria"
+    ],
+    "B1-063": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-064": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-065": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-066": [
+      "mega-gyarados"
+    ],
+    "B1-067": [
+      "mega-gyarados"
+    ],
+    "B1-068": [
+      "mega-gyarados"
+    ],
+    "B1-069": [
+      "mega-gyarados"
+    ],
+    "B1-070": [
+      "mega-blaziken"
+    ],
+    "B1-071": [
+      "mega-gyarados"
+    ],
+    "B1-072": [
+      "mega-gyarados"
+    ],
+    "B1-073": [
+      "mega-gyarados"
+    ],
+    "B1-074": [
+      "mega-gyarados"
+    ],
+    "B1-075": [
+      "mega-gyarados"
+    ],
+    "B1-076": [
+      "mega-gyarados"
+    ],
+    "B1-077": [
+      "mega-gyarados"
+    ],
+    "B1-078": [
+      "mega-gyarados"
+    ],
+    "B1-079": [
+      "mega-gyarados"
+    ],
+    "B1-080": [
+      "mega-altaria"
+    ],
+    "B1-081": [
+      "mega-gyarados"
+    ],
+    "B1-082": [
+      "mega-altaria"
+    ],
+    "B1-083": [
+      "mega-altaria"
+    ],
+    "B1-084": [
+      "mega-altaria"
+    ],
+    "B1-085": [
+      "mega-altaria"
+    ],
+    "B1-086": [
+      "mega-blaziken"
+    ],
+    "B1-087": [
+      "mega-blaziken"
+    ],
+    "B1-088": [
+      "mega-blaziken"
+    ],
+    "B1-089": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-090": [
+      "mega-blaziken"
+    ],
+    "B1-091": [
+      "mega-blaziken"
+    ],
+    "B1-092": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-093": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-094": [
+      "mega-altaria"
+    ],
+    "B1-095": [
+      "mega-altaria"
+    ],
+    "B1-096": [
+      "mega-altaria"
+    ],
+    "B1-097": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-098": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-099": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-100": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-101": [
+      "mega-altaria"
+    ],
+    "B1-102": [
+      "mega-altaria"
+    ],
+    "B1-103": [
+      "mega-blaziken"
+    ],
+    "B1-104": [
+      "mega-blaziken"
+    ],
+    "B1-105": [
+      "mega-blaziken"
+    ],
+    "B1-106": [
+      "mega-altaria"
+    ],
+    "B1-107": [
+      "mega-altaria"
+    ],
+    "B1-108": [
+      "mega-altaria"
+    ],
+    "B1-109": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-110": [
+      "mega-gyarados"
+    ],
+    "B1-111": [
+      "mega-gyarados"
+    ],
+    "B1-112": [
+      "mega-altaria"
+    ],
+    "B1-113": [
+      "mega-altaria"
+    ],
+    "B1-114": [
+      "mega-altaria"
+    ],
+    "B1-115": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-116": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-117": [
+      "mega-altaria"
+    ],
+    "B1-118": [
+      "mega-altaria"
+    ],
+    "B1-119": [
+      "mega-altaria"
+    ],
+    "B1-120": [
+      "mega-gyarados"
+    ],
+    "B1-121": [
+      "mega-altaria"
+    ],
+    "B1-122": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-123": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-124": [
+      "mega-blaziken"
+    ],
+    "B1-125": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-126": [
+      "mega-blaziken"
+    ],
+    "B1-127": [
+      "mega-blaziken"
+    ],
+    "B1-128": [
+      "mega-gyarados"
+    ],
+    "B1-129": [
+      "mega-gyarados"
+    ],
+    "B1-130": [
+      "mega-gyarados"
+    ],
+    "B1-131": [
+      "mega-gyarados"
+    ],
+    "B1-132": [
+      "mega-gyarados"
+    ],
+    "B1-133": [
+      "mega-blaziken"
+    ],
+    "B1-134": [
+      "mega-blaziken"
+    ],
+    "B1-135": [
+      "mega-blaziken"
+    ],
+    "B1-136": [
+      "mega-blaziken"
+    ],
+    "B1-137": [
+      "mega-gyarados"
+    ],
+    "B1-138": [
+      "mega-gyarados"
+    ],
+    "B1-139": [
+      "mega-blaziken"
+    ],
+    "B1-140": [
+      "mega-blaziken"
+    ],
+    "B1-141": [
+      "mega-blaziken"
+    ],
+    "B1-142": [
+      "mega-blaziken"
+    ],
+    "B1-143": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-144": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-145": [
+      "mega-gyarados"
+    ],
+    "B1-146": [
+      "mega-gyarados"
+    ],
+    "B1-147": [
+      "mega-gyarados"
+    ],
+    "B1-148": [
+      "mega-gyarados"
+    ],
+    "B1-149": [
+      "mega-gyarados"
+    ],
+    "B1-150": [
+      "mega-gyarados"
+    ],
+    "B1-151": [
+      "mega-gyarados"
+    ],
+    "B1-152": [
+      "mega-gyarados"
+    ],
+    "B1-153": [
+      "mega-gyarados"
+    ],
+    "B1-154": [
+      "mega-altaria"
+    ],
+    "B1-155": [
+      "mega-gyarados"
+    ],
+    "B1-156": [
+      "mega-gyarados"
+    ],
+    "B1-157": [
+      "mega-gyarados"
+    ],
+    "B1-158": [
+      "mega-gyarados"
+    ],
+    "B1-159": [
+      "mega-blaziken"
+    ],
+    "B1-160": [
+      "mega-blaziken"
+    ],
+    "B1-161": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-162": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-163": [
+      "mega-altaria"
+    ],
+    "B1-164": [
+      "mega-altaria"
+    ],
+    "B1-165": [
+      "mega-altaria"
+    ],
+    "B1-166": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-167": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-168": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-169": [
+      "mega-blaziken"
+    ],
+    "B1-170": [
+      "mega-blaziken"
+    ],
+    "B1-171": [
+      "mega-blaziken"
+    ],
+    "B1-172": [
+      "mega-blaziken"
+    ],
+    "B1-173": [
+      "mega-gyarados"
+    ],
+    "B1-174": [
+      "mega-gyarados"
+    ],
+    "B1-175": [
+      "mega-blaziken"
+    ],
+    "B1-176": [
+      "mega-gyarados"
+    ],
+    "B1-177": [
+      "mega-altaria"
+    ],
+    "B1-178": [
+      "mega-altaria"
+    ],
+    "B1-179": [
+      "mega-altaria"
+    ],
+    "B1-180": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-181": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-182": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-183": [
+      "mega-altaria"
+    ],
+    "B1-184": [
+      "mega-gyarados"
+    ],
+    "B1-185": [
+      "mega-altaria"
+    ],
+    "B1-186": [
+      "mega-altaria"
+    ],
+    "B1-187": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-188": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-189": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-190": [
+      "mega-gyarados"
+    ],
+    "B1-191": [
+      "mega-gyarados"
+    ],
+    "B1-192": [
+      "mega-gyarados"
+    ],
+    "B1-193": [
+      "mega-gyarados"
+    ],
+    "B1-194": [
+      "mega-gyarados"
+    ],
+    "B1-195": [
+      "mega-altaria"
+    ],
+    "B1-196": [
+      "mega-altaria"
+    ],
+    "B1-197": [
+      "mega-altaria"
+    ],
+    "B1-198": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-199": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-200": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-201": [
+      "mega-altaria"
+    ],
+    "B1-202": [
+      "mega-altaria"
+    ],
+    "B1-203": [
+      "mega-altaria"
+    ],
+    "B1-204": [
+      "mega-blaziken"
+    ],
+    "B1-205": [
+      "mega-blaziken"
+    ],
+    "B1-206": [
+      "mega-blaziken"
+    ],
+    "B1-207": [
+      "mega-altaria"
+    ],
+    "B1-208": [
+      "mega-gyarados"
+    ],
+    "B1-209": [
+      "mega-blaziken"
+    ],
+    "B1-210": [
+      "mega-blaziken"
+    ],
+    "B1-211": [
+      "mega-altaria"
+    ],
+    "B1-212": [
+      "mega-altaria"
     ],
     "B1-213": [
-      "megablaziken"
+      "mega-blaziken"
     ],
     "B1-214": [
-      "megablaziken"
+      "mega-blaziken"
     ],
     "B1-215": [
-      "megagyarados"
+      "mega-gyarados"
     ],
     "B1-216": [
-      "megagyarados"
+      "mega-gyarados"
     ],
     "B1-217": [
-      "megablaziken"
+      "mega-blaziken"
     ],
     "B1-218": [
-      "megaaltaria"
+      "mega-altaria"
     ],
     "B1-219": [
-      "megagyarados"
+      "mega-gyarados"
     ],
     "B1-220": [
-      "megaaltaria"
+      "mega-altaria"
     ],
     "B1-221": [
-      "megagyarados"
+      "mega-gyarados"
     ],
     "B1-222": [
-      "megablaziken"
+      "mega-blaziken"
     ],
     "B1-223": [
-      "megablaziken"
+      "mega-blaziken"
     ],
     "B1-224": [
-      "megaaltaria"
+      "mega-altaria"
     ],
     "B1-225": [
-      "megagyarados"
+      "mega-gyarados"
     ],
     "B1-226": [
-      "megaaltaria"
+      "mega-altaria"
+    ],
+    "B1-227": [
+      "mega-blaziken"
+    ],
+    "B1-228": [
+      "mega-altaria"
+    ],
+    "B1-229": [
+      "mega-altaria"
+    ],
+    "B1-230": [
+      "mega-blaziken"
+    ],
+    "B1-231": [
+      "mega-altaria"
+    ],
+    "B1-232": [
+      "mega-gyarados"
+    ],
+    "B1-233": [
+      "mega-altaria"
+    ],
+    "B1-234": [
+      "mega-gyarados"
+    ],
+    "B1-235": [
+      "mega-blaziken"
+    ],
+    "B1-236": [
+      "mega-altaria"
+    ],
+    "B1-237": [
+      "mega-blaziken"
+    ],
+    "B1-238": [
+      "mega-gyarados"
+    ],
+    "B1-239": [
+      "mega-altaria"
+    ],
+    "B1-240": [
+      "mega-blaziken"
+    ],
+    "B1-241": [
+      "mega-gyarados"
+    ],
+    "B1-242": [
+      "mega-blaziken"
+    ],
+    "B1-243": [
+      "mega-gyarados"
+    ],
+    "B1-244": [
+      "mega-gyarados"
+    ],
+    "B1-245": [
+      "mega-gyarados"
+    ],
+    "B1-246": [
+      "mega-blaziken"
+    ],
+    "B1-247": [
+      "mega-altaria"
+    ],
+    "B1-248": [
+      "mega-gyarados"
+    ],
+    "B1-249": [
+      "mega-altaria"
+    ],
+    "B1-250": [
+      "mega-blaziken"
+    ],
+    "B1-251": [
+      "mega-blaziken"
+    ],
+    "B1-252": [
+      "mega-altaria"
+    ],
+    "B1-253": [
+      "mega-blaziken"
+    ],
+    "B1-254": [
+      "mega-blaziken"
+    ],
+    "B1-255": [
+      "mega-gyarados"
+    ],
+    "B1-256": [
+      "mega-gyarados"
+    ],
+    "B1-257": [
+      "mega-gyarados"
+    ],
+    "B1-258": [
+      "mega-altaria"
+    ],
+    "B1-259": [
+      "mega-altaria"
+    ],
+    "B1-260": [
+      "mega-altaria"
+    ],
+    "B1-261": [
+      "mega-blaziken"
+    ],
+    "B1-262": [
+      "mega-gyarados"
+    ],
+    "B1-263": [
+      "mega-blaziken"
+    ],
+    "B1-264": [
+      "mega-gyarados"
+    ],
+    "B1-265": [
+      "mega-altaria"
     ],
     "B1-266": [
-      "megagyarados"
+      "mega-gyarados"
     ],
     "B1-267": [
-      "megablaziken"
+      "mega-blaziken"
     ],
     "B1-268": [
-      "megablaziken"
+      "mega-blaziken"
     ],
     "B1-269": [
-      "megaaltaria"
+      "mega-altaria"
     ],
     "B1-270": [
-      "megagyarados"
+      "mega-gyarados"
     ],
     "B1-271": [
-      "megaaltaria"
+      "mega-altaria"
+    ],
+    "B1-272": [
+      "mega-blaziken"
+    ],
+    "B1-273": [
+      "mega-altaria"
+    ],
+    "B1-274": [
+      "mega-blaziken"
+    ],
+    "B1-275": [
+      "mega-gyarados"
+    ],
+    "B1-276": [
+      "mega-gyarados"
+    ],
+    "B1-277": [
+      "mega-altaria"
+    ],
+    "B1-278": [
+      "mega-altaria"
+    ],
+    "B1-279": [
+      "mega-blaziken"
+    ],
+    "B1-280": [
+      "mega-gyarados"
+    ],
+    "B1-281": [
+      "mega-blaziken"
+    ],
+    "B1-282": [
+      "mega-gyarados"
+    ],
+    "B1-283": [
+      "mega-altaria"
+    ],
+    "B1-284": [
+      "mega-blaziken"
+    ],
+    "B1-285": [
+      "mega-gyarados"
+    ],
+    "B1-286": [
+      "mega-altaria"
+    ],
+    "B1-287": [
+      "mega-altaria"
+    ],
+    "B1-288": [
+      "mega-altaria"
+    ],
+    "B1-289": [
+      "mega-altaria"
+    ],
+    "B1-290": [
+      "mega-blaziken"
+    ],
+    "B1-291": [
+      "mega-blaziken"
+    ],
+    "B1-292": [
+      "mega-blaziken"
+    ],
+    "B1-293": [
+      "mega-gyarados"
+    ],
+    "B1-294": [
+      "mega-gyarados"
+    ],
+    "B1-295": [
+      "mega-gyarados"
+    ],
+    "B1-296": [
+      "mega-gyarados"
+    ],
+    "B1-297": [
+      "mega-gyarados"
+    ],
+    "B1-298": [
+      "mega-altaria"
+    ],
+    "B1-299": [
+      "mega-blaziken"
+    ],
+    "B1-300": [
+      "mega-altaria"
+    ],
+    "B1-301": [
+      "mega-altaria"
+    ],
+    "B1-302": [
+      "mega-gyarados"
+    ],
+    "B1-303": [
+      "mega-gyarados"
+    ],
+    "B1-304": [
+      "mega-altaria"
+    ],
+    "B1-305": [
+      "mega-gyarados"
+    ],
+    "B1-306": [
+      "mega-gyarados"
+    ],
+    "B1-307": [
+      "mega-blaziken"
+    ],
+    "B1-308": [
+      "mega-blaziken"
+    ],
+    "B1-309": [
+      "mega-blaziken"
+    ],
+    "B1-310": [
+      "mega-gyarados"
+    ],
+    "B1-311": [
+      "mega-blaziken"
+    ],
+    "B1-312": [
+      "mega-altaria"
+    ],
+    "B1-313": [
+      "mega-altaria"
+    ],
+    "B1-314": [
+      "mega-blaziken"
+    ],
+    "B1-315": [
+      "mega-blaziken"
+    ],
+    "B1-316": [
+      "mega-altaria"
+    ],
+    "B1-317": [
+      "mega-blaziken"
+    ],
+    "B1-318": [
+      "mega-gyarados"
+    ],
+    "B1-319": [
+      "mega-blaziken"
+    ],
+    "B1-320": [
+      "mega-altaria"
+    ],
+    "B1-321": [
+      "mega-gyarados"
+    ],
+    "B1-322": [
+      "mega-blaziken"
+    ],
+    "B1-323": [
+      "mega-gyarados"
+    ],
+    "B1-324": [
+      "mega-altaria"
+    ],
+    "B1-325": [
+      "mega-blaziken"
+    ],
+    "B1-326": [
+      "mega-altaria"
+    ],
+    "B1-327": [
+      "mega-altaria"
+    ],
+    "B1-328": [
+      "mega-gyarados"
+    ],
+    "B1-329": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1-330": [
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
     ],
     "B1-331": [
-      "megablaziken",
-      "megagyarados",
-      "megaaltaria"
+      "mega-altaria",
+      "mega-blaziken",
+      "mega-gyarados"
+    ],
+    "B1a-001": [
+      "crimson-blaze"
+    ],
+    "B1a-002": [
+      "crimson-blaze"
+    ],
+    "B1a-003": [
+      "crimson-blaze"
+    ],
+    "B1a-004": [
+      "crimson-blaze"
+    ],
+    "B1a-005": [
+      "crimson-blaze"
+    ],
+    "B1a-006": [
+      "crimson-blaze"
+    ],
+    "B1a-007": [
+      "crimson-blaze"
+    ],
+    "B1a-008": [
+      "crimson-blaze"
+    ],
+    "B1a-009": [
+      "crimson-blaze"
+    ],
+    "B1a-010": [
+      "crimson-blaze"
+    ],
+    "B1a-011": [
+      "crimson-blaze"
+    ],
+    "B1a-012": [
+      "crimson-blaze"
+    ],
+    "B1a-013": [
+      "crimson-blaze"
+    ],
+    "B1a-014": [
+      "crimson-blaze"
+    ],
+    "B1a-015": [
+      "crimson-blaze"
+    ],
+    "B1a-016": [
+      "crimson-blaze"
+    ],
+    "B1a-017": [
+      "crimson-blaze"
+    ],
+    "B1a-018": [
+      "crimson-blaze"
+    ],
+    "B1a-019": [
+      "crimson-blaze"
+    ],
+    "B1a-020": [
+      "crimson-blaze"
+    ],
+    "B1a-021": [
+      "crimson-blaze"
+    ],
+    "B1a-022": [
+      "crimson-blaze"
+    ],
+    "B1a-023": [
+      "crimson-blaze"
+    ],
+    "B1a-024": [
+      "crimson-blaze"
+    ],
+    "B1a-025": [
+      "crimson-blaze"
+    ],
+    "B1a-026": [
+      "crimson-blaze"
+    ],
+    "B1a-027": [
+      "crimson-blaze"
+    ],
+    "B1a-028": [
+      "crimson-blaze"
+    ],
+    "B1a-029": [
+      "crimson-blaze"
+    ],
+    "B1a-030": [
+      "crimson-blaze"
+    ],
+    "B1a-031": [
+      "crimson-blaze"
+    ],
+    "B1a-032": [
+      "crimson-blaze"
+    ],
+    "B1a-033": [
+      "crimson-blaze"
+    ],
+    "B1a-034": [
+      "crimson-blaze"
+    ],
+    "B1a-035": [
+      "crimson-blaze"
+    ],
+    "B1a-036": [
+      "crimson-blaze"
+    ],
+    "B1a-037": [
+      "crimson-blaze"
+    ],
+    "B1a-038": [
+      "crimson-blaze"
+    ],
+    "B1a-039": [
+      "crimson-blaze"
+    ],
+    "B1a-040": [
+      "crimson-blaze"
+    ],
+    "B1a-041": [
+      "crimson-blaze"
+    ],
+    "B1a-042": [
+      "crimson-blaze"
+    ],
+    "B1a-043": [
+      "crimson-blaze"
+    ],
+    "B1a-044": [
+      "crimson-blaze"
+    ],
+    "B1a-045": [
+      "crimson-blaze"
+    ],
+    "B1a-046": [
+      "crimson-blaze"
+    ],
+    "B1a-047": [
+      "crimson-blaze"
+    ],
+    "B1a-048": [
+      "crimson-blaze"
+    ],
+    "B1a-049": [
+      "crimson-blaze"
+    ],
+    "B1a-050": [
+      "crimson-blaze"
+    ],
+    "B1a-051": [
+      "crimson-blaze"
+    ],
+    "B1a-052": [
+      "crimson-blaze"
+    ],
+    "B1a-053": [
+      "crimson-blaze"
+    ],
+    "B1a-054": [
+      "crimson-blaze"
+    ],
+    "B1a-055": [
+      "crimson-blaze"
+    ],
+    "B1a-056": [
+      "crimson-blaze"
+    ],
+    "B1a-057": [
+      "crimson-blaze"
+    ],
+    "B1a-058": [
+      "crimson-blaze"
+    ],
+    "B1a-059": [
+      "crimson-blaze"
+    ],
+    "B1a-060": [
+      "crimson-blaze"
+    ],
+    "B1a-061": [
+      "crimson-blaze"
+    ],
+    "B1a-062": [
+      "crimson-blaze"
+    ],
+    "B1a-063": [
+      "crimson-blaze"
+    ],
+    "B1a-064": [
+      "crimson-blaze"
+    ],
+    "B1a-065": [
+      "crimson-blaze"
     ],
     "B1a-066": [
-      "booster"
+      "crimson-blaze"
     ],
     "B1a-067": [
-      "booster"
+      "crimson-blaze"
     ],
     "B1a-068": [
-      "booster"
+      "crimson-blaze"
     ],
     "B1a-069": [
-      "booster"
+      "crimson-blaze"
+    ],
+    "B1a-070": [
+      "crimson-blaze"
+    ],
+    "B1a-071": [
+      "crimson-blaze"
+    ],
+    "B1a-072": [
+      "crimson-blaze"
+    ],
+    "B1a-073": [
+      "crimson-blaze"
+    ],
+    "B1a-074": [
+      "crimson-blaze"
+    ],
+    "B1a-075": [
+      "crimson-blaze"
+    ],
+    "B1a-076": [
+      "crimson-blaze"
+    ],
+    "B1a-077": [
+      "crimson-blaze"
+    ],
+    "B1a-078": [
+      "crimson-blaze"
+    ],
+    "B1a-079": [
+      "crimson-blaze"
+    ],
+    "B1a-080": [
+      "crimson-blaze"
     ],
     "B1a-081": [
-      "booster"
+      "crimson-blaze"
     ],
     "B1a-082": [
-      "booster"
+      "crimson-blaze"
+    ],
+    "B1a-083": [
+      "crimson-blaze"
+    ],
+    "B1a-084": [
+      "crimson-blaze"
+    ],
+    "B1a-085": [
+      "crimson-blaze"
+    ],
+    "B1a-086": [
+      "crimson-blaze"
+    ],
+    "B1a-087": [
+      "crimson-blaze"
+    ],
+    "B1a-088": [
+      "crimson-blaze"
+    ],
+    "B1a-089": [
+      "crimson-blaze"
+    ],
+    "B1a-090": [
+      "crimson-blaze"
+    ],
+    "B1a-091": [
+      "crimson-blaze"
+    ],
+    "B1a-092": [
+      "crimson-blaze"
+    ],
+    "B1a-093": [
+      "crimson-blaze"
+    ],
+    "B1a-094": [
+      "crimson-blaze"
+    ],
+    "B1a-095": [
+      "crimson-blaze"
+    ],
+    "B1a-096": [
+      "crimson-blaze"
+    ],
+    "B1a-097": [
+      "crimson-blaze"
+    ],
+    "B1a-098": [
+      "crimson-blaze"
+    ],
+    "B1a-099": [
+      "crimson-blaze"
+    ],
+    "B1a-100": [
+      "crimson-blaze"
+    ],
+    "B1a-101": [
+      "crimson-blaze"
+    ],
+    "B1a-102": [
+      "crimson-blaze"
     ],
     "B1a-103": [
-      "booster"
+      "crimson-blaze"
     ],
-    "B1b-144": [
-      "booster"
+    "B2-001": [
+      "gardevoir"
     ],
-    "B1b-145": [
-      "booster"
+    "B2-002": [
+      "gardevoir"
     ],
-    "B1b-146": [
-      "booster"
+    "B2-003": [
+      "gardevoir"
     ],
-    "B1b-147": [
-      "booster"
+    "B2-004": [
+      "gardevoir"
     ],
-    "B1b-148": [
-      "booster"
+    "B2-005": [
+      "gardevoir"
     ],
-    "B1b-149": [
-      "booster"
+    "B2-006": [
+      "gardevoir"
     ],
-    "B1b-150": [
-      "booster"
+    "B2-007": [
+      "gardevoir"
     ],
-    "B1b-151": [
-      "booster"
+    "B2-008": [
+      "gardevoir"
     ],
-    "B1b-152": [
-      "booster"
+    "B2-009": [
+      "gardevoir"
     ],
-    "B1b-153": [
-      "booster"
+    "B2-010": [
+      "gardevoir"
     ],
-    "B1b-154": [
-      "booster"
+    "B2-011": [
+      "gardevoir"
     ],
-    "B1b-155": [
-      "booster"
+    "B2-012": [
+      "gardevoir"
     ],
-    "B1b-190": [
-      "booster"
+    "B2-013": [
+      "gardevoir"
     ],
-    "B1b-191": [
-      "booster"
+    "B2-014": [
+      "gardevoir"
     ],
-    "B1b-192": [
-      "booster"
+    "B2-015": [
+      "gardevoir"
     ],
-    "B1b-193": [
-      "booster"
+    "B2-016": [
+      "gardevoir"
     ],
-    "B1b-234": [
-      "booster"
+    "B2-017": [
+      "gardevoir"
+    ],
+    "B2-018": [
+      "gardevoir"
+    ],
+    "B2-019": [
+      "gardevoir"
+    ],
+    "B2-020": [
+      "gardevoir"
+    ],
+    "B2-021": [
+      "gardevoir"
+    ],
+    "B2-022": [
+      "gardevoir"
+    ],
+    "B2-023": [
+      "gardevoir"
+    ],
+    "B2-024": [
+      "gardevoir"
+    ],
+    "B2-025": [
+      "gardevoir"
+    ],
+    "B2-026": [
+      "gardevoir"
+    ],
+    "B2-027": [
+      "gardevoir"
+    ],
+    "B2-028": [
+      "gardevoir"
+    ],
+    "B2-029": [
+      "gardevoir"
+    ],
+    "B2-030": [
+      "gardevoir"
+    ],
+    "B2-031": [
+      "gardevoir"
+    ],
+    "B2-032": [
+      "gardevoir"
+    ],
+    "B2-033": [
+      "gardevoir"
+    ],
+    "B2-034": [
+      "gardevoir"
+    ],
+    "B2-035": [
+      "gardevoir"
+    ],
+    "B2-036": [
+      "gardevoir"
+    ],
+    "B2-037": [
+      "gardevoir"
+    ],
+    "B2-038": [
+      "gardevoir"
+    ],
+    "B2-039": [
+      "gardevoir"
+    ],
+    "B2-040": [
+      "gardevoir"
+    ],
+    "B2-041": [
+      "gardevoir"
+    ],
+    "B2-042": [
+      "gardevoir"
+    ],
+    "B2-043": [
+      "gardevoir"
+    ],
+    "B2-044": [
+      "gardevoir"
+    ],
+    "B2-045": [
+      "gardevoir"
+    ],
+    "B2-046": [
+      "gardevoir"
+    ],
+    "B2-047": [
+      "gardevoir"
+    ],
+    "B2-048": [
+      "gardevoir"
+    ],
+    "B2-049": [
+      "gardevoir"
+    ],
+    "B2-050": [
+      "gardevoir"
+    ],
+    "B2-051": [
+      "gardevoir"
+    ],
+    "B2-052": [
+      "gardevoir"
+    ],
+    "B2-053": [
+      "gardevoir"
+    ],
+    "B2-054": [
+      "gardevoir"
+    ],
+    "B2-055": [
+      "gardevoir"
+    ],
+    "B2-056": [
+      "gardevoir"
+    ],
+    "B2-057": [
+      "gardevoir"
+    ],
+    "B2-058": [
+      "gardevoir"
+    ],
+    "B2-059": [
+      "gardevoir"
+    ],
+    "B2-060": [
+      "gardevoir"
+    ],
+    "B2-061": [
+      "gardevoir"
+    ],
+    "B2-062": [
+      "gardevoir"
+    ],
+    "B2-063": [
+      "gardevoir"
+    ],
+    "B2-064": [
+      "gardevoir"
+    ],
+    "B2-065": [
+      "gardevoir"
+    ],
+    "B2-066": [
+      "gardevoir"
+    ],
+    "B2-067": [
+      "gardevoir"
+    ],
+    "B2-068": [
+      "gardevoir"
+    ],
+    "B2-069": [
+      "gardevoir"
+    ],
+    "B2-070": [
+      "gardevoir"
+    ],
+    "B2-071": [
+      "gardevoir"
+    ],
+    "B2-072": [
+      "gardevoir"
+    ],
+    "B2-073": [
+      "gardevoir"
+    ],
+    "B2-074": [
+      "gardevoir"
+    ],
+    "B2-075": [
+      "gardevoir"
+    ],
+    "B2-076": [
+      "gardevoir"
+    ],
+    "B2-077": [
+      "gardevoir"
+    ],
+    "B2-078": [
+      "gardevoir"
+    ],
+    "B2-079": [
+      "gardevoir"
+    ],
+    "B2-080": [
+      "gardevoir"
+    ],
+    "B2-081": [
+      "gardevoir"
+    ],
+    "B2-082": [
+      "gardevoir"
+    ],
+    "B2-083": [
+      "gardevoir"
+    ],
+    "B2-084": [
+      "gardevoir"
+    ],
+    "B2-085": [
+      "gardevoir"
+    ],
+    "B2-086": [
+      "gardevoir"
+    ],
+    "B2-087": [
+      "gardevoir"
+    ],
+    "B2-088": [
+      "gardevoir"
+    ],
+    "B2-089": [
+      "gardevoir"
+    ],
+    "B2-090": [
+      "gardevoir"
+    ],
+    "B2-091": [
+      "gardevoir"
+    ],
+    "B2-092": [
+      "gardevoir"
+    ],
+    "B2-093": [
+      "gardevoir"
+    ],
+    "B2-094": [
+      "gardevoir"
+    ],
+    "B2-095": [
+      "gardevoir"
+    ],
+    "B2-096": [
+      "gardevoir"
+    ],
+    "B2-097": [
+      "gardevoir"
+    ],
+    "B2-098": [
+      "gardevoir"
+    ],
+    "B2-099": [
+      "gardevoir"
+    ],
+    "B2-100": [
+      "gardevoir"
+    ],
+    "B2-101": [
+      "gardevoir"
+    ],
+    "B2-102": [
+      "gardevoir"
+    ],
+    "B2-103": [
+      "gardevoir"
+    ],
+    "B2-104": [
+      "gardevoir"
+    ],
+    "B2-105": [
+      "gardevoir"
+    ],
+    "B2-106": [
+      "gardevoir"
+    ],
+    "B2-107": [
+      "gardevoir"
+    ],
+    "B2-108": [
+      "gardevoir"
+    ],
+    "B2-109": [
+      "gardevoir"
+    ],
+    "B2-110": [
+      "gardevoir"
+    ],
+    "B2-111": [
+      "gardevoir"
+    ],
+    "B2-112": [
+      "gardevoir"
+    ],
+    "B2-113": [
+      "gardevoir"
+    ],
+    "B2-114": [
+      "gardevoir"
+    ],
+    "B2-115": [
+      "gardevoir"
+    ],
+    "B2-116": [
+      "gardevoir"
+    ],
+    "B2-117": [
+      "gardevoir"
+    ],
+    "B2-118": [
+      "gardevoir"
+    ],
+    "B2-119": [
+      "gardevoir"
+    ],
+    "B2-120": [
+      "gardevoir"
+    ],
+    "B2-121": [
+      "gardevoir"
+    ],
+    "B2-122": [
+      "gardevoir"
+    ],
+    "B2-123": [
+      "gardevoir"
+    ],
+    "B2-124": [
+      "gardevoir"
+    ],
+    "B2-125": [
+      "gardevoir"
+    ],
+    "B2-126": [
+      "gardevoir"
+    ],
+    "B2-127": [
+      "gardevoir"
+    ],
+    "B2-128": [
+      "gardevoir"
+    ],
+    "B2-129": [
+      "gardevoir"
+    ],
+    "B2-130": [
+      "gardevoir"
+    ],
+    "B2-131": [
+      "gardevoir"
+    ],
+    "B2-132": [
+      "gardevoir"
+    ],
+    "B2-133": [
+      "gardevoir"
+    ],
+    "B2-134": [
+      "gardevoir"
+    ],
+    "B2-135": [
+      "gardevoir"
+    ],
+    "B2-136": [
+      "gardevoir"
+    ],
+    "B2-137": [
+      "gardevoir"
+    ],
+    "B2-138": [
+      "gardevoir"
+    ],
+    "B2-139": [
+      "gardevoir"
+    ],
+    "B2-140": [
+      "gardevoir"
+    ],
+    "B2-141": [
+      "gardevoir"
+    ],
+    "B2-142": [
+      "gardevoir"
+    ],
+    "B2-143": [
+      "gardevoir"
+    ],
+    "B2-144": [
+      "gardevoir"
+    ],
+    "B2-145": [
+      "gardevoir"
+    ],
+    "B2-146": [
+      "gardevoir"
+    ],
+    "B2-147": [
+      "gardevoir"
+    ],
+    "B2-148": [
+      "gardevoir"
+    ],
+    "B2-149": [
+      "gardevoir"
+    ],
+    "B2-150": [
+      "gardevoir"
+    ],
+    "B2-151": [
+      "gardevoir"
+    ],
+    "B2-152": [
+      "gardevoir"
+    ],
+    "B2-153": [
+      "gardevoir"
+    ],
+    "B2-154": [
+      "gardevoir"
+    ],
+    "B2-155": [
+      "gardevoir"
+    ],
+    "B2-156": [
+      "gardevoir"
+    ],
+    "B2-157": [
+      "gardevoir"
+    ],
+    "B2-158": [
+      "gardevoir"
+    ],
+    "B2-159": [
+      "gardevoir"
+    ],
+    "B2-160": [
+      "gardevoir"
+    ],
+    "B2-161": [
+      "gardevoir"
+    ],
+    "B2-162": [
+      "gardevoir"
+    ],
+    "B2-163": [
+      "gardevoir"
+    ],
+    "B2-164": [
+      "gardevoir"
+    ],
+    "B2-165": [
+      "gardevoir"
+    ],
+    "B2-166": [
+      "gardevoir"
+    ],
+    "B2-167": [
+      "gardevoir"
+    ],
+    "B2-168": [
+      "gardevoir"
+    ],
+    "B2-169": [
+      "gardevoir"
+    ],
+    "B2-170": [
+      "gardevoir"
+    ],
+    "B2-171": [
+      "gardevoir"
+    ],
+    "B2-172": [
+      "gardevoir"
+    ],
+    "B2-173": [
+      "gardevoir"
+    ],
+    "B2-174": [
+      "gardevoir"
+    ],
+    "B2-175": [
+      "gardevoir"
+    ],
+    "B2-176": [
+      "gardevoir"
+    ],
+    "B2-177": [
+      "gardevoir"
+    ],
+    "B2-178": [
+      "gardevoir"
+    ],
+    "B2-179": [
+      "gardevoir"
+    ],
+    "B2-180": [
+      "gardevoir"
+    ],
+    "B2-181": [
+      "gardevoir"
+    ],
+    "B2-182": [
+      "gardevoir"
+    ],
+    "B2-183": [
+      "gardevoir"
+    ],
+    "B2-184": [
+      "gardevoir"
+    ],
+    "B2-185": [
+      "gardevoir"
+    ],
+    "B2-186": [
+      "gardevoir"
+    ],
+    "B2-187": [
+      "gardevoir"
+    ],
+    "B2-188": [
+      "gardevoir"
+    ],
+    "B2-189": [
+      "gardevoir"
+    ],
+    "B2-190": [
+      "gardevoir"
+    ],
+    "B2-191": [
+      "gardevoir"
+    ],
+    "B2-192": [
+      "gardevoir"
+    ],
+    "B2-193": [
+      "gardevoir"
+    ],
+    "B2-194": [
+      "gardevoir"
+    ],
+    "B2-195": [
+      "gardevoir"
+    ],
+    "B2-196": [
+      "gardevoir"
+    ],
+    "B2-197": [
+      "gardevoir"
+    ],
+    "B2-198": [
+      "gardevoir"
+    ],
+    "B2-199": [
+      "gardevoir"
+    ],
+    "B2-200": [
+      "gardevoir"
+    ],
+    "B2-201": [
+      "gardevoir"
+    ],
+    "B2-202": [
+      "gardevoir"
+    ],
+    "B2-203": [
+      "gardevoir"
+    ],
+    "B2-204": [
+      "gardevoir"
+    ],
+    "B2-205": [
+      "gardevoir"
+    ],
+    "B2-206": [
+      "gardevoir"
+    ],
+    "B2-207": [
+      "gardevoir"
+    ],
+    "B2-208": [
+      "gardevoir"
+    ],
+    "B2-209": [
+      "gardevoir"
+    ],
+    "B2-210": [
+      "gardevoir"
+    ],
+    "B2-211": [
+      "gardevoir"
+    ],
+    "B2-212": [
+      "gardevoir"
+    ],
+    "B2-213": [
+      "gardevoir"
+    ],
+    "B2-214": [
+      "gardevoir"
+    ],
+    "B2-215": [
+      "gardevoir"
+    ],
+    "B2-216": [
+      "gardevoir"
+    ],
+    "B2-217": [
+      "gardevoir"
+    ],
+    "B2-218": [
+      "gardevoir"
+    ],
+    "B2-219": [
+      "gardevoir"
+    ],
+    "B2-220": [
+      "gardevoir"
+    ],
+    "B2-221": [
+      "gardevoir"
+    ],
+    "B2-222": [
+      "gardevoir"
+    ],
+    "B2-223": [
+      "gardevoir"
+    ],
+    "B2-224": [
+      "gardevoir"
+    ],
+    "B2-225": [
+      "gardevoir"
+    ],
+    "B2-226": [
+      "gardevoir"
+    ],
+    "B2-227": [
+      "gardevoir"
+    ],
+    "B2-228": [
+      "gardevoir"
+    ],
+    "B2-229": [
+      "gardevoir"
+    ],
+    "B2-230": [
+      "gardevoir"
+    ],
+    "B2-231": [
+      "gardevoir"
+    ],
+    "B2-232": [
+      "gardevoir"
+    ],
+    "B2-233": [
+      "gardevoir"
+    ],
+    "B2-234": [
+      "gardevoir"
+    ],
+    "B2a-001": [
+      "paldean"
+    ],
+    "B2a-002": [
+      "paldean"
+    ],
+    "B2a-003": [
+      "paldean"
+    ],
+    "B2a-004": [
+      "paldean"
+    ],
+    "B2a-005": [
+      "paldean"
+    ],
+    "B2a-006": [
+      "paldean"
+    ],
+    "B2a-007": [
+      "paldean"
+    ],
+    "B2a-008": [
+      "paldean"
+    ],
+    "B2a-009": [
+      "paldean"
+    ],
+    "B2a-010": [
+      "paldean"
+    ],
+    "B2a-011": [
+      "paldean"
+    ],
+    "B2a-012": [
+      "paldean"
+    ],
+    "B2a-013": [
+      "paldean"
+    ],
+    "B2a-014": [
+      "paldean"
+    ],
+    "B2a-015": [
+      "paldean"
+    ],
+    "B2a-016": [
+      "paldean"
+    ],
+    "B2a-017": [
+      "paldean"
+    ],
+    "B2a-018": [
+      "paldean"
+    ],
+    "B2a-019": [
+      "paldean"
+    ],
+    "B2a-020": [
+      "paldean"
+    ],
+    "B2a-021": [
+      "paldean"
+    ],
+    "B2a-022": [
+      "paldean"
+    ],
+    "B2a-023": [
+      "paldean"
+    ],
+    "B2a-024": [
+      "paldean"
+    ],
+    "B2a-025": [
+      "paldean"
+    ],
+    "B2a-026": [
+      "paldean"
+    ],
+    "B2a-027": [
+      "paldean"
+    ],
+    "B2a-028": [
+      "paldean"
+    ],
+    "B2a-029": [
+      "paldean"
+    ],
+    "B2a-030": [
+      "paldean"
+    ],
+    "B2a-031": [
+      "paldean"
+    ],
+    "B2a-032": [
+      "paldean"
+    ],
+    "B2a-033": [
+      "paldean"
+    ],
+    "B2a-034": [
+      "paldean"
+    ],
+    "B2a-035": [
+      "paldean"
+    ],
+    "B2a-036": [
+      "paldean"
+    ],
+    "B2a-037": [
+      "paldean"
+    ],
+    "B2a-038": [
+      "paldean"
+    ],
+    "B2a-039": [
+      "paldean"
+    ],
+    "B2a-040": [
+      "paldean"
+    ],
+    "B2a-041": [
+      "paldean"
+    ],
+    "B2a-042": [
+      "paldean"
+    ],
+    "B2a-043": [
+      "paldean"
+    ],
+    "B2a-044": [
+      "paldean"
+    ],
+    "B2a-045": [
+      "paldean"
+    ],
+    "B2a-046": [
+      "paldean"
+    ],
+    "B2a-047": [
+      "paldean"
+    ],
+    "B2a-048": [
+      "paldean"
+    ],
+    "B2a-049": [
+      "paldean"
+    ],
+    "B2a-050": [
+      "paldean"
+    ],
+    "B2a-051": [
+      "paldean"
+    ],
+    "B2a-052": [
+      "paldean"
+    ],
+    "B2a-053": [
+      "paldean"
+    ],
+    "B2a-054": [
+      "paldean"
+    ],
+    "B2a-055": [
+      "paldean"
+    ],
+    "B2a-056": [
+      "paldean"
+    ],
+    "B2a-057": [
+      "paldean"
+    ],
+    "B2a-058": [
+      "paldean"
+    ],
+    "B2a-059": [
+      "paldean"
+    ],
+    "B2a-060": [
+      "paldean"
+    ],
+    "B2a-061": [
+      "paldean"
+    ],
+    "B2a-062": [
+      "paldean"
+    ],
+    "B2a-063": [
+      "paldean"
+    ],
+    "B2a-064": [
+      "paldean"
+    ],
+    "B2a-065": [
+      "paldean"
+    ],
+    "B2a-066": [
+      "paldean"
+    ],
+    "B2a-067": [
+      "paldean"
+    ],
+    "B2a-068": [
+      "paldean"
+    ],
+    "B2a-069": [
+      "paldean"
+    ],
+    "B2a-070": [
+      "paldean"
+    ],
+    "B2a-071": [
+      "paldean"
+    ],
+    "B2a-072": [
+      "paldean"
+    ],
+    "B2a-073": [
+      "paldean"
+    ],
+    "B2a-074": [
+      "paldean"
+    ],
+    "B2a-075": [
+      "paldean"
+    ],
+    "B2a-076": [
+      "paldean"
+    ],
+    "B2a-077": [
+      "paldean"
+    ],
+    "B2a-078": [
+      "paldean"
+    ],
+    "B2a-079": [
+      "paldean"
+    ],
+    "B2a-080": [
+      "paldean"
+    ],
+    "B2a-081": [
+      "paldean"
+    ],
+    "B2a-082": [
+      "paldean"
+    ],
+    "B2a-083": [
+      "paldean"
+    ],
+    "B2a-084": [
+      "paldean"
+    ],
+    "B2a-085": [
+      "paldean"
+    ],
+    "B2a-086": [
+      "paldean"
+    ],
+    "B2a-087": [
+      "paldean"
+    ],
+    "B2a-088": [
+      "paldean"
+    ],
+    "B2a-089": [
+      "paldean"
+    ],
+    "B2a-090": [
+      "paldean"
+    ],
+    "B2a-091": [
+      "paldean"
+    ],
+    "B2a-092": [
+      "paldean"
+    ],
+    "B2a-093": [
+      "paldean"
+    ],
+    "B2a-094": [
+      "paldean"
+    ],
+    "B2a-095": [
+      "paldean"
+    ],
+    "B2a-096": [
+      "paldean"
+    ],
+    "B2a-097": [
+      "paldean"
+    ],
+    "B2a-098": [
+      "paldean"
+    ],
+    "B2a-099": [
+      "paldean"
+    ],
+    "B2a-100": [
+      "paldean"
+    ],
+    "B2a-101": [
+      "paldean"
+    ],
+    "B2a-102": [
+      "paldean"
+    ],
+    "B2a-103": [
+      "paldean"
+    ],
+    "B2a-104": [
+      "paldean"
+    ],
+    "B2a-105": [
+      "paldean"
+    ],
+    "B2a-106": [
+      "paldean"
+    ],
+    "B2a-107": [
+      "paldean"
+    ],
+    "B2a-108": [
+      "paldean"
+    ],
+    "B2a-109": [
+      "paldean"
+    ],
+    "B2a-110": [
+      "paldean"
+    ],
+    "B2a-111": [
+      "paldean"
+    ],
+    "B2a-112": [
+      "paldean"
+    ],
+    "B2a-113": [
+      "paldean"
+    ],
+    "B2a-114": [
+      "paldean"
+    ],
+    "B2a-115": [
+      "paldean"
+    ],
+    "B2a-116": [
+      "paldean"
+    ],
+    "B2a-117": [
+      "paldean"
+    ],
+    "B2a-118": [
+      "paldean"
+    ],
+    "B2a-119": [
+      "paldean"
+    ],
+    "B2a-120": [
+      "paldean"
+    ],
+    "B2a-121": [
+      "paldean"
+    ],
+    "B2a-122": [
+      "paldean"
+    ],
+    "B2a-123": [
+      "paldean"
+    ],
+    "B2a-124": [
+      "paldean"
+    ],
+    "B2a-125": [
+      "paldean"
+    ],
+    "B2a-126": [
+      "paldean"
+    ],
+    "B2a-127": [
+      "paldean"
+    ],
+    "B2a-128": [
+      "paldean"
+    ],
+    "B2a-129": [
+      "paldean"
+    ],
+    "B2a-130": [
+      "paldean"
+    ],
+    "B2a-131": [
+      "paldean"
+    ],
+    "B2b-001": [
+      "mega-shine"
+    ],
+    "B2b-002": [
+      "mega-shine"
+    ],
+    "B2b-003": [
+      "mega-shine"
+    ],
+    "B2b-004": [
+      "mega-shine"
+    ],
+    "B2b-005": [
+      "mega-shine"
+    ],
+    "B2b-006": [
+      "mega-shine"
+    ],
+    "B2b-007": [
+      "mega-shine"
+    ],
+    "B2b-008": [
+      "mega-shine"
+    ],
+    "B2b-009": [
+      "mega-shine"
+    ],
+    "B2b-010": [
+      "mega-shine"
+    ],
+    "B2b-011": [
+      "mega-shine"
+    ],
+    "B2b-012": [
+      "mega-shine"
+    ],
+    "B2b-013": [
+      "mega-shine"
+    ],
+    "B2b-014": [
+      "mega-shine"
+    ],
+    "B2b-015": [
+      "mega-shine"
+    ],
+    "B2b-016": [
+      "mega-shine"
+    ],
+    "B2b-017": [
+      "mega-shine"
+    ],
+    "B2b-018": [
+      "mega-shine"
+    ],
+    "B2b-019": [
+      "mega-shine"
+    ],
+    "B2b-020": [
+      "mega-shine"
+    ],
+    "B2b-021": [
+      "mega-shine"
+    ],
+    "B2b-022": [
+      "mega-shine"
+    ],
+    "B2b-023": [
+      "mega-shine"
+    ],
+    "B2b-024": [
+      "mega-shine"
+    ],
+    "B2b-025": [
+      "mega-shine"
+    ],
+    "B2b-026": [
+      "mega-shine"
+    ],
+    "B2b-027": [
+      "mega-shine"
+    ],
+    "B2b-028": [
+      "mega-shine"
+    ],
+    "B2b-029": [
+      "mega-shine"
+    ],
+    "B2b-030": [
+      "mega-shine"
+    ],
+    "B2b-031": [
+      "mega-shine"
+    ],
+    "B2b-032": [
+      "mega-shine"
+    ],
+    "B2b-033": [
+      "mega-shine"
+    ],
+    "B2b-034": [
+      "mega-shine"
+    ],
+    "B2b-035": [
+      "mega-shine"
+    ],
+    "B2b-036": [
+      "mega-shine"
+    ],
+    "B2b-037": [
+      "mega-shine"
+    ],
+    "B2b-038": [
+      "mega-shine"
+    ],
+    "B2b-039": [
+      "mega-shine"
+    ],
+    "B2b-040": [
+      "mega-shine"
+    ],
+    "B2b-041": [
+      "mega-shine"
+    ],
+    "B2b-042": [
+      "mega-shine"
+    ],
+    "B2b-043": [
+      "mega-shine"
+    ],
+    "B2b-044": [
+      "mega-shine"
+    ],
+    "B2b-045": [
+      "mega-shine"
+    ],
+    "B2b-046": [
+      "mega-shine"
+    ],
+    "B2b-047": [
+      "mega-shine"
+    ],
+    "B2b-048": [
+      "mega-shine"
+    ],
+    "B2b-049": [
+      "mega-shine"
+    ],
+    "B2b-050": [
+      "mega-shine"
+    ],
+    "B2b-051": [
+      "mega-shine"
+    ],
+    "B2b-052": [
+      "mega-shine"
+    ],
+    "B2b-053": [
+      "mega-shine"
+    ],
+    "B2b-054": [
+      "mega-shine"
+    ],
+    "B2b-055": [
+      "mega-shine"
+    ],
+    "B2b-056": [
+      "mega-shine"
+    ],
+    "B2b-057": [
+      "mega-shine"
+    ],
+    "B2b-058": [
+      "mega-shine"
+    ],
+    "B2b-059": [
+      "mega-shine"
+    ],
+    "B2b-060": [
+      "mega-shine"
+    ],
+    "B2b-061": [
+      "mega-shine"
+    ],
+    "B2b-062": [
+      "mega-shine"
+    ],
+    "B2b-063": [
+      "mega-shine"
+    ],
+    "B2b-064": [
+      "mega-shine"
+    ],
+    "B2b-065": [
+      "mega-shine"
+    ],
+    "B2b-066": [
+      "mega-shine"
+    ],
+    "B2b-067": [
+      "mega-shine"
+    ],
+    "B2b-068": [
+      "mega-shine"
+    ],
+    "B2b-069": [
+      "mega-shine"
+    ],
+    "B2b-070": [
+      "mega-shine"
+    ],
+    "B2b-071": [
+      "mega-shine"
+    ],
+    "B2b-072": [
+      "mega-shine"
+    ],
+    "B2b-073": [
+      "mega-shine"
+    ],
+    "B2b-074": [
+      "mega-shine"
+    ],
+    "B2b-075": [
+      "mega-shine"
+    ],
+    "B2b-076": [
+      "mega-shine"
+    ],
+    "B2b-077": [
+      "mega-shine"
+    ],
+    "B2b-078": [
+      "mega-shine"
+    ],
+    "B2b-079": [
+      "mega-shine"
+    ],
+    "B2b-080": [
+      "mega-shine"
+    ],
+    "B2b-081": [
+      "mega-shine"
+    ],
+    "B2b-082": [
+      "mega-shine"
+    ],
+    "B2b-083": [
+      "mega-shine"
+    ],
+    "B2b-084": [
+      "mega-shine"
+    ],
+    "B2b-085": [
+      "mega-shine"
+    ],
+    "B2b-086": [
+      "mega-shine"
+    ],
+    "B2b-087": [
+      "mega-shine"
+    ],
+    "B2b-088": [
+      "mega-shine"
+    ],
+    "B2b-089": [
+      "mega-shine"
+    ],
+    "B2b-090": [
+      "mega-shine"
+    ],
+    "B2b-091": [
+      "mega-shine"
+    ],
+    "B2b-092": [
+      "mega-shine"
+    ],
+    "B2b-093": [
+      "mega-shine"
+    ],
+    "B2b-094": [
+      "mega-shine"
+    ],
+    "B2b-095": [
+      "mega-shine"
+    ],
+    "B2b-096": [
+      "mega-shine"
+    ],
+    "B2b-097": [
+      "mega-shine"
+    ],
+    "B2b-098": [
+      "mega-shine"
+    ],
+    "B2b-099": [
+      "mega-shine"
+    ],
+    "B2b-100": [
+      "mega-shine"
+    ],
+    "B2b-101": [
+      "mega-shine"
+    ],
+    "B2b-102": [
+      "mega-shine"
+    ],
+    "B2b-103": [
+      "mega-shine"
+    ],
+    "B2b-104": [
+      "mega-shine"
+    ],
+    "B2b-105": [
+      "mega-shine"
+    ],
+    "B2b-106": [
+      "mega-shine"
+    ],
+    "B2b-107": [
+      "mega-shine"
+    ],
+    "B2b-108": [
+      "mega-shine"
+    ],
+    "B2b-109": [
+      "mega-shine"
+    ],
+    "B2b-110": [
+      "mega-shine"
+    ],
+    "B2b-111": [
+      "mega-shine"
+    ],
+    "B2b-112": [
+      "mega-shine"
+    ],
+    "B2b-113": [
+      "mega-shine"
+    ],
+    "B2b-114": [
+      "mega-shine"
+    ],
+    "B2b-115": [
+      "mega-shine"
+    ],
+    "B2b-116": [
+      "mega-shine"
+    ],
+    "B2b-117": [
+      "mega-shine"
+    ],
+    "B3-001": [
+      "pulsing-aura"
+    ],
+    "B3-002": [
+      "pulsing-aura"
+    ],
+    "B3-003": [
+      "pulsing-aura"
+    ],
+    "B3-004": [
+      "pulsing-aura"
+    ],
+    "B3-005": [
+      "pulsing-aura"
+    ],
+    "B3-006": [
+      "pulsing-aura"
+    ],
+    "B3-007": [
+      "pulsing-aura"
+    ],
+    "B3-008": [
+      "pulsing-aura"
+    ],
+    "B3-009": [
+      "pulsing-aura"
+    ],
+    "B3-010": [
+      "pulsing-aura"
+    ],
+    "B3-011": [
+      "pulsing-aura"
+    ],
+    "B3-012": [
+      "pulsing-aura"
+    ],
+    "B3-013": [
+      "pulsing-aura"
+    ],
+    "B3-014": [
+      "pulsing-aura"
+    ],
+    "B3-015": [
+      "pulsing-aura"
+    ],
+    "B3-016": [
+      "pulsing-aura"
+    ],
+    "B3-017": [
+      "pulsing-aura"
+    ],
+    "B3-018": [
+      "pulsing-aura"
+    ],
+    "B3-019": [
+      "pulsing-aura"
+    ],
+    "B3-020": [
+      "pulsing-aura"
+    ],
+    "B3-021": [
+      "pulsing-aura"
+    ],
+    "B3-022": [
+      "pulsing-aura"
+    ],
+    "B3-023": [
+      "pulsing-aura"
+    ],
+    "B3-024": [
+      "pulsing-aura"
+    ],
+    "B3-025": [
+      "pulsing-aura"
+    ],
+    "B3-026": [
+      "pulsing-aura"
+    ],
+    "B3-027": [
+      "pulsing-aura"
+    ],
+    "B3-028": [
+      "pulsing-aura"
+    ],
+    "B3-029": [
+      "pulsing-aura"
+    ],
+    "B3-030": [
+      "pulsing-aura"
+    ],
+    "B3-031": [
+      "pulsing-aura"
+    ],
+    "B3-032": [
+      "pulsing-aura"
+    ],
+    "B3-033": [
+      "pulsing-aura"
+    ],
+    "B3-034": [
+      "pulsing-aura"
+    ],
+    "B3-035": [
+      "pulsing-aura"
+    ],
+    "B3-036": [
+      "pulsing-aura"
+    ],
+    "B3-037": [
+      "pulsing-aura"
+    ],
+    "B3-038": [
+      "pulsing-aura"
+    ],
+    "B3-039": [
+      "pulsing-aura"
+    ],
+    "B3-040": [
+      "pulsing-aura"
+    ],
+    "B3-041": [
+      "pulsing-aura"
+    ],
+    "B3-042": [
+      "pulsing-aura"
+    ],
+    "B3-043": [
+      "pulsing-aura"
+    ],
+    "B3-044": [
+      "pulsing-aura"
+    ],
+    "B3-045": [
+      "pulsing-aura"
+    ],
+    "B3-046": [
+      "pulsing-aura"
+    ],
+    "B3-047": [
+      "pulsing-aura"
+    ],
+    "B3-048": [
+      "pulsing-aura"
+    ],
+    "B3-049": [
+      "pulsing-aura"
+    ],
+    "B3-050": [
+      "pulsing-aura"
+    ],
+    "B3-051": [
+      "pulsing-aura"
+    ],
+    "B3-052": [
+      "pulsing-aura"
+    ],
+    "B3-053": [
+      "pulsing-aura"
+    ],
+    "B3-054": [
+      "pulsing-aura"
+    ],
+    "B3-055": [
+      "pulsing-aura"
+    ],
+    "B3-056": [
+      "pulsing-aura"
+    ],
+    "B3-057": [
+      "pulsing-aura"
+    ],
+    "B3-058": [
+      "pulsing-aura"
+    ],
+    "B3-059": [
+      "pulsing-aura"
+    ],
+    "B3-060": [
+      "pulsing-aura"
+    ],
+    "B3-061": [
+      "pulsing-aura"
+    ],
+    "B3-062": [
+      "pulsing-aura"
+    ],
+    "B3-063": [
+      "pulsing-aura"
+    ],
+    "B3-064": [
+      "pulsing-aura"
+    ],
+    "B3-065": [
+      "pulsing-aura"
+    ],
+    "B3-066": [
+      "pulsing-aura"
+    ],
+    "B3-067": [
+      "pulsing-aura"
+    ],
+    "B3-068": [
+      "pulsing-aura"
+    ],
+    "B3-069": [
+      "pulsing-aura"
+    ],
+    "B3-070": [
+      "pulsing-aura"
+    ],
+    "B3-071": [
+      "pulsing-aura"
+    ],
+    "B3-072": [
+      "pulsing-aura"
+    ],
+    "B3-073": [
+      "pulsing-aura"
+    ],
+    "B3-074": [
+      "pulsing-aura"
+    ],
+    "B3-075": [
+      "pulsing-aura"
+    ],
+    "B3-076": [
+      "pulsing-aura"
+    ],
+    "B3-077": [
+      "pulsing-aura"
+    ],
+    "B3-078": [
+      "pulsing-aura"
+    ],
+    "B3-079": [
+      "pulsing-aura"
+    ],
+    "B3-080": [
+      "pulsing-aura"
+    ],
+    "B3-081": [
+      "pulsing-aura"
+    ],
+    "B3-082": [
+      "pulsing-aura"
+    ],
+    "B3-083": [
+      "pulsing-aura"
+    ],
+    "B3-084": [
+      "pulsing-aura"
+    ],
+    "B3-085": [
+      "pulsing-aura"
+    ],
+    "B3-086": [
+      "pulsing-aura"
+    ],
+    "B3-087": [
+      "pulsing-aura"
+    ],
+    "B3-088": [
+      "pulsing-aura"
+    ],
+    "B3-089": [
+      "pulsing-aura"
+    ],
+    "B3-090": [
+      "pulsing-aura"
+    ],
+    "B3-091": [
+      "pulsing-aura"
+    ],
+    "B3-092": [
+      "pulsing-aura"
+    ],
+    "B3-093": [
+      "pulsing-aura"
+    ],
+    "B3-094": [
+      "pulsing-aura"
+    ],
+    "B3-095": [
+      "pulsing-aura"
+    ],
+    "B3-096": [
+      "pulsing-aura"
+    ],
+    "B3-097": [
+      "pulsing-aura"
+    ],
+    "B3-098": [
+      "pulsing-aura"
+    ],
+    "B3-099": [
+      "pulsing-aura"
+    ],
+    "B3-100": [
+      "pulsing-aura"
+    ],
+    "B3-101": [
+      "pulsing-aura"
+    ],
+    "B3-102": [
+      "pulsing-aura"
+    ],
+    "B3-103": [
+      "pulsing-aura"
+    ],
+    "B3-104": [
+      "pulsing-aura"
+    ],
+    "B3-105": [
+      "pulsing-aura"
+    ],
+    "B3-106": [
+      "pulsing-aura"
+    ],
+    "B3-107": [
+      "pulsing-aura"
+    ],
+    "B3-108": [
+      "pulsing-aura"
+    ],
+    "B3-109": [
+      "pulsing-aura"
+    ],
+    "B3-110": [
+      "pulsing-aura"
+    ],
+    "B3-111": [
+      "pulsing-aura"
+    ],
+    "B3-112": [
+      "pulsing-aura"
+    ],
+    "B3-113": [
+      "pulsing-aura"
+    ],
+    "B3-114": [
+      "pulsing-aura"
+    ],
+    "B3-115": [
+      "pulsing-aura"
+    ],
+    "B3-116": [
+      "pulsing-aura"
+    ],
+    "B3-117": [
+      "pulsing-aura"
+    ],
+    "B3-118": [
+      "pulsing-aura"
+    ],
+    "B3-119": [
+      "pulsing-aura"
+    ],
+    "B3-120": [
+      "pulsing-aura"
+    ],
+    "B3-121": [
+      "pulsing-aura"
+    ],
+    "B3-122": [
+      "pulsing-aura"
+    ],
+    "B3-123": [
+      "pulsing-aura"
+    ],
+    "B3-124": [
+      "pulsing-aura"
+    ],
+    "B3-125": [
+      "pulsing-aura"
+    ],
+    "B3-126": [
+      "pulsing-aura"
+    ],
+    "B3-127": [
+      "pulsing-aura"
+    ],
+    "B3-128": [
+      "pulsing-aura"
+    ],
+    "B3-129": [
+      "pulsing-aura"
+    ],
+    "B3-130": [
+      "pulsing-aura"
+    ],
+    "B3-131": [
+      "pulsing-aura"
+    ],
+    "B3-132": [
+      "pulsing-aura"
+    ],
+    "B3-133": [
+      "pulsing-aura"
+    ],
+    "B3-134": [
+      "pulsing-aura"
+    ],
+    "B3-135": [
+      "pulsing-aura"
+    ],
+    "B3-136": [
+      "pulsing-aura"
+    ],
+    "B3-137": [
+      "pulsing-aura"
+    ],
+    "B3-138": [
+      "pulsing-aura"
+    ],
+    "B3-139": [
+      "pulsing-aura"
+    ],
+    "B3-140": [
+      "pulsing-aura"
+    ],
+    "B3-141": [
+      "pulsing-aura"
+    ],
+    "B3-142": [
+      "pulsing-aura"
+    ],
+    "B3-143": [
+      "pulsing-aura"
+    ],
+    "B3-144": [
+      "pulsing-aura"
+    ],
+    "B3-145": [
+      "pulsing-aura"
+    ],
+    "B3-146": [
+      "pulsing-aura"
+    ],
+    "B3-147": [
+      "pulsing-aura"
+    ],
+    "B3-148": [
+      "pulsing-aura"
+    ],
+    "B3-149": [
+      "pulsing-aura"
+    ],
+    "B3-150": [
+      "pulsing-aura"
+    ],
+    "B3-151": [
+      "pulsing-aura"
+    ],
+    "B3-152": [
+      "pulsing-aura"
+    ],
+    "B3-153": [
+      "pulsing-aura"
+    ],
+    "B3-154": [
+      "pulsing-aura"
+    ],
+    "B3-155": [
+      "pulsing-aura"
+    ],
+    "B3-156": [
+      "pulsing-aura"
+    ],
+    "B3-157": [
+      "pulsing-aura"
+    ],
+    "B3-158": [
+      "pulsing-aura"
+    ],
+    "B3-159": [
+      "pulsing-aura"
+    ],
+    "B3-160": [
+      "pulsing-aura"
+    ],
+    "B3-161": [
+      "pulsing-aura"
+    ],
+    "B3-162": [
+      "pulsing-aura"
+    ],
+    "B3-163": [
+      "pulsing-aura"
+    ],
+    "B3-164": [
+      "pulsing-aura"
+    ],
+    "B3-165": [
+      "pulsing-aura"
+    ],
+    "B3-166": [
+      "pulsing-aura"
+    ],
+    "B3-167": [
+      "pulsing-aura"
+    ],
+    "B3-168": [
+      "pulsing-aura"
+    ],
+    "B3-169": [
+      "pulsing-aura"
+    ],
+    "B3-170": [
+      "pulsing-aura"
+    ],
+    "B3-171": [
+      "pulsing-aura"
+    ],
+    "B3-172": [
+      "pulsing-aura"
+    ],
+    "B3-173": [
+      "pulsing-aura"
+    ],
+    "B3-174": [
+      "pulsing-aura"
+    ],
+    "B3-175": [
+      "pulsing-aura"
+    ],
+    "B3-176": [
+      "pulsing-aura"
+    ],
+    "B3-177": [
+      "pulsing-aura"
+    ],
+    "B3-178": [
+      "pulsing-aura"
+    ],
+    "B3-179": [
+      "pulsing-aura"
+    ],
+    "B3-180": [
+      "pulsing-aura"
+    ],
+    "B3-181": [
+      "pulsing-aura"
+    ],
+    "B3-182": [
+      "pulsing-aura"
+    ],
+    "B3-183": [
+      "pulsing-aura"
+    ],
+    "B3-184": [
+      "pulsing-aura"
+    ],
+    "B3-185": [
+      "pulsing-aura"
+    ],
+    "B3-186": [
+      "pulsing-aura"
+    ],
+    "B3-187": [
+      "pulsing-aura"
+    ],
+    "B3-188": [
+      "pulsing-aura"
+    ],
+    "B3-189": [
+      "pulsing-aura"
+    ],
+    "B3-190": [
+      "pulsing-aura"
+    ],
+    "B3-191": [
+      "pulsing-aura"
+    ],
+    "B3-192": [
+      "pulsing-aura"
+    ],
+    "B3-193": [
+      "pulsing-aura"
+    ],
+    "B3-194": [
+      "pulsing-aura"
+    ],
+    "B3-195": [
+      "pulsing-aura"
+    ],
+    "B3-196": [
+      "pulsing-aura"
+    ],
+    "B3-197": [
+      "pulsing-aura"
+    ],
+    "B3-198": [
+      "pulsing-aura"
+    ],
+    "B3-199": [
+      "pulsing-aura"
+    ],
+    "B3-200": [
+      "pulsing-aura"
+    ],
+    "B3-201": [
+      "pulsing-aura"
+    ],
+    "B3-202": [
+      "pulsing-aura"
+    ],
+    "B3-203": [
+      "pulsing-aura"
+    ],
+    "B3-204": [
+      "pulsing-aura"
+    ],
+    "B3-205": [
+      "pulsing-aura"
+    ],
+    "B3-206": [
+      "pulsing-aura"
+    ],
+    "B3-207": [
+      "pulsing-aura"
+    ],
+    "B3-208": [
+      "pulsing-aura"
+    ],
+    "B3-209": [
+      "pulsing-aura"
+    ],
+    "B3-210": [
+      "pulsing-aura"
+    ],
+    "B3-211": [
+      "pulsing-aura"
+    ],
+    "B3-212": [
+      "pulsing-aura"
+    ],
+    "B3-213": [
+      "pulsing-aura"
+    ],
+    "B3-214": [
+      "pulsing-aura"
+    ],
+    "B3-215": [
+      "pulsing-aura"
+    ],
+    "B3-216": [
+      "pulsing-aura"
+    ],
+    "B3-217": [
+      "pulsing-aura"
+    ],
+    "B3-218": [
+      "pulsing-aura"
+    ],
+    "B3-219": [
+      "pulsing-aura"
+    ],
+    "B3-220": [
+      "pulsing-aura"
+    ],
+    "B3-221": [
+      "pulsing-aura"
+    ],
+    "B3-222": [
+      "pulsing-aura"
+    ],
+    "B3-223": [
+      "pulsing-aura"
+    ],
+    "B3-224": [
+      "pulsing-aura"
+    ],
+    "B3-225": [
+      "pulsing-aura"
+    ],
+    "B3-226": [
+      "pulsing-aura"
+    ],
+    "B3-227": [
+      "pulsing-aura"
+    ],
+    "B3-228": [
+      "pulsing-aura"
+    ],
+    "B3-229": [
+      "pulsing-aura"
+    ],
+    "B3-230": [
+      "pulsing-aura"
+    ],
+    "B3-231": [
+      "pulsing-aura"
+    ],
+    "B3-232": [
+      "pulsing-aura"
+    ],
+    "B3-233": [
+      "pulsing-aura"
+    ],
+    "B3-234": [
+      "pulsing-aura"
+    ],
+    "B3a-001": [
+      "paradox-drive"
+    ],
+    "B3a-002": [
+      "paradox-drive"
+    ],
+    "B3a-003": [
+      "paradox-drive"
+    ],
+    "B3a-004": [
+      "paradox-drive"
+    ],
+    "B3a-005": [
+      "paradox-drive"
+    ],
+    "B3a-006": [
+      "paradox-drive"
+    ],
+    "B3a-007": [
+      "paradox-drive"
+    ],
+    "B3a-008": [
+      "paradox-drive"
+    ],
+    "B3a-009": [
+      "paradox-drive"
+    ],
+    "B3a-010": [
+      "paradox-drive"
+    ],
+    "B3a-011": [
+      "paradox-drive"
+    ],
+    "B3a-012": [
+      "paradox-drive"
+    ],
+    "B3a-013": [
+      "paradox-drive"
+    ],
+    "B3a-014": [
+      "paradox-drive"
+    ],
+    "B3a-015": [
+      "paradox-drive"
+    ],
+    "B3a-016": [
+      "paradox-drive"
+    ],
+    "B3a-017": [
+      "paradox-drive"
+    ],
+    "B3a-018": [
+      "paradox-drive"
+    ],
+    "B3a-019": [
+      "paradox-drive"
+    ],
+    "B3a-020": [
+      "paradox-drive"
+    ],
+    "B3a-021": [
+      "paradox-drive"
+    ],
+    "B3a-022": [
+      "paradox-drive"
+    ],
+    "B3a-023": [
+      "paradox-drive"
+    ],
+    "B3a-024": [
+      "paradox-drive"
+    ],
+    "B3a-025": [
+      "paradox-drive"
+    ],
+    "B3a-026": [
+      "paradox-drive"
+    ],
+    "B3a-027": [
+      "paradox-drive"
+    ],
+    "B3a-028": [
+      "paradox-drive"
+    ],
+    "B3a-029": [
+      "paradox-drive"
+    ],
+    "B3a-030": [
+      "paradox-drive"
+    ],
+    "B3a-031": [
+      "paradox-drive"
+    ],
+    "B3a-032": [
+      "paradox-drive"
+    ],
+    "B3a-033": [
+      "paradox-drive"
+    ],
+    "B3a-034": [
+      "paradox-drive"
+    ],
+    "B3a-035": [
+      "paradox-drive"
+    ],
+    "B3a-036": [
+      "paradox-drive"
+    ],
+    "B3a-037": [
+      "paradox-drive"
+    ],
+    "B3a-038": [
+      "paradox-drive"
+    ],
+    "B3a-039": [
+      "paradox-drive"
+    ],
+    "B3a-040": [
+      "paradox-drive"
+    ],
+    "B3a-041": [
+      "paradox-drive"
+    ],
+    "B3a-042": [
+      "paradox-drive"
+    ],
+    "B3a-043": [
+      "paradox-drive"
+    ],
+    "B3a-044": [
+      "paradox-drive"
+    ],
+    "B3a-045": [
+      "paradox-drive"
+    ],
+    "B3a-046": [
+      "paradox-drive"
+    ],
+    "B3a-047": [
+      "paradox-drive"
+    ],
+    "B3a-048": [
+      "paradox-drive"
+    ],
+    "B3a-049": [
+      "paradox-drive"
+    ],
+    "B3a-050": [
+      "paradox-drive"
+    ],
+    "B3a-051": [
+      "paradox-drive"
+    ],
+    "B3a-052": [
+      "paradox-drive"
+    ],
+    "B3a-053": [
+      "paradox-drive"
+    ],
+    "B3a-054": [
+      "paradox-drive"
+    ],
+    "B3a-055": [
+      "paradox-drive"
+    ],
+    "B3a-056": [
+      "paradox-drive"
+    ],
+    "B3a-057": [
+      "paradox-drive"
+    ],
+    "B3a-058": [
+      "paradox-drive"
+    ],
+    "B3a-059": [
+      "paradox-drive"
+    ],
+    "B3a-060": [
+      "paradox-drive"
+    ],
+    "B3a-061": [
+      "paradox-drive"
+    ],
+    "B3a-062": [
+      "paradox-drive"
+    ],
+    "B3a-063": [
+      "paradox-drive"
+    ],
+    "B3a-064": [
+      "paradox-drive"
+    ],
+    "B3a-065": [
+      "paradox-drive"
+    ],
+    "B3a-066": [
+      "paradox-drive"
+    ],
+    "B3a-067": [
+      "paradox-drive"
+    ],
+    "B3a-068": [
+      "paradox-drive"
+    ],
+    "B3a-069": [
+      "paradox-drive"
+    ],
+    "B3a-070": [
+      "paradox-drive"
+    ],
+    "B3a-071": [
+      "paradox-drive"
+    ],
+    "B3a-072": [
+      "paradox-drive"
+    ],
+    "B3a-073": [
+      "paradox-drive"
+    ],
+    "B3a-074": [
+      "paradox-drive"
+    ],
+    "B3a-075": [
+      "paradox-drive"
+    ],
+    "B3a-076": [
+      "paradox-drive"
+    ],
+    "B3a-077": [
+      "paradox-drive"
+    ],
+    "B3a-078": [
+      "paradox-drive"
+    ],
+    "B3a-079": [
+      "paradox-drive"
+    ],
+    "B3a-080": [
+      "paradox-drive"
+    ],
+    "B3a-081": [
+      "paradox-drive"
+    ],
+    "B3a-082": [
+      "paradox-drive"
+    ],
+    "B3a-083": [
+      "paradox-drive"
+    ],
+    "B3a-084": [
+      "paradox-drive"
+    ],
+    "B3a-085": [
+      "paradox-drive"
+    ],
+    "B3a-086": [
+      "paradox-drive"
+    ],
+    "B3a-087": [
+      "paradox-drive"
+    ],
+    "B3a-088": [
+      "paradox-drive"
+    ],
+    "B3a-089": [
+      "paradox-drive"
+    ],
+    "B3a-090": [
+      "paradox-drive"
+    ],
+    "B3a-091": [
+      "paradox-drive"
+    ],
+    "B3a-092": [
+      "paradox-drive"
+    ],
+    "B3a-093": [
+      "paradox-drive"
+    ],
+    "B3a-094": [
+      "paradox-drive"
+    ],
+    "B3a-095": [
+      "paradox-drive"
+    ],
+    "B3a-096": [
+      "paradox-drive"
+    ],
+    "B3a-097": [
+      "paradox-drive"
+    ],
+    "B3a-098": [
+      "paradox-drive"
+    ],
+    "B3a-099": [
+      "paradox-drive"
+    ],
+    "B3a-100": [
+      "paradox-drive"
+    ],
+    "B3a-101": [
+      "paradox-drive"
+    ],
+    "B3a-102": [
+      "paradox-drive"
+    ],
+    "B3a-103": [
+      "paradox-drive"
+    ],
+    "B3a-104": [
+      "paradox-drive"
+    ],
+    "B3a-105": [
+      "paradox-drive"
+    ],
+    "B3a-106": [
+      "paradox-drive"
+    ],
+    "B3a-107": [
+      "paradox-drive"
+    ],
+    "B3a-108": [
+      "paradox-drive"
+    ],
+    "B3a-109": [
+      "paradox-drive"
+    ],
+    "B3b-001": [
+      "everyday-wonders"
+    ],
+    "B3b-002": [
+      "everyday-wonders"
+    ],
+    "B3b-003": [
+      "everyday-wonders"
+    ],
+    "B3b-004": [
+      "everyday-wonders"
+    ],
+    "B3b-005": [
+      "everyday-wonders"
+    ],
+    "B3b-006": [
+      "everyday-wonders"
+    ],
+    "B3b-007": [
+      "everyday-wonders"
+    ],
+    "B3b-008": [
+      "everyday-wonders"
+    ],
+    "B3b-009": [
+      "everyday-wonders"
+    ],
+    "B3b-010": [
+      "everyday-wonders"
+    ],
+    "B3b-011": [
+      "everyday-wonders"
+    ],
+    "B3b-012": [
+      "everyday-wonders"
+    ],
+    "B3b-013": [
+      "everyday-wonders"
+    ],
+    "B3b-014": [
+      "everyday-wonders"
+    ],
+    "B3b-015": [
+      "everyday-wonders"
+    ],
+    "B3b-016": [
+      "everyday-wonders"
+    ],
+    "B3b-017": [
+      "everyday-wonders"
+    ],
+    "B3b-018": [
+      "everyday-wonders"
+    ],
+    "B3b-019": [
+      "everyday-wonders"
+    ],
+    "B3b-020": [
+      "everyday-wonders"
+    ],
+    "B3b-021": [
+      "everyday-wonders"
+    ],
+    "B3b-022": [
+      "everyday-wonders"
+    ],
+    "B3b-023": [
+      "everyday-wonders"
+    ],
+    "B3b-024": [
+      "everyday-wonders"
+    ],
+    "B3b-025": [
+      "everyday-wonders"
+    ],
+    "B3b-026": [
+      "everyday-wonders"
+    ],
+    "B3b-027": [
+      "everyday-wonders"
+    ],
+    "B3b-028": [
+      "everyday-wonders"
+    ],
+    "B3b-029": [
+      "everyday-wonders"
+    ],
+    "B3b-030": [
+      "everyday-wonders"
+    ],
+    "B3b-031": [
+      "everyday-wonders"
+    ],
+    "B3b-032": [
+      "everyday-wonders"
+    ],
+    "B3b-033": [
+      "everyday-wonders"
+    ],
+    "B3b-034": [
+      "everyday-wonders"
+    ],
+    "B3b-035": [
+      "everyday-wonders"
+    ],
+    "B3b-036": [
+      "everyday-wonders"
+    ],
+    "B3b-037": [
+      "everyday-wonders"
+    ],
+    "B3b-038": [
+      "everyday-wonders"
+    ],
+    "B3b-039": [
+      "everyday-wonders"
+    ],
+    "B3b-040": [
+      "everyday-wonders"
+    ],
+    "B3b-041": [
+      "everyday-wonders"
+    ],
+    "B3b-042": [
+      "everyday-wonders"
+    ],
+    "B3b-043": [
+      "everyday-wonders"
+    ],
+    "B3b-044": [
+      "everyday-wonders"
+    ],
+    "B3b-045": [
+      "everyday-wonders"
+    ],
+    "B3b-046": [
+      "everyday-wonders"
+    ],
+    "B3b-047": [
+      "everyday-wonders"
+    ],
+    "B3b-048": [
+      "everyday-wonders"
+    ],
+    "B3b-049": [
+      "everyday-wonders"
+    ],
+    "B3b-050": [
+      "everyday-wonders"
+    ],
+    "B3b-051": [
+      "everyday-wonders"
+    ],
+    "B3b-052": [
+      "everyday-wonders"
+    ],
+    "B3b-053": [
+      "everyday-wonders"
+    ],
+    "B3b-054": [
+      "everyday-wonders"
+    ],
+    "B3b-055": [
+      "everyday-wonders"
+    ],
+    "B3b-056": [
+      "everyday-wonders"
+    ],
+    "B3b-057": [
+      "everyday-wonders"
+    ],
+    "B3b-058": [
+      "everyday-wonders"
+    ],
+    "B3b-059": [
+      "everyday-wonders"
+    ],
+    "B3b-060": [
+      "everyday-wonders"
+    ],
+    "B3b-061": [
+      "everyday-wonders"
+    ],
+    "B3b-062": [
+      "everyday-wonders"
+    ],
+    "B3b-063": [
+      "everyday-wonders"
+    ],
+    "B3b-064": [
+      "everyday-wonders"
+    ],
+    "B3b-065": [
+      "everyday-wonders"
+    ],
+    "B3b-066": [
+      "everyday-wonders"
+    ],
+    "B3b-067": [
+      "everyday-wonders"
+    ],
+    "B3b-068": [
+      "everyday-wonders"
+    ],
+    "B3b-069": [
+      "everyday-wonders"
+    ],
+    "B3b-070": [
+      "everyday-wonders"
+    ],
+    "B3b-071": [
+      "everyday-wonders"
+    ],
+    "B3b-072": [
+      "everyday-wonders"
+    ],
+    "B3b-073": [
+      "everyday-wonders"
+    ],
+    "B3b-074": [
+      "everyday-wonders"
+    ],
+    "B3b-075": [
+      "everyday-wonders"
+    ],
+    "B3b-076": [
+      "everyday-wonders"
+    ],
+    "B3b-077": [
+      "everyday-wonders"
+    ],
+    "B3b-078": [
+      "everyday-wonders"
+    ],
+    "B3b-079": [
+      "everyday-wonders"
+    ],
+    "B3b-080": [
+      "everyday-wonders"
+    ],
+    "B3b-081": [
+      "everyday-wonders"
+    ],
+    "B3b-082": [
+      "everyday-wonders"
+    ],
+    "B3b-083": [
+      "everyday-wonders"
+    ],
+    "B3b-084": [
+      "everyday-wonders"
+    ],
+    "B3b-085": [
+      "everyday-wonders"
+    ],
+    "B3b-086": [
+      "everyday-wonders"
+    ],
+    "B3b-087": [
+      "everyday-wonders"
+    ],
+    "B3b-088": [
+      "everyday-wonders"
+    ],
+    "B3b-089": [
+      "everyday-wonders"
+    ],
+    "B3b-090": [
+      "everyday-wonders"
+    ],
+    "B3b-091": [
+      "everyday-wonders"
+    ],
+    "B3b-092": [
+      "everyday-wonders"
+    ],
+    "B3b-093": [
+      "everyday-wonders"
+    ],
+    "B3b-094": [
+      "everyday-wonders"
+    ],
+    "B3b-095": [
+      "everyday-wonders"
+    ],
+    "B3b-096": [
+      "everyday-wonders"
+    ],
+    "B3b-097": [
+      "everyday-wonders"
+    ],
+    "B3b-098": [
+      "everyday-wonders"
+    ],
+    "B3b-099": [
+      "everyday-wonders"
+    ],
+    "B3b-100": [
+      "everyday-wonders"
+    ],
+    "B3b-101": [
+      "everyday-wonders"
+    ],
+    "B3b-102": [
+      "everyday-wonders"
+    ],
+    "B3b-103": [
+      "everyday-wonders"
+    ],
+    "B3b-104": [
+      "everyday-wonders"
+    ],
+    "B3b-105": [
+      "everyday-wonders"
+    ],
+    "B3b-106": [
+      "everyday-wonders"
+    ],
+    "PROMO-A-013": [
+      "vol-1"
+    ],
+    "PROMO-A-014": [
+      "vol-1"
+    ],
+    "PROMO-A-015": [
+      "vol-1"
+    ],
+    "PROMO-A-016": [
+      "vol-1"
+    ],
+    "PROMO-A-017": [
+      "vol-1"
+    ],
+    "PROMO-A-018": [
+      "vol-2"
+    ],
+    "PROMO-A-019": [
+      "vol-2"
+    ],
+    "PROMO-A-020": [
+      "vol-2"
+    ],
+    "PROMO-A-021": [
+      "vol-2"
+    ],
+    "PROMO-A-022": [
+      "vol-2"
+    ],
+    "PROMO-A-027": [
+      "vol-3"
+    ],
+    "PROMO-A-028": [
+      "vol-3"
+    ],
+    "PROMO-A-029": [
+      "vol-3"
+    ],
+    "PROMO-A-030": [
+      "vol-3"
+    ],
+    "PROMO-A-031": [
+      "vol-3"
+    ],
+    "PROMO-A-035": [
+      "vol-4"
+    ],
+    "PROMO-A-036": [
+      "vol-4"
+    ],
+    "PROMO-A-037": [
+      "vol-4"
+    ],
+    "PROMO-A-038": [
+      "vol-4"
+    ],
+    "PROMO-A-039": [
+      "vol-4"
+    ],
+    "PROMO-A-043": [
+      "vol-5"
+    ],
+    "PROMO-A-044": [
+      "vol-5"
+    ],
+    "PROMO-A-045": [
+      "vol-5"
+    ],
+    "PROMO-A-046": [
+      "vol-5"
+    ],
+    "PROMO-A-047": [
+      "vol-5"
+    ],
+    "PROMO-A-053": [
+      "vol-6"
+    ],
+    "PROMO-A-054": [
+      "vol-6"
+    ],
+    "PROMO-A-055": [
+      "vol-6"
+    ],
+    "PROMO-A-056": [
+      "vol-6"
+    ],
+    "PROMO-A-057": [
+      "vol-6"
+    ],
+    "PROMO-A-060": [
+      "vol-7"
+    ],
+    "PROMO-A-061": [
+      "vol-7"
+    ],
+    "PROMO-A-062": [
+      "vol-7"
+    ],
+    "PROMO-A-063": [
+      "vol-7"
+    ],
+    "PROMO-A-064": [
+      "vol-7"
+    ],
+    "PROMO-A-069": [
+      "vol-8"
+    ],
+    "PROMO-A-070": [
+      "vol-8"
+    ],
+    "PROMO-A-071": [
+      "vol-8"
+    ],
+    "PROMO-A-072": [
+      "vol-8"
+    ],
+    "PROMO-A-073": [
+      "vol-8"
+    ],
+    "PROMO-A-075": [
+      "vol-9"
+    ],
+    "PROMO-A-076": [
+      "vol-9"
+    ],
+    "PROMO-A-077": [
+      "vol-9"
+    ],
+    "PROMO-A-078": [
+      "vol-9"
+    ],
+    "PROMO-A-079": [
+      "vol-9"
+    ],
+    "PROMO-A-080": [
+      "vol-9"
+    ],
+    "PROMO-A-081": [
+      "vol-9"
+    ],
+    "PROMO-A-085": [
+      "vol-10"
+    ],
+    "PROMO-A-086": [
+      "vol-10"
+    ],
+    "PROMO-A-087": [
+      "vol-10"
+    ],
+    "PROMO-A-088": [
+      "vol-10"
+    ],
+    "PROMO-A-089": [
+      "vol-10"
+    ],
+    "PROMO-A-094": [
+      "vol-11"
+    ],
+    "PROMO-A-095": [
+      "vol-11"
+    ],
+    "PROMO-A-096": [
+      "vol-11"
+    ],
+    "PROMO-A-097": [
+      "vol-11"
+    ],
+    "PROMO-A-098": [
+      "vol-11"
+    ],
+    "PROMO-A-102": [
+      "vol-12"
+    ],
+    "PROMO-A-103": [
+      "vol-12"
+    ],
+    "PROMO-A-104": [
+      "vol-12"
+    ],
+    "PROMO-A-105": [
+      "vol-12"
+    ],
+    "PROMO-A-106": [
+      "vol-12"
+    ],
+    "PROMO-A-111": [
+      "vol-13"
+    ],
+    "PROMO-A-112": [
+      "vol-13"
+    ],
+    "PROMO-A-113": [
+      "vol-13"
+    ],
+    "PROMO-A-114": [
+      "vol-13"
+    ],
+    "PROMO-A-115": [
+      "vol-13"
+    ],
+    "PROMO-B-002": [
+      "b-series-vol-1"
+    ],
+    "PROMO-B-003": [
+      "b-series-vol-1"
+    ],
+    "PROMO-B-004": [
+      "b-series-vol-1"
+    ],
+    "PROMO-B-005": [
+      "b-series-vol-1"
+    ],
+    "PROMO-B-006": [
+      "b-series-vol-1"
+    ],
+    "PROMO-B-013": [
+      "b-series-vol-2"
+    ],
+    "PROMO-B-014": [
+      "b-series-vol-2"
+    ],
+    "PROMO-B-015": [
+      "b-series-vol-2"
+    ],
+    "PROMO-B-016": [
+      "b-series-vol-2"
+    ],
+    "PROMO-B-017": [
+      "b-series-vol-2"
+    ],
+    "PROMO-B-020": [
+      "b-series-vol-3"
+    ],
+    "PROMO-B-021": [
+      "b-series-vol-3"
+    ],
+    "PROMO-B-022": [
+      "b-series-vol-3"
+    ],
+    "PROMO-B-023": [
+      "b-series-vol-3"
+    ],
+    "PROMO-B-024": [
+      "b-series-vol-3"
+    ],
+    "PROMO-B-026": [
+      "b-series-vol-4"
+    ],
+    "PROMO-B-027": [
+      "b-series-vol-4"
+    ],
+    "PROMO-B-028": [
+      "b-series-vol-4"
+    ],
+    "PROMO-B-029": [
+      "b-series-vol-4"
+    ],
+    "PROMO-B-030": [
+      "b-series-vol-4"
+    ],
+    "PROMO-B-034": [
+      "b-series-vol-5"
+    ],
+    "PROMO-B-035": [
+      "b-series-vol-5"
+    ],
+    "PROMO-B-036": [
+      "b-series-vol-5"
+    ],
+    "PROMO-B-037": [
+      "b-series-vol-5"
+    ],
+    "PROMO-B-038": [
+      "b-series-vol-5"
+    ],
+    "PROMO-B-042": [
+      "b-series-vol-6"
+    ],
+    "PROMO-B-043": [
+      "b-series-vol-6"
+    ],
+    "PROMO-B-044": [
+      "b-series-vol-6"
+    ],
+    "PROMO-B-045": [
+      "b-series-vol-6"
+    ],
+    "PROMO-B-046": [
+      "b-series-vol-6"
+    ],
+    "PROMO-B-050": [
+      "b-series-vol-7"
+    ],
+    "PROMO-B-051": [
+      "b-series-vol-7"
+    ],
+    "PROMO-B-052": [
+      "b-series-vol-7"
+    ],
+    "PROMO-B-053": [
+      "b-series-vol-7"
+    ],
+    "PROMO-B-054": [
+      "b-series-vol-7"
+    ],
+    "PROMO-B-056": [
+      "b-series-vol-8"
+    ],
+    "PROMO-B-057": [
+      "b-series-vol-8"
+    ],
+    "PROMO-B-058": [
+      "b-series-vol-8"
+    ],
+    "PROMO-B-059": [
+      "b-series-vol-8"
+    ],
+    "PROMO-B-060": [
+      "b-series-vol-8"
+    ],
+    "PROMO-B-064": [
+      "b-series-vol-9"
+    ],
+    "PROMO-B-065": [
+      "b-series-vol-9"
+    ],
+    "PROMO-B-066": [
+      "b-series-vol-9"
+    ],
+    "PROMO-B-067": [
+      "b-series-vol-9"
+    ],
+    "PROMO-B-068": [
+      "b-series-vol-9"
+    ],
+    "PROMO-B-072": [
+      "b-series-vol-10"
+    ],
+    "PROMO-B-073": [
+      "b-series-vol-10"
+    ],
+    "PROMO-B-074": [
+      "b-series-vol-10"
+    ],
+    "PROMO-B-075": [
+      "b-series-vol-10"
+    ],
+    "PROMO-B-076": [
+      "b-series-vol-10"
     ]
   },
-  "generatedAt": "2026-02-19T06:02:40.220Z",
-  "source": "https://www.serebii.net/tcgpocket/"
+  "generatedAt": "2026-07-15T08:54:37.858Z",
+  "source": {
+    "cardPacks": "https://github.com/flibustier/pokemon-tcg-pocket-database",
+    "setPacks": "https://github.com/flibustier/pokemon-tcg-pocket-database"
+  }
 }

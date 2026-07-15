@@ -1,117 +1,393 @@
 {
-  "generatedAt": "2026-02-17T11:54:37.631Z",
-  "source": "https://www.serebii.net/tcgpocket/",
+  "generatedAt": "2026-07-15T08:54:37.858Z",
+  "source": {
+    "cards": {
+      "name": "Limitless TCG Pocket Database",
+      "url": "https://pocket.limitlesstcg.com/cards",
+      "fetchedAt": "2026-07-15T08:54:37.858Z"
+    },
+    "supplementalData": {
+      "name": "pokemon-tcg-pocket-database",
+      "url": "https://github.com/flibustier/pokemon-tcg-pocket-database",
+      "revision": "484f88326e3aaa051fed46be2374fa85d5ab08ae"
+    },
+    "packArtwork": {
+      "name": "Bulbagarden Archives",
+      "category": "Category:Pokémon TCG Pocket packs"
+    }
+  },
   "sets": [
     {
       "id": "A1",
       "name": "Genetic Apex",
+      "releaseDate": "2024-10-30",
       "totalCards": 286,
-      "packs": [],
-      "slug": "geneticapex"
+      "packs": [
+        {
+          "id": "charizard",
+          "name": "Charizard"
+        },
+        {
+          "id": "mewtwo",
+          "name": "Mewtwo"
+        },
+        {
+          "id": "pikachu",
+          "name": "Pikachu"
+        }
+      ],
+      "slug": "genetic-apex"
     },
     {
       "id": "A1a",
       "name": "Mythical Island",
+      "releaseDate": "2024-12-17",
       "totalCards": 86,
-      "packs": [],
-      "slug": "mythicalisland"
+      "packs": [
+        {
+          "id": "mew",
+          "name": "Mew"
+        }
+      ],
+      "slug": "mythical-island"
     },
     {
       "id": "A2",
-      "name": "Space-time Smackdown",
+      "name": "Space-Time Smackdown",
+      "releaseDate": "2025-01-29",
       "totalCards": 207,
-      "packs": [],
-      "slug": "space-timesmackdown"
+      "packs": [
+        {
+          "id": "dialga",
+          "name": "Dialga"
+        },
+        {
+          "id": "palkia",
+          "name": "Palkia"
+        }
+      ],
+      "slug": "space-time-smackdown"
     },
     {
       "id": "A2a",
       "name": "Triumphant Light",
+      "releaseDate": "2025-02-28",
       "totalCards": 96,
-      "packs": [],
-      "slug": "triumphantlight"
+      "packs": [
+        {
+          "id": "arceus",
+          "name": "Arceus"
+        }
+      ],
+      "slug": "triumphant-light"
     },
     {
       "id": "A2b",
       "name": "Shining Revelry",
+      "releaseDate": "2025-03-27",
       "totalCards": 111,
-      "packs": [],
-      "slug": "shiningrevelry"
+      "packs": [
+        {
+          "id": "shining",
+          "name": "Shining"
+        }
+      ],
+      "slug": "shining-revelry"
     },
     {
       "id": "A3",
       "name": "Celestial Guardians",
+      "releaseDate": "2025-04-30",
       "totalCards": 239,
-      "packs": [],
-      "slug": "celestialguardians"
+      "packs": [
+        {
+          "id": "lunala",
+          "name": "Lunala"
+        },
+        {
+          "id": "solgaleo",
+          "name": "Solgaleo"
+        }
+      ],
+      "slug": "celestial-guardians"
     },
     {
       "id": "A3a",
       "name": "Extradimensional Crisis",
+      "releaseDate": "2025-05-29",
       "totalCards": 103,
-      "packs": [],
-      "slug": "extradimensionalcrisis"
+      "packs": [
+        {
+          "id": "extradimensional",
+          "name": "Extradimensional"
+        }
+      ],
+      "slug": "extradimensional-crisis"
     },
     {
       "id": "A3b",
       "name": "Eevee Grove",
+      "releaseDate": "2025-06-26",
       "totalCards": 107,
-      "packs": [],
-      "slug": "eeveegrove"
+      "packs": [
+        {
+          "id": "eevee",
+          "name": "Eevee"
+        }
+      ],
+      "slug": "eevee-grove"
     },
     {
       "id": "A4",
       "name": "Wisdom of Sea and Sky",
+      "releaseDate": "2025-07-30",
       "totalCards": 241,
-      "packs": [],
-      "slug": "wisdomofseaandsky"
+      "packs": [
+        {
+          "id": "ho-oh",
+          "name": "Ho-Oh"
+        },
+        {
+          "id": "lugia",
+          "name": "Lugia"
+        }
+      ],
+      "slug": "wisdom-of-sea-and-sky"
     },
     {
       "id": "A4a",
       "name": "Secluded Springs",
+      "releaseDate": "2025-08-28",
       "totalCards": 105,
-      "packs": [],
-      "slug": "secludedsprings"
+      "packs": [
+        {
+          "id": "secluded",
+          "name": "Secluded"
+        }
+      ],
+      "slug": "secluded-springs"
     },
     {
       "id": "A4b",
-      "name": "Deluxe Pack ex",
+      "name": "Deluxe Pack: ex",
+      "releaseDate": "2025-09-30",
       "totalCards": 379,
-      "packs": [],
-      "slug": "deluxepackex"
+      "packs": [
+        {
+          "id": "deluxe",
+          "name": "Deluxe"
+        }
+      ],
+      "slug": "deluxe-pack-ex"
     },
     {
       "id": "B1",
       "name": "Mega Rising",
+      "releaseDate": "2025-10-30",
       "totalCards": 331,
-      "packs": [],
-      "slug": "megarising"
+      "packs": [
+        {
+          "id": "mega-altaria",
+          "name": "Mega Altaria"
+        },
+        {
+          "id": "mega-blaziken",
+          "name": "Mega Blaziken"
+        },
+        {
+          "id": "mega-gyarados",
+          "name": "Mega Gyarados"
+        }
+      ],
+      "slug": "mega-rising"
     },
     {
       "id": "B1a",
       "name": "Crimson Blaze",
+      "releaseDate": "2025-12-17",
       "totalCards": 103,
-      "packs": [],
-      "slug": "crimsonblaze"
+      "packs": [
+        {
+          "id": "crimson-blaze",
+          "name": "Crimson Blaze"
+        }
+      ],
+      "slug": "crimson-blaze"
     },
     {
-      "id": "B1b",
+      "id": "B2",
       "name": "Fantastical Parade",
+      "releaseDate": "2026-01-29",
       "totalCards": 234,
-      "packs": [],
-      "slug": "fantasticalparade"
+      "packs": [
+        {
+          "id": "gardevoir",
+          "name": "Gardevoir"
+        }
+      ],
+      "slug": "fantastical-parade"
+    },
+    {
+      "id": "B2a",
+      "name": "Paldean Wonders",
+      "releaseDate": "2026-02-26",
+      "totalCards": 131,
+      "packs": [
+        {
+          "id": "paldean",
+          "name": "Paldean"
+        }
+      ],
+      "slug": "paldean-wonders"
+    },
+    {
+      "id": "B2b",
+      "name": "Mega Shine",
+      "releaseDate": "2026-03-26",
+      "totalCards": 117,
+      "packs": [
+        {
+          "id": "mega-shine",
+          "name": "Mega Shine"
+        }
+      ],
+      "slug": "mega-shine"
+    },
+    {
+      "id": "B3",
+      "name": "Pulsing Aura",
+      "releaseDate": "2026-04-28",
+      "totalCards": 234,
+      "packs": [
+        {
+          "id": "pulsing-aura",
+          "name": "Pulsing Aura"
+        }
+      ],
+      "slug": "pulsing-aura"
+    },
+    {
+      "id": "B3a",
+      "name": "Paradox Drive",
+      "releaseDate": "2026-05-28",
+      "totalCards": 109,
+      "packs": [
+        {
+          "id": "paradox-drive",
+          "name": "Paradox Drive"
+        }
+      ],
+      "slug": "paradox-drive"
+    },
+    {
+      "id": "B3b",
+      "name": "Everyday Wonders",
+      "releaseDate": "2026-06-30",
+      "totalCards": 106,
+      "packs": [
+        {
+          "id": "everyday-wonders",
+          "name": "Everyday Wonders"
+        }
+      ],
+      "slug": "everyday-wonders"
     },
     {
       "id": "PROMO-A",
       "name": "Promo-A",
+      "releaseDate": "2024-10-30",
       "totalCards": 117,
-      "packs": [],
+      "packs": [
+        {
+          "id": "vol-1",
+          "name": "Vol. 1"
+        },
+        {
+          "id": "vol-2",
+          "name": "Vol. 2"
+        },
+        {
+          "id": "vol-3",
+          "name": "Vol. 3"
+        },
+        {
+          "id": "vol-4",
+          "name": "Vol. 4"
+        },
+        {
+          "id": "vol-5",
+          "name": "Vol. 5"
+        },
+        {
+          "id": "vol-6",
+          "name": "Vol. 6"
+        },
+        {
+          "id": "vol-7",
+          "name": "Vol. 7"
+        },
+        {
+          "id": "vol-8",
+          "name": "Vol. 8"
+        },
+        {
+          "id": "vol-9",
+          "name": "Vol. 9"
+        },
+        {
+          "id": "vol-10",
+          "name": "Vol. 10"
+        },
+        {
+          "id": "vol-11",
+          "name": "Vol. 11"
+        },
+        {
+          "id": "vol-12",
+          "name": "Vol. 12"
+        },
+        {
+          "id": "vol-13",
+          "name": "Vol. 13"
+        }
+      ],
       "slug": "promo-a"
     },
     {
       "id": "PROMO-B",
       "name": "Promo-B",
-      "totalCards": 32,
-      "packs": [],
+      "releaseDate": "2025-10-30",
+      "totalCards": 78,
+      "packs": [
+        {
+          "id": "b-series-vol-1",
+          "name": "B Series Vol. 1"
+        },
+        {
+          "id": "b-series-vol-2",
+          "name": "B Series Vol. 2"
+        },
+        {
+          "id": "b-series-vol-3",
+          "name": "B Series Vol. 3"
+        },
+        {
+          "id": "b-series-vol-4",
+          "name": "B Series Vol. 4"
+        },
+        {
+          "id": "b-series-vol-5",
+          "name": "B Series Vol. 5"
+        },
+        {
+          "id": "b-series-vol-6",
+          "name": "B Series Vol. 6"
+        },
+        {
+          "id": "b-series-vol-7",
+          "name": "B Series Vol. 7"
+        }
+      ],
       "slug": "promo-b"
     }
   ]

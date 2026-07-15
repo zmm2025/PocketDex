@@ -5,20 +5,39 @@
       "set": "B1a",
       "number": 1,
       "cardNumber": 1,
-      "artGroupId": "B1a-001",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 1,
-      "isCanonicalArt": true,
       "name": "Bulbasaur",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 60,
       "health": 60,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Tackle",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "moves": [
+        {
+          "name": "Tackle",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -28,26 +47,58 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Sumiyoshi Kizuki",
+      "description": "While it is young, it uses the nutrients that are stored in the seed on its back in order to grow.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-001",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 1,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 2,
       "cardNumber": 2,
-      "artGroupId": "B1a-002",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 2,
-      "isCanonicalArt": true,
       "name": "Ivysaur",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 1",
+      "hp": 100,
       "health": 100,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Synthesis",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "text": "Take 2 [G] Energy from your Energy Zone and attach it to this Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Synthesis",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "text": "Take 2 [G] Energy from your Energy Zone and attach it to this Pokémon."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -57,26 +108,68 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "Kanako Eo",
+      "description": "The more sunlight Ivysaur bathes in, the more strength wells up within it, allowing the bud on its back to grow larger.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-002",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 2,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 3,
       "cardNumber": 3,
-      "artGroupId": "B1a-003",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 3,
-      "isCanonicalArt": true,
       "name": "Venusaur",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "diamond3",
-      "rarityLabel": "Rare",
+      "stage": "Stage 2",
+      "hp": 160,
       "health": 160,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Poisonous Whip",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 90,
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Poisonous Whip",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 90,
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -86,26 +179,68 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "Eske Yoshinob",
+      "description": "A bewitching aroma wafts from its flower. The fragrance becalms those engaged in a battle.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B1a-003",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 3,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 4,
       "cardNumber": 4,
-      "artGroupId": "B1a-004",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 4,
-      "isCanonicalArt": true,
       "name": "Mega Venusaur ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "diamond4",
-      "rarityLabel": "Double Rare",
+      "stage": "Stage 2",
+      "hp": 240,
       "health": 240,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Critical Bloom",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "Your opponent's Active Pokémon is now Poisoned and Asleep."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Critical Bloom",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "Your opponent's Active Pokémon is now Poisoned and Asleep."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -115,26 +250,57 @@
           "type": "Colorless",
           "count": 4
         }
-      ]
+      ],
+      "illustrator": "PLANETA CG Works",
+      "exStatus": "mega-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond4",
+      "rarityLabel": "Double Rare",
+      "costToCraft": 500,
+      "artGroupId": "B1a-004",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 4,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 5,
       "cardNumber": 5,
-      "artGroupId": "B1a-005",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 5,
-      "isCanonicalArt": true,
       "name": "Spinarak",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 50,
       "health": 50,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Sting",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "moves": [
+        {
+          "name": "Sting",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -144,26 +310,63 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "kodama",
+      "description": "Although the poison from its fangs isn’t that strong, it’s potent enough to weaken prey that gets caught in its web.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-005",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 5,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 6,
       "cardNumber": 6,
-      "artGroupId": "B1a-006",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 6,
-      "isCanonicalArt": true,
       "name": "Ariados",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 1",
+      "hp": 90,
       "health": 90,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Pierce",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "moves": [
+        {
+          "name": "Pierce",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Trap Territory",
+          "text": "Your opponent's Active Pokémon's Retreat Cost is 1 more."
+        }
+      ],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -173,26 +376,58 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Tika Matsuno",
+      "description": "It spews threads from its mouth to catch its prey. When night falls, it leaves its web to go hunt aggressively.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-006",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 6,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 7,
       "cardNumber": 7,
-      "artGroupId": "B1a-007",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 7,
-      "isCanonicalArt": true,
       "name": "Sunkern",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 50,
       "health": 50,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Seed Bomb",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "moves": [
+        {
+          "name": "Seed Bomb",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -202,26 +437,60 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Saboteri",
+      "description": "It is very weak. Its only means of defense is to shake its leaves desperately at its attacker.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-007",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 7,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 8,
       "cardNumber": 8,
-      "artGroupId": "B1a-008",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 8,
-      "isCanonicalArt": true,
       "name": "Sunflora",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 1",
+      "hp": 100,
       "health": 100,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Quick-Grow Beam",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "damage": "30+",
+          "text": "If Quick-Grow Extract is in your discard pile, this attack does 30 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Quick-Grow Beam",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "damage": "30+",
+          "text": "If Quick-Grow Extract is in your discard pile, this attack does 30 more damage."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -231,26 +500,58 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "Saboteri",
+      "description": "Since it converts sunlight into energy, it is always looking in the direction of the sun.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-008",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 8,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 9,
       "cardNumber": 9,
-      "artGroupId": "B1a-009",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 9,
-      "isCanonicalArt": true,
       "name": "Burmy",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 60,
       "health": 60,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Hang Down",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "moves": [
+        {
+          "name": "Hang Down",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -260,28 +561,60 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Miki Tanaka",
+      "description": "If its cloak is broken in battle, it quickly remakes the cloak with materials nearby.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-009",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 9,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 10,
       "cardNumber": 10,
-      "artGroupId": "B1a-010",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 10,
-      "isCanonicalArt": true,
       "name": "Mothim",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Stage 1",
+      "hp": 100,
       "health": 100,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Cutting Wind",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": 70
+        }
+      ],
+      "moves": [
+        {
+          "name": "Cutting Wind",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": 70
+        }
+      ],
+      "abilities": [],
       "weakness": {
-        "type": "Fire",
+        "type": "Lightning",
         "value": 20
       },
       "retreatCost": [
@@ -289,26 +622,66 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "saino misaki",
+      "description": "It flutters around at night and steals honey from the Combee hive.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-010",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 10,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 11,
       "cardNumber": 11,
-      "artGroupId": "B1a-011",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 11,
-      "isCanonicalArt": true,
       "name": "Charmander",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fire",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 60,
       "health": 60,
+      "energyType": "Fire",
+      "pokemonType": "Fire",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Bite",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 40
+        }
+      ],
+      "moves": [
+        {
+          "name": "Bite",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Water",
         "value": 20
@@ -318,26 +691,71 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "DOM",
+      "description": "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-011",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 11,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 12,
       "cardNumber": 12,
-      "artGroupId": "B1a-012",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 12,
-      "isCanonicalArt": true,
       "name": "Charmeleon",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fire",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 1",
+      "hp": 80,
       "health": 80,
+      "energyType": "Fire",
+      "pokemonType": "Fire",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Steady Firebreathing",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "moves": [
+        {
+          "name": "Steady Firebreathing",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Ignition",
+          "text": "Once during your turn, when you play this Pokémon from your hand to evolve 1 of your Pokémon, you may take a [R] Energy from your Energy Zone and attach it to your Active [R] Pokémon."
+        }
+      ],
       "weakness": {
         "type": "Water",
         "value": 20
@@ -347,26 +765,68 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "DOM",
+      "description": "If it becomes agitated during battle, it spouts intense flames, incinerating its surroundings.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-012",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 12,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 13,
       "cardNumber": 13,
-      "artGroupId": "B1a-013",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 13,
-      "isCanonicalArt": true,
       "name": "Charizard",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fire",
-      "raritySymbol": "diamond3",
-      "rarityLabel": "Rare",
+      "stage": "Stage 2",
+      "hp": 150,
       "health": 150,
+      "energyType": "Fire",
+      "pokemonType": "Fire",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Inferno Onrush",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 3
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 150,
+          "text": "This Pokémon also does 30 damage to itself."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Inferno Onrush",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 3
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 150,
+          "text": "This Pokémon also does 30 damage to itself."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Water",
         "value": 20
@@ -376,26 +836,68 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "DOM",
+      "description": "Its wings can carry this Pokémon close to an altitude of 4,600 feet. It blows out fire at very high temperatures.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B1a-013",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 13,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 14,
       "cardNumber": 14,
-      "artGroupId": "B1a-014",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 14,
-      "isCanonicalArt": true,
-      "name": "Mega Charizard ex",
+      "name": "Mega Charizard Y ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fire",
-      "raritySymbol": "diamond4",
-      "rarityLabel": "Double Rare",
+      "stage": "Stage 2",
+      "hp": 220,
       "health": 220,
+      "energyType": "Fire",
+      "pokemonType": "Fire",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Crimson Dive",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 3
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 250,
+          "text": "This Pokémon also does 50 damage to itself."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Crimson Dive",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 3
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 250,
+          "text": "This Pokémon also does 50 damage to itself."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Water",
         "value": 20
@@ -405,26 +907,57 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "PLANETA Igarashi",
+      "exStatus": "mega-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond4",
+      "rarityLabel": "Double Rare",
+      "costToCraft": 500,
+      "artGroupId": "B1a-014",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 14,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 15,
       "cardNumber": 15,
-      "artGroupId": "B1a-015",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 15,
-      "isCanonicalArt": true,
       "name": "Houndour",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fire",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 60,
       "health": 60,
+      "energyType": "Fire",
+      "pokemonType": "Fire",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Roar",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)"
+        }
+      ],
+      "moves": [
+        {
+          "name": "Roar",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)"
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Water",
         "value": 20
@@ -434,26 +967,58 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Naoyo Kimura",
+      "description": "It uses different kinds of cries for communicating with others of its kind and for pursuing its prey.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-015",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 15,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 16,
       "cardNumber": 16,
-      "artGroupId": "B1a-016",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 16,
-      "isCanonicalArt": true,
       "name": "Houndoom",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fire",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Stage 1",
+      "hp": 90,
       "health": 90,
+      "energyType": "Fire",
+      "pokemonType": "Fire",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Sharp Fang",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 1
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "moves": [
+        {
+          "name": "Sharp Fang",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 1
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Water",
         "value": 20
@@ -463,26 +1028,66 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Midori Harada",
+      "description": "Upon hearing its eerie howls, other Pokémon get the shivers and head straight back to their nests.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-016",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 16,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 17,
       "cardNumber": 17,
-      "artGroupId": "B1a-017",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 17,
-      "isCanonicalArt": true,
       "name": "Squirtle",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Water",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 70,
       "health": 70,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Tail Whap",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 40
+        }
+      ],
+      "moves": [
+        {
+          "name": "Tail Whap",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Lightning",
         "value": 20
@@ -492,26 +1097,71 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Naoki Saito",
+      "description": "When it feels threatened, it draws its limbs inside its shell and sprays water from its mouth.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-017",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 17,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 18,
       "cardNumber": 18,
-      "artGroupId": "B1a-018",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 18,
-      "isCanonicalArt": true,
       "name": "Wartortle",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Water",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 1",
+      "hp": 90,
       "health": 90,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Waterfall",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 60
+        }
+      ],
+      "moves": [
+        {
+          "name": "Waterfall",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 60
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Shell Shield",
+          "text": "As long as this Pokémon is on your Bench, prevent all damage done to this Pokémon by attacks."
+        }
+      ],
       "weakness": {
         "type": "Lightning",
         "value": 20
@@ -521,26 +1171,68 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "Taiga Kasai",
+      "description": "It cleverly controls its furry ears and tail to maintain its balance while swimming.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-018",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 18,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 19,
       "cardNumber": 19,
-      "artGroupId": "B1a-019",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 19,
-      "isCanonicalArt": true,
       "name": "Blastoise",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Water",
-      "raritySymbol": "diamond3",
-      "rarityLabel": "Rare",
+      "stage": "Stage 2",
+      "hp": 150,
       "health": 150,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Double Splash",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 90,
+          "text": "If this Pokémon has at least 2 extra [W] Energy attached, this attack also does 50 damage to 1 of your opponent's Benched Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Double Splash",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 90,
+          "text": "If this Pokémon has at least 2 extra [W] Energy attached, this attack also does 50 damage to 1 of your opponent's Benched Pokémon."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Lightning",
         "value": 20
@@ -550,26 +1242,68 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "Hitoshi Ariga",
+      "description": "The rocket cannons on its shell fire jets of water capable of punching holes through thick steel.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B1a-019",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 19,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 20,
       "cardNumber": 20,
-      "artGroupId": "B1a-020",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 20,
-      "isCanonicalArt": true,
       "name": "Mega Blastoise ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Water",
-      "raritySymbol": "diamond4",
-      "rarityLabel": "Double Rare",
+      "stage": "Stage 2",
+      "hp": 230,
       "health": 230,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Triple Bombardment",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 130,
+          "text": "If this Pokémon has at least 3 extra [W] Energy attached, this attack also does 50 damage to 2 of your opponent's Benched Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Triple Bombardment",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 130,
+          "text": "If this Pokémon has at least 3 extra [W] Energy attached, this attack also does 50 damage to 2 of your opponent's Benched Pokémon."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Lightning",
         "value": 20
@@ -579,26 +1313,67 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "PLANETA CG Works",
+      "exStatus": "mega-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond4",
+      "rarityLabel": "Double Rare",
+      "costToCraft": 500,
+      "artGroupId": "B1a-020",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 20,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 21,
       "cardNumber": 21,
-      "artGroupId": "B1a-021",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 21,
-      "isCanonicalArt": true,
       "name": "Basculin",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Water",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 80,
       "health": 80,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Surprise Strike",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "40+",
+          "text": "If this Pokémon moved from your Bench to the Active Spot this turn, this attack does 40 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Surprise Strike",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "40+",
+          "text": "If this Pokémon moved from your Bench to the Active Spot this turn, this attack does 40 more damage."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Lightning",
         "value": 20
@@ -608,26 +1383,58 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Naoyo Kimura",
+      "description": "Anglers love the fight this Pokémon puts up on the hook. And there are always more to catch— many people release them into lakes illicitly.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-021",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 21,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 22,
       "cardNumber": 22,
-      "artGroupId": "B1a-022",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 22,
-      "isCanonicalArt": true,
       "name": "Clauncher",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Water",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 60,
       "health": 60,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Water Gun",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "moves": [
+        {
+          "name": "Water Gun",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Lightning",
         "value": 20
@@ -637,26 +1444,58 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Krgc",
+      "description": "Clauncher’s claws will regrow if they fall off. The meat inside the claws is edible, but it has a distinct flavor that doesn’t appeal to all tastes.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-022",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 22,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 23,
       "cardNumber": 23,
-      "artGroupId": "B1a-023",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 23,
-      "isCanonicalArt": true,
       "name": "Clawitzer",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Water",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 1",
+      "hp": 100,
       "health": 100,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Aqua Shower",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 1
+            }
+          ],
+          "text": "This attack does 20 damage to each of your opponent's Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Aqua Shower",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 1
+            }
+          ],
+          "text": "This attack does 20 damage to each of your opponent's Pokémon."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Lightning",
         "value": 20
@@ -666,26 +1505,58 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "tetsuya koizumi",
+      "description": "The cannonballs of seawater that Clawitzer launches from its claw are powerful enough to punch through tanker hulls.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-023",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 23,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 24,
       "cardNumber": 24,
-      "artGroupId": "B1a-024",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 24,
-      "isCanonicalArt": true,
       "name": "Magnemite",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Lightning",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 50,
       "health": 50,
+      "energyType": "Lightning",
+      "pokemonType": "Lightning",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Electro Ball",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "moves": [
+        {
+          "name": "Electro Ball",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -695,26 +1566,60 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Hajime Kusajima",
+      "description": "The electromagnetic waves emitted by the units at the sides of its head expel antigravity, which allows it to float.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-024",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 24,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 25,
       "cardNumber": 25,
-      "artGroupId": "B1a-025",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 25,
-      "isCanonicalArt": true,
       "name": "Magneton",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Lightning",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 1",
+      "hp": 80,
       "health": 80,
+      "energyType": "Lightning",
+      "pokemonType": "Lightning",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Spark",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 1
+            }
+          ],
+          "damage": 20,
+          "text": "This attack also does 20 damage to 1 of your opponent's Benched Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Spark",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 1
+            }
+          ],
+          "damage": 20,
+          "text": "This attack also does 20 damage to 1 of your opponent's Benched Pokémon."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -724,26 +1629,68 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "Tomokazu Komiya",
+      "description": "Three Magnemite are linked by a strong magnetic force. Earaches will occur if you get too close.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-025",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 25,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 26,
       "cardNumber": 26,
-      "artGroupId": "B1a-026",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 26,
-      "isCanonicalArt": true,
       "name": "Magnezone",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Lightning",
-      "raritySymbol": "diamond3",
-      "rarityLabel": "Rare",
+      "stage": "Stage 2",
+      "hp": 150,
       "health": 150,
+      "energyType": "Lightning",
+      "pokemonType": "Lightning",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Mirror Shot",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 90,
+          "text": "During your opponent's next turn, if the Defending Pokémon tries to use an attack, your opponent flips a coin. If tails, that attack doesn't happen."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Mirror Shot",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 90,
+          "text": "During your opponent's next turn, if the Defending Pokémon tries to use an attack, your opponent flips a coin. If tails, that attack doesn't happen."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -753,28 +1700,68 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "Kagemaru Himeno",
+      "description": "Exposure to a special magnetic field changed Magneton’s molecular structure, turning it into Magnezone.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B1a-026",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 26,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 27,
       "cardNumber": 27,
-      "artGroupId": "B1a-027",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 27,
-      "isCanonicalArt": true,
       "name": "Emolga",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Lightning",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 70,
       "health": 70,
+      "energyType": "Lightning",
+      "pokemonType": "Lightning",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Mach Bolt",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "moves": [
+        {
+          "name": "Mach Bolt",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "abilities": [],
       "weakness": {
-        "type": "Fighting",
+        "type": "Lightning",
         "value": 20
       },
       "retreatCost": [
@@ -782,26 +1769,60 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Megumi Mizutani",
+      "description": "This Pokémon absolutely loves sweet berries. Sometimes it stuffs its cheeks full of so much food that it can’t fly properly.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-027",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 27,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 28,
       "cardNumber": 28,
-      "artGroupId": "B1a-028",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 28,
-      "isCanonicalArt": true,
       "name": "Helioptile",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Lightning",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 60,
       "health": 60,
+      "energyType": "Lightning",
+      "pokemonType": "Lightning",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Thunder Shock",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 1
+            }
+          ],
+          "damage": 10,
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Thunder Shock",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 1
+            }
+          ],
+          "damage": 10,
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -811,26 +1832,60 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Miki Tanaka",
+      "description": "The sun powers this Pokémon’s electricity generation. Interruption of that process stresses Helioptile to the point of weakness.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-028",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 28,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 29,
       "cardNumber": 29,
-      "artGroupId": "B1a-029",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 29,
-      "isCanonicalArt": true,
       "name": "Heliolisk",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Lightning",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 1",
+      "hp": 100,
       "health": 100,
+      "energyType": "Lightning",
+      "pokemonType": "Lightning",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Thunderbolt",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "Discard all Energy from this Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Thunderbolt",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "Discard all Energy from this Pokémon."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -840,26 +1895,58 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "kawayoo",
+      "description": "One Heliolisk basking in the sun with its frill outspread is all it would take to produce enough electricity to power a city.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-029",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 29,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 30,
       "cardNumber": 30,
-      "artGroupId": "B1a-030",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 30,
-      "isCanonicalArt": true,
       "name": "Misdreavus",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Psychic",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 50,
       "health": 50,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Lead",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            }
+          ],
+          "text": "Put a random Supporter card from your deck into your hand."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Lead",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            }
+          ],
+          "text": "Put a random Supporter card from your deck into your hand."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Darkness",
         "value": 20
@@ -869,26 +1956,60 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "sui",
+      "description": "It loves to bite and yank people’s hair from behind without warning, just to see their shocked reactions.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-030",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 30,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 31,
       "cardNumber": 31,
-      "artGroupId": "B1a-031",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 31,
-      "isCanonicalArt": true,
       "name": "Mismagius",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Psychic",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 1",
+      "hp": 90,
       "health": 90,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Stored Power",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": 60,
+          "text": "Move all [P] Energy from this Pokémon to 1 of your Benched Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Stored Power",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": 60,
+          "text": "Move all [P] Energy from this Pokémon to 1 of your Benched Pokémon."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Darkness",
         "value": 20
@@ -898,26 +2019,58 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Ligton",
+      "description": "Its cries sound like incantations to torment the foe. It appears where you least expect it.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-031",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 31,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 32,
       "cardNumber": 32,
-      "artGroupId": "B1a-032",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 32,
-      "isCanonicalArt": true,
       "name": "Solosis",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Psychic",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 40,
       "health": 40,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Rollout",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "moves": [
+        {
+          "name": "Rollout",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Darkness",
         "value": 20
@@ -927,26 +2080,66 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "osare",
+      "description": "Many say that the special liquid covering this Pokémon’s body would allow it to survive in the vacuum of space.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-032",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 32,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 33,
       "cardNumber": 33,
-      "artGroupId": "B1a-033",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 33,
-      "isCanonicalArt": true,
       "name": "Duosion",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Psychic",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Stage 1",
+      "hp": 70,
       "health": 70,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Psyshot",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "moves": [
+        {
+          "name": "Psyshot",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Darkness",
         "value": 20
@@ -956,26 +2149,63 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Pani Kobayashi",
+      "description": "Its brain has split into two, and the two halves rarely think alike. Its actions are utterly unpredictable.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-033",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 33,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 34,
       "cardNumber": 34,
-      "artGroupId": "B1a-034",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 34,
-      "isCanonicalArt": true,
       "name": "Reuniclus",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Psychic",
-      "raritySymbol": "diamond3",
-      "rarityLabel": "Rare",
+      "stage": "Stage 2",
+      "hp": 90,
       "health": 90,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Psypunch",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": 90
+        }
+      ],
+      "moves": [
+        {
+          "name": "Psypunch",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": 90
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Infinite Increase",
+          "text": "This Pokémon gets +30 HP for each [P] Energy attached to it."
+        }
+      ],
       "weakness": {
         "type": "Darkness",
         "value": 20
@@ -985,26 +2215,58 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "Kagemaru Himeno",
+      "description": "It’s said that drinking the liquid surrounding Reuniclus grants wisdom. Problem is, the liquid is highly toxic to anything besides Reuniclus itself.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B1a-034",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 34,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 35,
       "cardNumber": 35,
-      "artGroupId": "B1a-035",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 35,
-      "isCanonicalArt": true,
       "name": "Spritzee",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Psychic",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 60,
       "health": 60,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Sweet Scent",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            }
+          ],
+          "text": "Heal 20 damage from 1 of your Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Sweet Scent",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            }
+          ],
+          "text": "Heal 20 damage from 1 of your Pokémon."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Metal",
         "value": 20
@@ -1014,26 +2276,68 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Tika Matsuno",
+      "description": "The scent its body gives off enraptures those who smell it. Noble ladies had no shortage of love for Spritzee.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-035",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 35,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 36,
       "cardNumber": 36,
-      "artGroupId": "B1a-036",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 36,
-      "isCanonicalArt": true,
       "name": "Aromatisse",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Psychic",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Stage 1",
+      "hp": 100,
       "health": 100,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Perfume Blast",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 60,
+          "text": "During your opponent's next turn, attacks used by the Defending Pokémon cost 1 [C] more."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Perfume Blast",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 60,
+          "text": "During your opponent's next turn, attacks used by the Defending Pokémon cost 1 [C] more."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Metal",
         "value": 20
@@ -1043,26 +2347,68 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "Mizue",
+      "description": "The scents Aromatisse can produce range from sweet smells that bolster allies to foul smells that sap an opponent’s will to fight.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-036",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 36,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 37,
       "cardNumber": 37,
-      "artGroupId": "B1a-037",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 37,
-      "isCanonicalArt": true,
       "name": "Xerneas",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Psychic",
-      "raritySymbol": "diamond3",
-      "rarityLabel": "Rare",
+      "stage": "Basic",
+      "hp": 120,
       "health": 120,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Geoburst",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 120,
+          "text": "This attack's damage is reduced by the amount of damage this Pokémon has on it."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Geoburst",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 120,
+          "text": "This attack's damage is reduced by the amount of damage this Pokémon has on it."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Metal",
         "value": 20
@@ -1072,26 +2418,60 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "sui",
+      "description": "When the horns on its head shine in seven colors, it is said to be sharing everlasting life.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B1a-037",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 37,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 38,
       "cardNumber": 38,
-      "artGroupId": "B1a-038",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 38,
-      "isCanonicalArt": true,
       "name": "Onix",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fighting",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 100,
       "health": 100,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Dig",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": 30,
+          "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Dig",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": 30,
+          "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Grass",
         "value": 20
@@ -1101,26 +2481,58 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "Naoyo Kimura",
+      "description": "It rapidly bores through the ground at 50 mph by squirming and twisting its massive, rugged body.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-038",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 38,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 39,
       "cardNumber": 39,
-      "artGroupId": "B1a-039",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 39,
-      "isCanonicalArt": true,
       "name": "Makuhita",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fighting",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 80,
       "health": 80,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Strength",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 2
+            }
+          ],
+          "damage": 40
+        }
+      ],
+      "moves": [
+        {
+          "name": "Strength",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 2
+            }
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Psychic",
         "value": 20
@@ -1130,26 +2542,58 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "Tomokazu Komiya",
+      "description": "It toughens up by slamming into thick trees over and over. It gains a sturdy body and dauntless spirit.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-039",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 39,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 40,
       "cardNumber": 40,
-      "artGroupId": "B1a-040",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 40,
-      "isCanonicalArt": true,
       "name": "Hariyama",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fighting",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 1",
+      "hp": 120,
       "health": 120,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Megaton Slap Push",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 3
+            }
+          ],
+          "damage": 90
+        }
+      ],
+      "moves": [
+        {
+          "name": "Megaton Slap Push",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 3
+            }
+          ],
+          "damage": 90
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Psychic",
         "value": 20
@@ -1159,26 +2603,60 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "Naoyo Kimura",
+      "description": "It stomps on the ground to build power. It can send a 10-ton truck flying with a straight-arm punch.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-040",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 40,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 41,
       "cardNumber": 41,
-      "artGroupId": "B1a-041",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 41,
-      "isCanonicalArt": true,
       "name": "Nosepass",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fighting",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 70,
       "health": 70,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Rising Lunge",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "10+",
+          "text": "Flip a coin. If heads, this attack does 20 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Rising Lunge",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "10+",
+          "text": "Flip a coin. If heads, this attack does 20 more damage."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Grass",
         "value": 20
@@ -1188,26 +2666,60 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "Miki Tanaka",
+      "description": "The magnet in Nosepass’s nose provides an unerring compass, making it an excellent partner for Trainers going on a journey.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-041",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 41,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 42,
       "cardNumber": 42,
-      "artGroupId": "B1a-042",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 42,
-      "isCanonicalArt": true,
       "name": "Mega Lopunny ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fighting",
-      "raritySymbol": "diamond4",
-      "rarityLabel": "Double Rare",
+      "stage": "Stage 1",
+      "hp": 190,
       "health": 190,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Rapid Smashers",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 2
+            }
+          ],
+          "damage": "90x",
+          "text": "Flip 2 coins. This attack does 90 damage for each heads. Your opponent's Active Pokémon is now Confused."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Rapid Smashers",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 2
+            }
+          ],
+          "damage": "90x",
+          "text": "Flip 2 coins. This attack does 90 damage for each heads. Your opponent's Active Pokémon is now Confused."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Psychic",
         "value": 20
@@ -1217,26 +2729,57 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "PLANETA Yamashita",
+      "exStatus": "mega-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond4",
+      "rarityLabel": "Double Rare",
+      "costToCraft": 500,
+      "artGroupId": "B1a-042",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 42,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 43,
       "cardNumber": 43,
-      "artGroupId": "B1a-043",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 43,
-      "isCanonicalArt": true,
       "name": "Mienfoo",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fighting",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 50,
       "health": 50,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Chop",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "moves": [
+        {
+          "name": "Chop",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Psychic",
         "value": 20
@@ -1246,26 +2789,58 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "yuu",
+      "description": "Though small, Mienfoo’s temperament is fierce. Any creature that approaches Mienfoo carelessly will be greeted with a flurry of graceful attacks.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-043",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 43,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 44,
       "cardNumber": 44,
-      "artGroupId": "B1a-044",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 44,
-      "isCanonicalArt": true,
       "name": "Mienshao",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fighting",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Stage 1",
+      "hp": 90,
       "health": 90,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Low Sweep",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 1
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "moves": [
+        {
+          "name": "Low Sweep",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 1
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Psychic",
         "value": 20
@@ -1275,26 +2850,58 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Suwama Chiaki",
+      "description": "Delivered at blinding speeds, kicks from this Pokémon can shatter massive boulders into tiny pieces.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-044",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 44,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 45,
       "cardNumber": 45,
-      "artGroupId": "B1a-045",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 45,
-      "isCanonicalArt": true,
       "name": "Grimer",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Darkness",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 80,
       "health": 80,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Sludge Bomb",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 2
+            }
+          ],
+          "damage": 40
+        }
+      ],
+      "moves": [
+        {
+          "name": "Sludge Bomb",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 2
+            }
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -1304,26 +2911,60 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "Kagemaru Himeno",
+      "description": "Appears in filthy areas. It thrives by sucking up polluted sludge that is pumped out of factories.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-045",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 45,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 46,
       "cardNumber": 46,
-      "artGroupId": "B1a-046",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 46,
-      "isCanonicalArt": true,
       "name": "Muk",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Darkness",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Stage 1",
+      "hp": 130,
       "health": 130,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Gunk Shot",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 3
+            }
+          ],
+          "damage": 70,
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Gunk Shot",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 3
+            }
+          ],
+          "damage": 70,
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -1333,26 +2974,60 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "Scav",
+      "description": "They love to gather in smelly areas where sludge accumulates, making the stench around them worse.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-046",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 46,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 47,
       "cardNumber": 47,
-      "artGroupId": "B1a-047",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 47,
-      "isCanonicalArt": true,
       "name": "Purrloin",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Darkness",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 60,
       "health": 60,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Trip Over",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": "10+",
+          "text": "Flip a coin. If heads, this attack does 30 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Trip Over",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": "10+",
+          "text": "Flip a coin. If heads, this attack does 30 more damage."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Grass",
         "value": 20
@@ -1362,26 +3037,60 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Sumiyoshi Kizuki",
+      "description": "Opponents that get drawn in by its adorable behavior come away with stinging scratches from its claws and stinging pride from its laughter.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-047",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 47,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 48,
       "cardNumber": 48,
-      "artGroupId": "B1a-048",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 48,
-      "isCanonicalArt": true,
       "name": "Liepard",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Darkness",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 1",
+      "hp": 90,
       "health": 90,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Snatch and Flee",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": 60,
+          "text": "Your opponent reveals a random card from their hand and shuffles it into their deck. Shuffle this Pokémon into your deck."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Snatch and Flee",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": 60,
+          "text": "Your opponent reveals a random card from their hand and shuffles it into their deck. Shuffle this Pokémon into your deck."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Grass",
         "value": 20
@@ -1391,26 +3100,66 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "AKIRA EGAWA",
+      "description": "Don’t be fooled by its gorgeous fur and elegant figure. This is a moody and vicious Pokémon.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-048",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 48,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 49,
       "cardNumber": 49,
-      "artGroupId": "B1a-049",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 49,
-      "isCanonicalArt": true,
       "name": "Trubbish",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Darkness",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 70,
       "health": 70,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Drool",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "moves": [
+        {
+          "name": "Drool",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -1420,26 +3169,68 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Shibuzoh.",
+      "description": "Its favorite places are unsanitary ones. If you leave trash lying around, you could even find one of these Pokémon living in your room.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-049",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 49,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 50,
       "cardNumber": 50,
-      "artGroupId": "B1a-050",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 50,
-      "isCanonicalArt": true,
       "name": "Garbodor",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Darkness",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 1",
+      "hp": 130,
       "health": 130,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Acid Spray",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 70,
+          "text": "Flip a coin. If heads, discard a random Energy from your opponent's Active Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Acid Spray",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 70,
+          "text": "Flip a coin. If heads, discard a random Energy from your opponent's Active Pokémon."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -1449,26 +3240,68 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "Aya Kusube",
+      "description": "This Pokémon eats trash, which turns into poison inside its body. The main component of the poison depends on what sort of trash was eaten.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-050",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 50,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 51,
       "cardNumber": 51,
-      "artGroupId": "B1a-051",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 51,
-      "isCanonicalArt": true,
       "name": "Steelix",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Metal",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 1",
+      "hp": 150,
       "health": 150,
+      "energyType": "Metal",
+      "pokemonType": "Metal",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Metal Defender",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 100,
+          "text": "During your opponent's next turn, this Pokémon has no Weakness."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Metal Defender",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 100,
+          "text": "During your opponent's next turn, this Pokémon has no Weakness."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -1478,26 +3311,68 @@
           "type": "Colorless",
           "count": 4
         }
-      ]
+      ],
+      "illustrator": "NC Empire",
+      "description": "It is thought its body transformed as a result of iron accumulating internally from swallowing soil.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-051",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 51,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 52,
       "cardNumber": 52,
-      "artGroupId": "B1a-052",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 52,
-      "isCanonicalArt": true,
       "name": "Mega Steelix ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Metal",
-      "raritySymbol": "diamond4",
-      "rarityLabel": "Double Rare",
+      "stage": "Stage 1",
+      "hp": 220,
       "health": 220,
+      "energyType": "Metal",
+      "pokemonType": "Metal",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Adamantine Rolling",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "During your opponent's next turn, this Pokémon takes −20 damage from attacks and has no Weakness."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Adamantine Rolling",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "During your opponent's next turn, this Pokémon takes −20 damage from attacks and has no Weakness."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -1507,26 +3382,59 @@
           "type": "Colorless",
           "count": 4
         }
-      ]
+      ],
+      "illustrator": "PLANETA Yamashita",
+      "exStatus": "mega-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond4",
+      "rarityLabel": "Double Rare",
+      "costToCraft": 500,
+      "artGroupId": "B1a-052",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 52,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 53,
       "cardNumber": 53,
-      "artGroupId": "B1a-053",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 53,
-      "isCanonicalArt": true,
       "name": "Probopass",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Metal",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 1",
+      "hp": 130,
       "health": 130,
+      "energyType": "Metal",
+      "pokemonType": "Metal",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Metallic Turbo",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            }
+          ],
+          "damage": 40,
+          "text": "Take 2 [M] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Metallic Turbo",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            }
+          ],
+          "damage": 40,
+          "text": "Take 2 [M] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -1536,26 +3444,60 @@
           "type": "Colorless",
           "count": 4
         }
-      ]
+      ],
+      "illustrator": "Anesaki Dynamic",
+      "description": "It exudes strong magnetism from all over. It controls three small units called Mini-Noses.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-053",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 53,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 54,
       "cardNumber": 54,
-      "artGroupId": "B1a-054",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 54,
-      "isCanonicalArt": true,
       "name": "Genesect",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Metal",
-      "raritySymbol": "diamond3",
-      "rarityLabel": "Rare",
+      "stage": "Basic",
+      "hp": 110,
       "health": 110,
+      "energyType": "Metal",
+      "pokemonType": "Metal",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Metal Blast",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "10+",
+          "text": "This attack does 20 more damage for each [M] Energy attached to this Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Metal Blast",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "10+",
+          "text": "This attack does 20 more damage for each [M] Energy attached to this Pokémon."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -1565,26 +3507,58 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "kawayoo",
+      "description": "This ancient bug Pokémon was altered by Team Plasma. They upgraded the cannon on its back.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B1a-054",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 54,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 55,
       "cardNumber": 55,
-      "artGroupId": "B1a-055",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 55,
-      "isCanonicalArt": true,
       "name": "Ditto",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Colorless",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Basic",
+      "hp": 60,
       "health": 60,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Copy a Friend",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Choose 1 of your Benched Pokémon's attacks, except any Pokémon ex, and use it as this attack. If this Pokémon doesn't have the necessary Energy to use that attack, this attack does nothing."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Copy a Friend",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Choose 1 of your Benched Pokémon's attacks, except any Pokémon ex, and use it as this attack. If this Pokémon doesn't have the necessary Energy to use that attack, this attack does nothing."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -1592,28 +3566,60 @@
       "retreatCost": [
         {
           "type": "Colorless",
-          "count": 2
+          "count": 1
         }
-      ]
+      ],
+      "illustrator": "Yuka Morii",
+      "description": "It can freely recombine its own cellular structure to transform into other life-forms.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-055",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 55,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 56,
       "cardNumber": 56,
-      "artGroupId": "B1a-056",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 56,
-      "isCanonicalArt": true,
       "name": "Porygon",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Colorless",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 60,
       "health": 60,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Stiffen",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "During your opponent's next turn, this Pokémon takes −20 damage from attacks."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Stiffen",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "During your opponent's next turn, this Pokémon takes −20 damage from attacks."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -1621,28 +3627,60 @@
       "retreatCost": [
         {
           "type": "Colorless",
-          "count": 2
+          "count": 1
         }
-      ]
+      ],
+      "illustrator": "Hisao Nakamura",
+      "description": "State-of-the-art technology was used to create Porygon. It was the first artificial Pokémon to be created via computer programming.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-056",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 56,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 57,
       "cardNumber": 57,
-      "artGroupId": "B1a-057",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 57,
-      "isCanonicalArt": true,
       "name": "Porygon2",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Colorless",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 1",
+      "hp": 90,
       "health": 90,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Speed Attack",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 40
+        }
+      ],
+      "moves": [
+        {
+          "name": "Speed Attack",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -1650,28 +3688,62 @@
       "retreatCost": [
         {
           "type": "Colorless",
-          "count": 3
+          "count": 2
         }
-      ]
+      ],
+      "illustrator": "Kent Kanetsuna",
+      "description": "This is a Porygon that was updated with special data. Porygon2 develops itself by learning about many different subjects all on its own.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-057",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 57,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 58,
       "cardNumber": 58,
-      "artGroupId": "B1a-058",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 58,
-      "isCanonicalArt": true,
       "name": "Porygon-Z",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Colorless",
-      "raritySymbol": "diamond3",
-      "rarityLabel": "Rare",
+      "stage": "Stage 2",
+      "hp": 140,
       "health": 140,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Cyberjack",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "20+",
+          "text": "This attack does 20 more damage for each Trainer card in your opponent's deck."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Cyberjack",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "20+",
+          "text": "This attack does 20 more damage for each Trainer card in your opponent's deck."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -1679,28 +3751,60 @@
       "retreatCost": [
         {
           "type": "Colorless",
-          "count": 3
+          "count": 2
         }
-      ]
+      ],
+      "illustrator": "Shibuzoh.",
+      "description": "Porygon-Z had a program installed to allow it to move between dimensions, but the program also caused instability in Porygon-Z’s behavior.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B1a-058",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 58,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 59,
       "cardNumber": 59,
-      "artGroupId": "B1a-059",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 59,
-      "isCanonicalArt": true,
       "name": "Starly",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Colorless",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 60,
       "health": 60,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Call for Family",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Put 1 random Starly from your deck onto your Bench."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Call for Family",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Put 1 random Starly from your deck onto your Bench."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Lightning",
         "value": 20
@@ -1708,28 +3812,62 @@
       "retreatCost": [
         {
           "type": "Colorless",
-          "count": 2
+          "count": 1
         }
-      ]
+      ],
+      "illustrator": "Kyoko Umemoto",
+      "description": "Because they are weak individually, they form groups. However, they bicker if the group grows too big.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-059",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 59,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 60,
       "cardNumber": 60,
-      "artGroupId": "B1a-060",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 60,
-      "isCanonicalArt": true,
       "name": "Staravia",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Colorless",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Stage 1",
+      "hp": 80,
       "health": 80,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Quick Attack",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "30+",
+          "text": "Flip a coin. If heads, this attack does 30 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Quick Attack",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "30+",
+          "text": "Flip a coin. If heads, this attack does 30 more damage."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Lightning",
         "value": 20
@@ -1737,28 +3875,62 @@
       "retreatCost": [
         {
           "type": "Colorless",
-          "count": 2
+          "count": 1
         }
-      ]
+      ],
+      "illustrator": "Suwama Chiaki",
+      "description": "They maintain huge flocks, although fierce scuffles break out between various flocks.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-060",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 60,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 61,
       "cardNumber": 61,
-      "artGroupId": "B1a-061",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 61,
-      "isCanonicalArt": true,
       "name": "Staraptor",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Colorless",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 2",
+      "hp": 140,
       "health": 140,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Hurricane Wing",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "50x",
+          "text": "Flip 4 coins. This attack does 50 damage for each heads."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Hurricane Wing",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "50x",
+          "text": "Flip 4 coins. This attack does 50 damage for each heads."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Lightning",
         "value": 20
@@ -1766,28 +3938,62 @@
       "retreatCost": [
         {
           "type": "Colorless",
-          "count": 2
+          "count": 1
         }
-      ]
+      ],
+      "illustrator": "AKIRA EGAWA",
+      "description": "It never stops attacking even if it is injured. It fusses over the shape of its comb.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-061",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 61,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 62,
       "cardNumber": 62,
-      "artGroupId": "B1a-062",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 62,
-      "isCanonicalArt": true,
       "name": "Buneary",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Colorless",
-      "raritySymbol": "diamond1",
-      "rarityLabel": "Common",
+      "stage": "Basic",
+      "hp": 60,
       "health": 60,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Double Kick",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "20x",
+          "text": "Flip 2 coins. This attack does 20 damage for each heads."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Double Kick",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "20x",
+          "text": "Flip 2 coins. This attack does 20 damage for each heads."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -1795,28 +4001,62 @@
       "retreatCost": [
         {
           "type": "Colorless",
-          "count": 2
+          "count": 1
         }
-      ]
+      ],
+      "illustrator": "Kouki Saitou",
+      "description": "Buneary can attack by rolling up their ears and then striking with the force created by unrolling them. This attack becomes stronger with training.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B1a-062",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 62,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 63,
       "cardNumber": 63,
-      "artGroupId": "B1a-063",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 63,
-      "isCanonicalArt": true,
       "name": "Lopunny",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Colorless",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Stage 1",
+      "hp": 90,
       "health": 90,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Double Kick",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "50x",
+          "text": "Flip 2 coins. This attack does 50 damage for each heads."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Double Kick",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "50x",
+          "text": "Flip 2 coins. This attack does 50 damage for each heads."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -1824,57 +4064,62 @@
       "retreatCost": [
         {
           "type": "Colorless",
-          "count": 2
+          "count": 1
         }
-      ]
+      ],
+      "illustrator": "Ryuta Fuse",
+      "description": "Once hot seasons are over, Lopunny’s coat will be replaced with fur that holds a lot of insulating air in preparation for colder weather.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-063",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 63,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 64,
       "cardNumber": 64,
-      "artGroupId": "B1a-064",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 64,
-      "isCanonicalArt": true,
       "name": "Bouffalant",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Colorless",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
+      "stage": "Basic",
+      "hp": 100,
       "health": 100,
-      "weakness": {
-        "type": "Fighting",
-        "value": 20
-      },
-      "retreatCost": [
-        {
-          "type": "Colorless",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "set": "B1a",
-      "number": 65,
-      "cardNumber": 65,
-      "artGroupId": "B1a-065",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 65,
-      "isCanonicalArt": true,
-      "name": "Furfrou",
-      "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
       "energyType": "Colorless",
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon",
-      "health": 70,
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Revenge",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "40+",
+          "text": "If any of your Pokémon were Knocked Out by damage from an attack during your opponent's last turn, this attack does 40 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Revenge",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "40+",
+          "text": "If any of your Pokémon were Knocked Out by damage from an attack during your opponent's last turn, this attack does 40 more damage."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -1884,94 +4129,221 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "Sanosuke Sakuma",
+      "description": "These Pokémon live in herds of about 20 individuals. Bouffalant that betray the herd will lose the hair on their heads for some reason.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-064",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 64,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B1a",
+      "number": 65,
+      "cardNumber": 65,
+      "name": "Furfrou",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 70,
+      "health": 70,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Tackle",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "moves": [
+        {
+          "name": "Tackle",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Fur Coat",
+          "text": "This Pokémon takes −20 damage from attacks."
+        }
+      ],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Kazumasa Yasukuni",
+      "description": "Left alone, its fur will grow longer and longer, but it will only allow someone it trusts to cut it.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B1a-065",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 65,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 66,
       "cardNumber": 66,
+      "name": "Clemont's Backpack",
+      "type": "item",
+      "attacks": [],
+      "moves": [],
+      "abilities": [],
+      "illustrator": "AYUMI ODASHIMA",
+      "description": "During this turn, attacks used by your Magneton or Heliolisk do +20 damage to your opponent's Pokémon.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
       "artGroupId": "B1a-066",
       "artSourceSet": "B1a",
       "artSourceNumber": 66,
-      "isCanonicalArt": true,
-      "name": "Clemont's Backpack",
-      "type": "item",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon"
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 67,
       "cardNumber": 67,
+      "name": "Quick-Grow Extract",
+      "type": "item",
+      "attacks": [],
+      "moves": [],
+      "abilities": [],
+      "illustrator": "Studio Bora Inc.",
+      "description": "Choose 1 of your G Pokémon in play. Put a random G Pokémon from your deck that evolves from that Pokémon onto that Pokémon to evolve it. You can't use this card during your first turn or on a Pokémon that was put into play this turn.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
       "artGroupId": "B1a-067",
       "artSourceSet": "B1a",
       "artSourceNumber": 67,
-      "isCanonicalArt": true,
-      "name": "Quick-Grow Extract",
-      "type": "item",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon"
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 68,
       "cardNumber": 68,
+      "name": "Clemont",
+      "type": "supporter",
+      "attacks": [],
+      "moves": [],
+      "abilities": [],
+      "illustrator": "Teeziro",
+      "description": "Put 2 random cards from among Magneton, Heliolisk, and Clemont's Backpack from your deck into your hand.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
       "artGroupId": "B1a-068",
       "artSourceSet": "B1a",
       "artSourceNumber": 68,
-      "isCanonicalArt": true,
-      "name": "Clemont",
-      "type": "supporter",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon"
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 69,
       "cardNumber": 69,
+      "name": "Serena",
+      "type": "supporter",
+      "attacks": [],
+      "moves": [],
+      "abilities": [],
+      "illustrator": "En Morikura",
+      "description": "Put a random Mega Evolution Pokémon ex from your deck into your hand.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
       "artGroupId": "B1a-069",
       "artSourceSet": "B1a",
       "artSourceNumber": 69,
-      "isCanonicalArt": true,
-      "name": "Serena",
-      "type": "supporter",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "raritySymbol": "diamond2",
-      "rarityLabel": "Uncommon"
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 70,
       "cardNumber": 70,
-      "artGroupId": "B1a-070",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 70,
-      "isCanonicalArt": true,
       "name": "Ariados",
-      "type": "supporter",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "star1",
-      "rarityLabel": "Art Rare",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 90,
       "health": 90,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Pierce",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "moves": [
+        {
+          "name": "Pierce",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Trap Territory",
+          "text": "Your opponent's Active Pokémon's Retreat Cost is 1 more."
+        }
+      ],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -1981,26 +4353,60 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "KEIICHIRO ITO",
+      "description": "It spews threads from its mouth to catch its prey. When night falls, it leaves its web to go hunt aggressively.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star1",
+      "rarityLabel": "Art Rare",
+      "costToCraft": 400,
+      "artGroupId": "B1a-070",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 70,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 71,
       "cardNumber": 71,
-      "artGroupId": "B1a-071",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 71,
-      "isCanonicalArt": true,
       "name": "Sunflora",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "star1",
-      "rarityLabel": "Art Rare",
+      "stage": "Stage 1",
+      "hp": 100,
       "health": 100,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Quick-Grow Beam",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "damage": "30+",
+          "text": "If Quick-Grow Extract is in your discard pile, this attack does 30 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Quick-Grow Beam",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "damage": "30+",
+          "text": "If Quick-Grow Extract is in your discard pile, this attack does 30 more damage."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -2010,26 +4416,63 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "OKACHEKE",
+      "description": "Since it converts sunlight into energy, it is always looking in the direction of the sun.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star1",
+      "rarityLabel": "Art Rare",
+      "costToCraft": 400,
+      "artGroupId": "B1a-071",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 71,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 72,
       "cardNumber": 72,
-      "artGroupId": "B1a-072",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 72,
-      "isCanonicalArt": true,
       "name": "Reuniclus",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Psychic",
-      "raritySymbol": "star1",
-      "rarityLabel": "Art Rare",
+      "stage": "Stage 2",
+      "hp": 90,
       "health": 90,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Psypunch",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": 90
+        }
+      ],
+      "moves": [
+        {
+          "name": "Psypunch",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": 90
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Infinite Increase",
+          "text": "This Pokémon gets +30 HP for each [P] Energy attached to it."
+        }
+      ],
       "weakness": {
         "type": "Darkness",
         "value": 20
@@ -2039,26 +4482,68 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "chibi",
+      "description": "It’s said that drinking the liquid surrounding Reuniclus grants wisdom. Problem is, the liquid is highly toxic to anything besides Reuniclus itself.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star1",
+      "rarityLabel": "Art Rare",
+      "costToCraft": 400,
+      "artGroupId": "B1a-072",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 72,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 73,
       "cardNumber": 73,
-      "artGroupId": "B1a-073",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 73,
-      "isCanonicalArt": true,
       "name": "Xerneas",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Psychic",
-      "raritySymbol": "star1",
-      "rarityLabel": "Art Rare",
+      "stage": "Basic",
+      "hp": 120,
       "health": 120,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Geoburst",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 120,
+          "text": "This attack's damage is reduced by the amount of damage this Pokémon has on it."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Geoburst",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 120,
+          "text": "This attack's damage is reduced by the amount of damage this Pokémon has on it."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Metal",
         "value": 20
@@ -2068,26 +4553,66 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "mashu",
+      "description": "When the horns on its head shine in seven colors, it is said to be sharing everlasting life.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star1",
+      "rarityLabel": "Art Rare",
+      "costToCraft": 400,
+      "artGroupId": "B1a-073",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 73,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 74,
       "cardNumber": 74,
-      "artGroupId": "B1a-074",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 74,
-      "isCanonicalArt": true,
       "name": "Trubbish",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Darkness",
-      "raritySymbol": "star1",
-      "rarityLabel": "Art Rare",
+      "stage": "Basic",
+      "hp": 70,
       "health": 70,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Drool",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "moves": [
+        {
+          "name": "Drool",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -2097,26 +4622,60 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Saboteri",
+      "description": "Its favorite places are unsanitary ones. If you leave trash lying around, you could even find one of these Pokémon living in your room.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star1",
+      "rarityLabel": "Art Rare",
+      "costToCraft": 400,
+      "artGroupId": "B1a-074",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 74,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 75,
       "cardNumber": 75,
-      "artGroupId": "B1a-075",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 75,
-      "isCanonicalArt": true,
       "name": "Buneary",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Colorless",
-      "raritySymbol": "star1",
-      "rarityLabel": "Art Rare",
+      "stage": "Basic",
+      "hp": 60,
       "health": 60,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Double Kick",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "20x",
+          "text": "Flip 2 coins. This attack does 20 damage for each heads."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Double Kick",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "20x",
+          "text": "Flip 2 coins. This attack does 20 damage for each heads."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -2124,28 +4683,70 @@
       "retreatCost": [
         {
           "type": "Colorless",
-          "count": 2
+          "count": 1
         }
-      ]
+      ],
+      "illustrator": "Terada Tera",
+      "description": "Buneary can attack by rolling up their ears and then striking with the force created by unrolling them. This attack becomes stronger with training.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star1",
+      "rarityLabel": "Art Rare",
+      "costToCraft": 400,
+      "artGroupId": "B1a-075",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 75,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 76,
       "cardNumber": 76,
-      "artGroupId": "B1a-076",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 76,
-      "isCanonicalArt": true,
       "name": "Mega Venusaur ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "star2",
-      "rarityLabel": "Art Rare",
+      "stage": "Stage 2",
+      "hp": 240,
       "health": 240,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Critical Bloom",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "Your opponent's Active Pokémon is now Poisoned and Asleep."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Critical Bloom",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "Your opponent's Active Pokémon is now Poisoned and Asleep."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -2155,26 +4756,67 @@
           "type": "Colorless",
           "count": 4
         }
-      ]
+      ],
+      "illustrator": "PLANETA CG Works",
+      "exStatus": "mega-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Super Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B1a-076",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 76,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 77,
       "cardNumber": 77,
-      "artGroupId": "B1a-077",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 77,
-      "isCanonicalArt": true,
-      "name": "Mega Charizard ex",
+      "name": "Mega Charizard Y ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fire",
-      "raritySymbol": "star2",
-      "rarityLabel": "Art Rare",
+      "stage": "Stage 2",
+      "hp": 220,
       "health": 220,
+      "energyType": "Fire",
+      "pokemonType": "Fire",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Crimson Dive",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 3
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 250,
+          "text": "This Pokémon also does 50 damage to itself."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Crimson Dive",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 3
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 250,
+          "text": "This Pokémon also does 50 damage to itself."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Water",
         "value": 20
@@ -2184,26 +4826,67 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "PLANETA Igarashi",
+      "exStatus": "mega-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Super Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B1a-077",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 77,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 78,
       "cardNumber": 78,
-      "artGroupId": "B1a-078",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 78,
-      "isCanonicalArt": true,
       "name": "Mega Blastoise ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Water",
-      "raritySymbol": "star2",
-      "rarityLabel": "Art Rare",
+      "stage": "Stage 2",
+      "hp": 230,
       "health": 230,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Triple Bombardment",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 130,
+          "text": "If this Pokémon has at least 3 extra [W] Energy attached, this attack also does 50 damage to 2 of your opponent's Benched Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Triple Bombardment",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 130,
+          "text": "If this Pokémon has at least 3 extra [W] Energy attached, this attack also does 50 damage to 2 of your opponent's Benched Pokémon."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Lightning",
         "value": 20
@@ -2213,26 +4896,59 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "PLANETA CG Works",
+      "exStatus": "mega-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Super Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B1a-078",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 78,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 79,
       "cardNumber": 79,
-      "artGroupId": "B1a-079",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 79,
-      "isCanonicalArt": true,
       "name": "Mega Lopunny ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Colorless",
-      "raritySymbol": "star2",
-      "rarityLabel": "Art Rare",
+      "stage": "Stage 1",
+      "hp": 190,
       "health": 190,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Rapid Smashers",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 2
+            }
+          ],
+          "damage": "90x",
+          "text": "Flip 2 coins. This attack does 90 damage for each heads. Your opponent's Active Pokémon is now Confused."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Rapid Smashers",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 2
+            }
+          ],
+          "damage": "90x",
+          "text": "Flip 2 coins. This attack does 90 damage for each heads. Your opponent's Active Pokémon is now Confused."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Psychic",
         "value": 20
@@ -2240,28 +4956,69 @@
       "retreatCost": [
         {
           "type": "Colorless",
-          "count": 2
+          "count": 1
         }
-      ]
+      ],
+      "illustrator": "PLANETA Yamashita",
+      "exStatus": "mega-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Super Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B1a-079",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 79,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 80,
       "cardNumber": 80,
-      "artGroupId": "B1a-080",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 80,
-      "isCanonicalArt": true,
       "name": "Mega Steelix ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Metal",
-      "raritySymbol": "star2",
-      "rarityLabel": "Art Rare",
+      "stage": "Stage 1",
+      "hp": 220,
       "health": 220,
+      "energyType": "Metal",
+      "pokemonType": "Metal",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Adamantine Rolling",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "During your opponent's next turn, this Pokémon takes −20 damage from attacks and has no Weakness."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Adamantine Rolling",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "During your opponent's next turn, this Pokémon takes −20 damage from attacks and has no Weakness."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -2271,60 +5028,113 @@
           "type": "Colorless",
           "count": 4
         }
-      ]
+      ],
+      "illustrator": "PLANETA CG Works",
+      "exStatus": "mega-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Super Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B1a-080",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 80,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 81,
       "cardNumber": 81,
+      "name": "Clemont",
+      "type": "supporter",
+      "attacks": [],
+      "moves": [],
+      "abilities": [],
+      "illustrator": "Teeziro",
+      "description": "Put 2 random cards from among Magneton, Heliolisk, and Clemont's Backpack from your deck into your hand.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Super Rare",
+      "costToCraft": 1250,
       "artGroupId": "B1a-081",
       "artSourceSet": "B1a",
       "artSourceNumber": 81,
-      "isCanonicalArt": true,
-      "name": "Clemont",
-      "type": "supporter",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "raritySymbol": "star2",
-      "rarityLabel": "Art Rare"
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 82,
       "cardNumber": 82,
+      "name": "Serena",
+      "type": "supporter",
+      "attacks": [],
+      "moves": [],
+      "abilities": [],
+      "illustrator": "En Morikura",
+      "description": "Put a random Mega Evolution Pokémon ex from your deck into your hand.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Super Rare",
+      "costToCraft": 1250,
       "artGroupId": "B1a-082",
       "artSourceSet": "B1a",
       "artSourceNumber": 82,
-      "isCanonicalArt": true,
-      "name": "Serena",
-      "type": "supporter",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "raritySymbol": "star2",
-      "rarityLabel": "Art Rare"
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 83,
       "cardNumber": 83,
-      "artGroupId": "B1a-083",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 83,
-      "isCanonicalArt": true,
       "name": "Mega Venusaur ex",
-      "type": "supporter",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "star2",
-      "rarityLabel": "Art Rare",
+      "type": "pokemon",
+      "stage": "Stage 2",
+      "hp": 240,
       "health": 240,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Critical Bloom",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "Your opponent's Active Pokémon is now Poisoned and Asleep."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Critical Bloom",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "Your opponent's Active Pokémon is now Poisoned and Asleep."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -2334,26 +5144,67 @@
           "type": "Colorless",
           "count": 4
         }
-      ]
+      ],
+      "illustrator": "Mori Yuu",
+      "exStatus": "mega-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Special Art Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B1a-083",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 83,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 84,
       "cardNumber": 84,
-      "artGroupId": "B1a-084",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 84,
-      "isCanonicalArt": true,
       "name": "Mega Blastoise ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Water",
-      "raritySymbol": "star2",
-      "rarityLabel": "Art Rare",
+      "stage": "Stage 2",
+      "hp": 230,
       "health": 230,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Triple Bombardment",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 130,
+          "text": "If this Pokémon has at least 3 extra [W] Energy attached, this attack also does 50 damage to 2 of your opponent's Benched Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Triple Bombardment",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 130,
+          "text": "If this Pokémon has at least 3 extra [W] Energy attached, this attack also does 50 damage to 2 of your opponent's Benched Pokémon."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Lightning",
         "value": 20
@@ -2363,26 +5214,59 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "Kazumasa Yasukuni",
+      "exStatus": "mega-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Special Art Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B1a-084",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 84,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 85,
       "cardNumber": 85,
-      "artGroupId": "B1a-085",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 85,
-      "isCanonicalArt": true,
       "name": "Mega Lopunny ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Colorless",
-      "raritySymbol": "star2",
-      "rarityLabel": "Art Rare",
+      "stage": "Stage 1",
+      "hp": 190,
       "health": 190,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Rapid Smashers",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 2
+            }
+          ],
+          "damage": "90x",
+          "text": "Flip 2 coins. This attack does 90 damage for each heads. Your opponent's Active Pokémon is now Confused."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Rapid Smashers",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 2
+            }
+          ],
+          "damage": "90x",
+          "text": "Flip 2 coins. This attack does 90 damage for each heads. Your opponent's Active Pokémon is now Confused."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Psychic",
         "value": 20
@@ -2390,28 +5274,69 @@
       "retreatCost": [
         {
           "type": "Colorless",
-          "count": 5
+          "count": 1
         }
-      ]
+      ],
+      "illustrator": "DOM",
+      "exStatus": "mega-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Special Art Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B1a-085",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 85,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 86,
       "cardNumber": 86,
-      "artGroupId": "B1a-086",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 86,
-      "isCanonicalArt": true,
       "name": "Mega Steelix ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Metal",
-      "raritySymbol": "star2",
-      "rarityLabel": "Art Rare",
+      "stage": "Stage 1",
+      "hp": 220,
       "health": 220,
+      "energyType": "Metal",
+      "pokemonType": "Metal",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Adamantine Rolling",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "During your opponent's next turn, this Pokémon takes −20 damage from attacks and has no Weakness."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Adamantine Rolling",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "During your opponent's next turn, this Pokémon takes −20 damage from attacks and has no Weakness."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -2419,28 +5344,69 @@
       "retreatCost": [
         {
           "type": "Colorless",
-          "count": 1
+          "count": 4
         }
-      ]
+      ],
+      "illustrator": "matazo",
+      "exStatus": "mega-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Special Art Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B1a-086",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 86,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 87,
       "cardNumber": 87,
-      "artGroupId": "B1a-087",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 87,
-      "isCanonicalArt": true,
-      "name": "Mega Charizard ex",
+      "name": "Mega Charizard Y ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fire",
-      "raritySymbol": "star3",
-      "rarityLabel": "Art Rare",
+      "stage": "Stage 2",
+      "hp": 220,
       "health": 220,
+      "energyType": "Fire",
+      "pokemonType": "Fire",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Crimson Dive",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 3
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 250,
+          "text": "This Pokémon also does 50 damage to itself."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Crimson Dive",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 3
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 250,
+          "text": "This Pokémon also does 50 damage to itself."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Water",
         "value": 20
@@ -2450,26 +5416,59 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "Nurikabe",
+      "exStatus": "mega-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "star3",
+      "rarityLabel": "Immersive Rare",
+      "costToCraft": 1500,
+      "artGroupId": "B1a-087",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 87,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 88,
       "cardNumber": 88,
-      "artGroupId": "B1a-088",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 88,
-      "isCanonicalArt": true,
       "name": "Oddish",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "shiny1",
-      "rarityLabel": "Crown Rare",
+      "stage": "Basic",
+      "hp": 50,
       "health": 50,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Poison Powder",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "damage": 10,
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Poison Powder",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "damage": 10,
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -2479,26 +5478,58 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Souichirou Gunjima",
+      "description": "If exposed to moonlight, it starts to move. It roams far and wide at night to scatter its seeds.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B1a-088",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 88,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 89,
       "cardNumber": 89,
-      "artGroupId": "B1a-089",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 89,
-      "isCanonicalArt": true,
       "name": "Gloom",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "shiny1",
-      "rarityLabel": "Crown Rare",
+      "stage": "Stage 1",
+      "hp": 80,
       "health": 80,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Leaf Step",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            }
+          ],
+          "damage": 40
+        }
+      ],
+      "moves": [
+        {
+          "name": "Leaf Step",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            }
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -2508,26 +5539,68 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "Souichirou Gunjima",
+      "description": "Its pistils exude an incredibly foul odor. The horrid stench can cause fainting at a distance of 1.25 miles.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B1a-089",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 89,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 90,
       "cardNumber": 90,
-      "artGroupId": "B1a-090",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 90,
-      "isCanonicalArt": true,
       "name": "Vileplume",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "shiny1",
-      "rarityLabel": "Crown Rare",
+      "stage": "Stage 2",
+      "hp": 140,
       "health": 140,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Soothing Scent",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 80,
+          "text": "Your opponent's Active Pokémon is now Asleep."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Soothing Scent",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 80,
+          "text": "Your opponent's Active Pokémon is now Asleep."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -2537,26 +5610,68 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "Souichirou Gunjima",
+      "description": "It has the world’s largest petals. With every step, the petals shake out heavy clouds of toxic pollen.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B1a-090",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 90,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 91,
       "cardNumber": 91,
-      "artGroupId": "B1a-091",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 91,
-      "isCanonicalArt": true,
       "name": "Charizard",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fire",
-      "raritySymbol": "shiny1",
-      "rarityLabel": "Crown Rare",
+      "stage": "Stage 2",
+      "hp": 150,
       "health": 150,
+      "energyType": "Fire",
+      "pokemonType": "Fire",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Inferno Onrush",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 3
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 150,
+          "text": "This Pokémon also does 30 damage to itself."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Inferno Onrush",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 3
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 150,
+          "text": "This Pokémon also does 30 damage to itself."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Water",
         "value": 20
@@ -2566,26 +5681,58 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "Taiga Kasai",
+      "description": "Its wings can carry this Pokémon close to an altitude of 4,600 feet. It blows out fire at very high temperatures.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B1a-091",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 91,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 92,
       "cardNumber": 92,
-      "artGroupId": "B1a-092",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 92,
-      "isCanonicalArt": true,
       "name": "Shellder",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Water",
-      "raritySymbol": "shiny1",
-      "rarityLabel": "Crown Rare",
+      "stage": "Basic",
+      "hp": 70,
       "health": 70,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Tackle",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 1
+            }
+          ],
+          "damage": 10
+        }
+      ],
+      "moves": [
+        {
+          "name": "Tackle",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 1
+            }
+          ],
+          "damage": 10
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Lightning",
         "value": 20
@@ -2595,26 +5742,60 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "whomor Inc.",
+      "description": "It is encased in a shell that is harder than diamond. Inside, however, it is surprisingly tender.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B1a-092",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 92,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 93,
       "cardNumber": 93,
-      "artGroupId": "B1a-093",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 93,
-      "isCanonicalArt": true,
       "name": "Cloyster",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Water",
-      "raritySymbol": "shiny1",
-      "rarityLabel": "Crown Rare",
+      "stage": "Stage 1",
+      "hp": 110,
       "health": 110,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Guard Press",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            }
+          ],
+          "damage": 50,
+          "text": "During your opponent's next turn, this Pokémon takes −20 damage from attacks."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Guard Press",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            }
+          ],
+          "damage": 50,
+          "text": "During your opponent's next turn, this Pokémon takes −20 damage from attacks."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Lightning",
         "value": 20
@@ -2624,26 +5805,58 @@
           "type": "Colorless",
           "count": 3
         }
-      ]
+      ],
+      "illustrator": "whomor Inc.",
+      "description": "Cloyster that live in seas with harsh tidal currents grow large, sharp spikes on their shells.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B1a-093",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 93,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 94,
       "cardNumber": 94,
-      "artGroupId": "B1a-094",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 94,
-      "isCanonicalArt": true,
       "name": "Sandshrew",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fighting",
-      "raritySymbol": "shiny1",
-      "rarityLabel": "Crown Rare",
+      "stage": "Basic",
+      "hp": 60,
       "health": 60,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Sand Spray",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "moves": [
+        {
+          "name": "Sand Spray",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Grass",
         "value": 20
@@ -2653,26 +5866,58 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "MAHOU",
+      "description": "It burrows into the ground to create its nest. If hard stones impede its tunneling, it uses its sharp claws to shatter them and then carries on digging.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B1a-094",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 94,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 95,
       "cardNumber": 95,
-      "artGroupId": "B1a-095",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 95,
-      "isCanonicalArt": true,
       "name": "Sandslash",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Fighting",
-      "raritySymbol": "shiny1",
-      "rarityLabel": "Crown Rare",
+      "stage": "Stage 1",
+      "hp": 90,
       "health": 90,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Cut",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 1
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "moves": [
+        {
+          "name": "Cut",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 1
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Grass",
         "value": 20
@@ -2682,55 +5927,60 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "MAHOU",
+      "description": "It climbs trees by hooking on with its sharp claws. Sandslash shares the berries it gathers, dropping them down to Sandshrew waiting below the tree.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B1a-095",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 95,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 96,
       "cardNumber": 96,
-      "artGroupId": "B1a-096",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 96,
-      "isCanonicalArt": true,
       "name": "Type: Null",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Colorless",
-      "raritySymbol": "shiny1",
-      "rarityLabel": "Crown Rare",
+      "stage": "Basic",
+      "hp": 80,
       "health": 80,
-      "weakness": {
-        "type": "Fighting",
-        "value": 20
-      },
-      "retreatCost": [
-        {
-          "type": "Colorless",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "set": "B1a",
-      "number": 97,
-      "cardNumber": 97,
-      "artGroupId": "B1a-097",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 97,
-      "isCanonicalArt": true,
-      "name": "Silvally",
-      "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
       "energyType": "Colorless",
-      "raritySymbol": "shiny1",
-      "rarityLabel": "Crown Rare",
-      "health": 110,
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Quick Blow",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "20+",
+          "text": "Flip a coin. If heads, this attack does 20 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Quick Blow",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "20+",
+          "text": "Flip a coin. If heads, this attack does 20 more damage."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fighting",
         "value": 20
@@ -2740,26 +5990,151 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "Taiga Kasai",
+      "description": "A Pokémon weapon developed for a specific mission, it went berserk during an experiment, so it was cryogenically frozen.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B1a-096",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 96,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B1a",
+      "number": 97,
+      "cardNumber": 97,
+      "name": "Silvally",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 110,
+      "health": 110,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Brave Buddies",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "50+",
+          "text": "If you played a Supporter card from your hand during this turn, this attack does 50 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Brave Buddies",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "50+",
+          "text": "If you played a Supporter card from your hand during this turn, this attack does 50 more damage."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Taiga Kasai",
+      "description": "This is its form once it has awakened and evolved. Freed from its heavy mask, its speed is greatly increased.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B1a-097",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 97,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 98,
       "cardNumber": 98,
-      "artGroupId": "B1a-098",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 98,
-      "isCanonicalArt": true,
       "name": "Buzzwole ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Grass",
-      "raritySymbol": "shiny2",
-      "rarityLabel": "Crown Rare",
+      "stage": "Basic",
+      "hp": 140,
       "health": 140,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Punch",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 30
+        },
+        {
+          "name": "Big Beat",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 120,
+          "text": "During your next turn, this Pokémon can't use Big Beat."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Punch",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 30
+        },
+        {
+          "name": "Big Beat",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 120,
+          "text": "During your next turn, this Pokémon can't use Big Beat."
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -2769,28 +6144,72 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "PLANETA Mochizuki",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "shiny2",
+      "rarityLabel": "Double Shiny Rare",
+      "costToCraft": 1350,
+      "artGroupId": "B1a-098",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 98,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 99,
       "cardNumber": 99,
-      "artGroupId": "B1a-099",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 99,
-      "isCanonicalArt": true,
       "name": "Lunala ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Psychic",
-      "raritySymbol": "shiny2",
-      "rarityLabel": "Crown Rare",
+      "stage": "Stage 2",
+      "hp": 180,
       "health": 180,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Lunar Blast",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 100
+        }
+      ],
+      "moves": [
+        {
+          "name": "Lunar Blast",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 100
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Psychic Connect",
+          "text": "Once during your turn, you may move all [P] Energy from 1 of your Benched [P] Pokémon to your Active Pokémon."
+        }
+      ],
       "weakness": {
-        "type": "Grass",
+        "type": "Darkness",
         "value": 20
       },
       "retreatCost": [
@@ -2798,26 +6217,87 @@
           "type": "Colorless",
           "count": 1
         }
-      ]
+      ],
+      "illustrator": "PLANETA CG Works",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "shiny2",
+      "rarityLabel": "Double Shiny Rare",
+      "costToCraft": 1350,
+      "artGroupId": "B1a-099",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 99,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 100,
       "cardNumber": 100,
-      "artGroupId": "B1a-100",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 100,
-      "isCanonicalArt": true,
       "name": "Guzzlord ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Darkness",
-      "raritySymbol": "shiny2",
-      "rarityLabel": "Crown Rare",
+      "stage": "Basic",
+      "hp": 170,
       "health": 170,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Grindcore",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 30,
+          "text": "Flip a coin until you get tails. For each heads, discard a random Energy from your opponent's Active Pokémon."
+        },
+        {
+          "name": "Tyrannical Hole",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 3
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 120
+        }
+      ],
+      "moves": [
+        {
+          "name": "Grindcore",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 30,
+          "text": "Flip a coin until you get tails. For each heads, discard a random Energy from your opponent's Active Pokémon."
+        },
+        {
+          "name": "Tyrannical Hole",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 3
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 120
+        }
+      ],
+      "abilities": [],
       "weakness": {
         "type": "Grass",
         "value": 20
@@ -2827,26 +6307,64 @@
           "type": "Colorless",
           "count": 4
         }
-      ]
+      ],
+      "illustrator": "PLANETA Yamashita",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "shiny2",
+      "rarityLabel": "Double Shiny Rare",
+      "costToCraft": 1350,
+      "artGroupId": "B1a-100",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 100,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 101,
       "cardNumber": 101,
-      "artGroupId": "B1a-101",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 101,
-      "isCanonicalArt": true,
       "name": "Solgaleo ex",
       "type": "pokemon",
-      "exStatus": "ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Metal",
-      "raritySymbol": "shiny2",
-      "rarityLabel": "Crown Rare",
+      "stage": "Stage 2",
+      "hp": 180,
       "health": 180,
+      "energyType": "Metal",
+      "pokemonType": "Metal",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Sol Breaker",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "This Pokémon also does 10 damage to itself."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Sol Breaker",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "This Pokémon also does 10 damage to itself."
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Rising Road",
+          "text": "Once during your turn, if this Pokémon is on your Bench, you may switch it with your Active Pokémon."
+        }
+      ],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -2856,26 +6374,70 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "PLANETA CG Works",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "shiny2",
+      "rarityLabel": "Double Shiny Rare",
+      "costToCraft": 1350,
+      "artGroupId": "B1a-101",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 101,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 102,
       "cardNumber": 102,
-      "artGroupId": "B1a-102",
-      "artSourceSet": "B1a",
-      "artSourceNumber": 102,
-      "isCanonicalArt": true,
       "name": "Aegislash",
       "type": "pokemon",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "energyType": "Metal",
-      "raritySymbol": "crown",
-      "rarityLabel": "Crown Rare",
+      "stage": "Stage 2",
+      "hp": 140,
       "health": 140,
+      "energyType": "Metal",
+      "pokemonType": "Metal",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Slicing Blade",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 70
+        }
+      ],
+      "moves": [
+        {
+          "name": "Slicing Blade",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 70
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Cursed Metal",
+          "text": "Attacks used by your [P] Pokémon and [M] Pokémon do +30 damage to your opponent's Active Pokémon."
+        }
+      ],
       "weakness": {
         "type": "Fire",
         "value": 20
@@ -2885,24 +6447,43 @@
           "type": "Colorless",
           "count": 2
         }
-      ]
+      ],
+      "illustrator": "PLANETA CG Works",
+      "description": "Once upon a time, a king with an Aegislash reigned over the land. His Pokémon eventually drained him of life, and his kingdom fell with him.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "crown",
+      "rarityLabel": "Crown Rare",
+      "costToCraft": 2500,
+      "artGroupId": "B1a-102",
+      "artSourceSet": "B1a",
+      "artSourceNumber": 102,
+      "isCanonicalArt": true
     },
     {
       "set": "B1a",
       "number": 103,
       "cardNumber": 103,
+      "name": "Quick-Grow Extract",
+      "type": "item",
+      "attacks": [],
+      "moves": [],
+      "abilities": [],
+      "illustrator": "Studio Bora Inc.",
+      "description": "Choose 1 of your G Pokémon in play. Put a random G Pokémon from your deck that evolves from that Pokémon onto that Pokémon to evolve it. You can't use this card during your first turn or on a Pokémon that was put into play this turn.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "crimson-blaze"
+      ],
+      "raritySymbol": "crown",
+      "rarityLabel": "Crown Rare",
+      "costToCraft": 2500,
       "artGroupId": "B1a-103",
       "artSourceSet": "B1a",
       "artSourceNumber": 103,
-      "isCanonicalArt": true,
-      "name": "Quick-Grow Extract",
-      "type": "item",
-      "exStatus": "non-ex",
-      "abilities": [],
-      "moves": [],
-      "boosterPacks": [],
-      "raritySymbol": "crown",
-      "rarityLabel": "Crown Rare"
+      "isCanonicalArt": true
     }
   ]
 }

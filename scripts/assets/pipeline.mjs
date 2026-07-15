@@ -59,11 +59,21 @@ const buildBoosterPayload = (catalog) => {
   return { setPacks, cardPacks };
 };
 
-const downloadImage = async (http, sourceUrl, destination, format) => {
-  const buffer = await http.buffer(sourceUrl, {
-    provider: "binary",
-    cacheKey: new URL(sourceUrl).pathname,
-  });
+const downloadImage = async (http, sourceUrl, destination, format, fallbackUrl) => {
+  let buffer;
+  try {
+    buffer = await http.buffer(sourceUrl, {
+      provider: "binary",
+      cacheKey: new URL(sourceUrl).pathname,
+    });
+  } catch (error) {
+    if (!fallbackUrl || fallbackUrl === sourceUrl) throw error;
+    console.warn(`Warning: using fallback image for ${path.basename(destination)} (${sourceUrl})`);
+    buffer = await http.buffer(fallbackUrl, {
+      provider: "binary",
+      cacheKey: new URL(fallbackUrl).pathname,
+    });
+  }
   ensureDir(path.dirname(destination));
   const temporary = `${destination}.partial`;
   fs.rmSync(temporary, { force: true });
@@ -90,7 +100,6 @@ const writeDataOutputs = (catalog, sourceManifest, { partial = false } = {}) => 
     pageUrl: _pageUrl,
     sourceTotalCards: _sourceTotalCards,
     supplementalSourceFound: _supplementalSourceFound,
-    supplementalTotalCards: _supplementalTotalCards,
     ...set
   }) => set);
   const mergedSets = [
@@ -164,7 +173,13 @@ const writeAssetOutputs = async (http, catalog, packSources, { forceCards = fals
     const destination = path.join(CARD_ASSET_ROOT, card.artSourceSet, `${padCardNumber(card.artSourceNumber)}.jpg`);
     expectedCardImages.add(destination);
     if (forceCards || !fs.existsSync(destination)) {
-      await downloadImage(http, card.sourceImageUrl, destination, "jpg");
+      await downloadImage(
+        http,
+        card.sourceImageUrl,
+        destination,
+        "jpg",
+        card.sourceImageFallbackUrl,
+      );
     }
     done += 1;
     process.stdout.write(`\rCard images: ${done}/${canonicalCards.length}`);
@@ -216,7 +231,7 @@ export const runPipeline = async (options = {}) => {
       packArtwork: { name: SOURCES.bulbagarden.name, category: SOURCES.bulbagarden.category },
     },
     assetGroups: {
-      cardImages: "Limitless card detail pages (original-resolution data-src)",
+      cardImages: "Limitless card detail pages (original data-src with displayed src fallback)",
       setLogos: "Limitless set catalog images",
       packArtwork: "Bulbagarden Archives Pocket pack category",
       rarityAndTypeIcons: "Repository-maintained UI assets; not refreshed by this pipeline",

@@ -62,6 +62,7 @@ export const normalizeCatalog = ({ limitless, flibustier }) => {
       boosterPacks: (packNames ?? []).map(slugify),
       sourceImageId: supplemental?.image,
       sourceImageUrl: card.imageUrl,
+      sourceImageFallbackUrl: card.imageFallbackUrl,
     };
   });
 
@@ -113,7 +114,6 @@ export const normalizeCatalog = ({ limitless, flibustier }) => {
       totalCards: cardsBySet.get(set.id)?.length ?? set.totalCards,
       sourceTotalCards: set.totalCards,
       supplementalSourceFound: Boolean(supplemental),
-      supplementalTotalCards: supplemental?.count,
       logoUrl: set.logoUrl,
       pageUrl: set.pageUrl,
       packs,
@@ -130,6 +130,8 @@ export const toGeneratedCard = (card) => {
     id: _id,
     imageUrl: _imageUrl,
     sourceImageUrl: _sourceImageUrl,
+    sourceImageFallbackUrl: _sourceImageFallbackUrl,
+    imageFallbackUrl: _imageFallbackUrl,
     sourceImageId: _sourceImageId,
     limitlessRaritySymbol: _limitlessRaritySymbol,
     relatedPrintings: _relatedPrintings,

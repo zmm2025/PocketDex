@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-15T08:54:37.858Z",
+  "providers": {
+    "cards": {
+      "name": "Limitless TCG Pocket Database",
+      "url": "https://pocket.limitlesstcg.com/cards",
+      "fetchedAt": "2026-07-15T08:54:37.858Z"
+    },
+    "supplementalData": {
+      "name": "pokemon-tcg-pocket-database",
+      "url": "https://github.com/flibustier/pokemon-tcg-pocket-database",
+      "revision": "484f88326e3aaa051fed46be2374fa85d5ab08ae"
+    },
+    "packArtwork": {
+      "name": "Bulbagarden Archives",
+      "category": "Category:Pokémon TCG Pocket packs"
+    }
+  },
+  "assetGroups": {
+    "cardImages": "Limitless card detail pages (original data-src with displayed src fallback)",
+    "setLogos": "Limitless set catalog images",
+    "packArtwork": "Bulbagarden Archives Pocket pack category",
+    "rarityAndTypeIcons": "Repository-maintained UI assets; not refreshed by this pipeline"
+  },
+  "scope": {
+    "type": "full"
+  }
+}

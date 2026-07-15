@@ -188,6 +188,7 @@ export const parseCardPage = (html, { setId, number }) => {
   const packName = currentDetails.match(/·\s*([^·]+?)\s+pack$/i)?.[1];
   const image = $(".card-image img.card").first();
   const imageUrl = image.attr("data-src") || image.attr("src");
+  const imageFallbackUrl = image.attr("src");
 
   return {
     id,
@@ -217,6 +218,7 @@ export const parseCardPage = (html, { setId, number }) => {
     limitlessRaritySymbol: parseUnicodeRaritySymbol(limitlessRarity),
     relatedPrintings: parsePrintingIds($, id),
     imageUrl,
+    ...(imageFallbackUrl && imageFallbackUrl !== imageUrl ? { imageFallbackUrl } : {}),
   };
 };
 

@@ -11,7 +11,7 @@ PocketDex downloads data and images during development and saves them under `ass
 | Set ID | [Limitless set list](https://pocket.limitlesstcg.com/cards) | `P-A` and `P-B` become `PROMO-A` and `PROMO-B` |
 | English set name | Limitless set list | flibustier `sets.json` if missing |
 | Release date | Limitless set list | flibustier `sets.json` if missing |
-| Card count | Number of parsed Limitless cards | Checked against the Limitless listed count and flibustier `sets.json` count |
+| Card count | Number of parsed Limitless cards | Checked against the Limitless listed count; flibustier set counts are not used |
 | Set order | Limitless set IDs | Sorted naturally; promo sets are placed last |
 | Set slug | Set name | Lowercase URL-safe value generated locally |
 | Pack names | flibustier `sets.json` | Duplicates removed and names converted to URL-safe IDs |
@@ -40,14 +40,23 @@ PocketDex downloads data and images during development and saves them under `ass
 
 | Asset or record | Main source | Backup or processing |
 |---|---|---|
-| Card image | Original image URL on each Limitless card page | Saved as JPEG |
+| Card image | Original image URL on each Limitless card page | Falls back to the smaller Limitless image when the original is unavailable; saved as JPEG |
 | Set logo | Image URL in the Limitless set list | Saved as PNG |
 | Regular pack image | [Bulbagarden Archives pack category](https://archives.bulbagarden.net/wiki/Category:Pok%C3%A9mon_TCG_Pocket_packs) | Must match the set and English pack name; no match fails validation |
-| Promo pack image | Bulbagarden Archives volume-specific image | Series B may use Bulbagarden's matching generic color icon and show a warning |
+| Promo pack image | Bulbagarden Archives volume-specific image | Falls back to Bulbagarden's generic icon using the verified volume map below |
 | Update time and source list | Generated locally | Written to `source-manifest.json` |
 | flibustier revision | [GitHub commits API](https://github.com/flibustier/pokemon-tcg-pocket-database/commits/main) | Current commit SHA written to `source-manifest.json` |
 
 Only flibustier's `cards.json`, `sets.json`, and `rarities.json` files are used. `cards.extra.json` is not used.
+
+### Promo pack fallback designs
+
+Exact volume-specific Bulbagarden images are always preferred. This map is used only when an exact image is unavailable.
+
+| Series | Volumes |
+|---|---|
+| PROMO-A | 1 Pink, 2 Green, 3 Blue, 4 Pink, 5 Green, 6 Blue, 7 Pink, 8 Green, 9 special red/Ultra Beast, 10 Blue, 11 Pink, 12 Green, 13 Blue |
+| PROMO-B | 1 Pink, 2 Green, 3 Blue, 4 Pink, 5 Green, 6 Blue, 7 Pink |
 
 ## Pipeline
 
@@ -65,9 +74,9 @@ Only flibustier's `cards.json`, `sets.json`, and `rarities.json` files are used.
 
 7. **Group duplicate art.** flibustier image filenames identify exact duplicates. The earliest non-promo printing becomes the saved image.
 
-8. **Check card data.** IDs, counts, source matches, rarity, rules, image URLs, and duplicate-art links are checked. Missing card data stops the update; source count differences produce warnings.
+8. **Check card data.** IDs, Limitless card counts, source matches, rarity, rules, image URLs, and duplicate-art links are checked. Missing or mismatched card data stops the update.
 
-9. **Match pack images.** Bulbagarden's file list is matched to every pack. Exact images are preferred; the Series B generic-color rule is the only pack fallback.
+9. **Match pack images.** Bulbagarden's file list is matched to every pack. Exact images are preferred; otherwise the verified PROMO-A/PROMO-B design map selects a generic icon.
 
 10. **Stop for dry run.** `assets-dry` reports counts and warnings here without changing saved files.
 

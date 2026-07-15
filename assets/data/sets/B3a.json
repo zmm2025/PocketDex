@@ -1,0 +1,6719 @@
+{
+  "set": "B3a",
+  "cards": [
+    {
+      "set": "B3a",
+      "number": 1,
+      "cardNumber": 1,
+      "name": "Surskit",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 60,
+      "health": 60,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Ram",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 10
+        }
+      ],
+      "moves": [
+        {
+          "name": "Ram",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 10
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fire",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Yoriyuki Ikegami",
+      "description": "It secretes a thick, sweet-scented syrup from the tip of its head. It lives on weed-choked ponds.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-001",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 1,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 2,
+      "cardNumber": 2,
+      "name": "Masquerain",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 90,
+      "health": 90,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Air Slash",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 70,
+          "text": "Discard a random Energy from this Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Air Slash",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 70,
+          "text": "Discard a random Energy from this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fire",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "kantaro",
+      "description": "The antennae have distinctive patterns that look like eyes. When it rains, they grow heavy, making flight impossible.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-002",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 2,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 3,
+      "cardNumber": 3,
+      "name": "Brute Bonnet",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Spirited Smack",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 90,
+          "text": "Flip a coin. If tails, this attack does nothing."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Spirited Smack",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 90,
+          "text": "Flip a coin. If tails, this attack does nothing."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fire",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "Anesaki Dynamic",
+      "description": "It bears a slight resemblance to a Pokémon described in a dubious magazine as a cross between a dinosaur and a mushroom.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-003",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 3,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 4,
+      "cardNumber": 4,
+      "name": "Slither Wing",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 120,
+      "health": 120,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Wildly Writhe",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 120,
+          "text": "This Pokémon also does 60 damage to itself."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Wildly Writhe",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 120,
+          "text": "This Pokémon also does 60 damage to itself."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fire",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "Anesaki Dynamic",
+      "description": "This Pokémon somewhat resembles an ancient form of Volcarona that was introduced in a dubious magazine.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-004",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 4,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 5,
+      "cardNumber": 5,
+      "name": "Iron Moth",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 90,
+      "health": 90,
+      "energyType": "Fire",
+      "pokemonType": "Fire",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Thermal Gust",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "10+",
+          "text": "Flip 3 coins. If 1 of them is heads, this attack does 20 more damage. If 2 of them are heads, this attack does 50 more damage. If all of them are heads, this attack does 120 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Thermal Gust",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "10+",
+          "text": "Flip 3 coins. If 1 of them is heads, this attack does 20 more damage. If 2 of them are heads, this attack does 50 more damage. If all of them are heads, this attack does 120 more damage."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Water",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Kouki Saitou",
+      "description": "No records exist of this species being caught. Data is lacking, but the Pokémon’s traits match up with an object described in an old book.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-005",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 5,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 6,
+      "cardNumber": 6,
+      "name": "Psyduck",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 70,
+      "health": 70,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Ram",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 10
+        }
+      ],
+      "moves": [
+        {
+          "name": "Ram",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 10
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Kouki Saitou",
+      "description": "If its chronic headache peaks, it may exhibit odd powers. It seems unable to recall such an episode.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-006",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 6,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 7,
+      "cardNumber": 7,
+      "name": "Golduck",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 90,
+      "health": 90,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Psychic",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "20+",
+          "text": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Psychic",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "20+",
+          "text": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Taira Akitsu",
+      "description": "It swims gracefully along on the quiet, slow- moving rivers and lakes of which it is so fond.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-007",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 7,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 8,
+      "cardNumber": 8,
+      "name": "Vaporeon",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 120,
+      "health": 120,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Impound",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            }
+          ],
+          "damage": 60,
+          "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Impound",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            }
+          ],
+          "damage": 60,
+          "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "kirisAki",
+      "description": "Its cell composition is similar to water molecules. As a result, it can’t be seen when it melts away into water.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-008",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 8,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 9,
+      "cardNumber": 9,
+      "name": "Buizel",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 70,
+      "health": 70,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Surf",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            }
+          ],
+          "damage": 40
+        }
+      ],
+      "moves": [
+        {
+          "name": "Surf",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            }
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Sekio",
+      "description": "It inflates its flotation sac, keeping its face above water in order to watch for prey movement.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-009",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 9,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 10,
+      "cardNumber": 10,
+      "name": "Floatzel",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Waterfall",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 3
+            }
+          ],
+          "damage": 90
+        }
+      ],
+      "moves": [
+        {
+          "name": "Waterfall",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 3
+            }
+          ],
+          "damage": 90
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "kodama",
+      "description": "It is a common sight around fishing ports. It is known to rescue people and help fishers carry what they caught.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-010",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 10,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 11,
+      "cardNumber": 11,
+      "name": "Snom",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 50,
+      "health": 50,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Gnaw",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "moves": [
+        {
+          "name": "Gnaw",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Metal",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Mina Nakai",
+      "description": "Within its internal organs, Snom amplifies the frigid air it gets from eating snow and then uses this amplified air to create icicle-like spikes.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-011",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 11,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 12,
+      "cardNumber": 12,
+      "name": "Frosmoth",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Aurora Beam",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 60
+        }
+      ],
+      "moves": [
+        {
+          "name": "Aurora Beam",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 60
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Metal",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Kagemaru Himeno",
+      "description": "It causes blizzards as it flies around with its huge, chill-emanating wings. Clean meltwater is its favorite thing to drink.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-012",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 12,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 13,
+      "cardNumber": 13,
+      "name": "Iron Bundle ex",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 130,
+      "health": 130,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Cold Start",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "60+",
+          "text": "If this is the first time this Pokémon has used an attack after coming into play, this attack does 20 more damage, and your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Cold Start",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "60+",
+          "text": "If this is the first time this Pokémon has used an attack after coming into play, this attack does 20 more damage, and your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Ultimateinudog",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond4",
+      "rarityLabel": "Double Rare",
+      "costToCraft": 500,
+      "artGroupId": "B3a-013",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 13,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 14,
+      "cardNumber": 14,
+      "name": "Pawmi",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 50,
+      "health": 50,
+      "energyType": "Lightning",
+      "pokemonType": "Lightning",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Bite",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "moves": [
+        {
+          "name": "Bite",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Tika Matsuno",
+      "description": "The pads of its paws are electricity-discharging organs. Pawmi fires electricity from its forepaws while standing unsteadily on its hind legs.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-014",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 14,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 15,
+      "cardNumber": 15,
+      "name": "Pawmo",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 80,
+      "health": 80,
+      "energyType": "Lightning",
+      "pokemonType": "Lightning",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Spark",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 1
+            }
+          ],
+          "damage": 20,
+          "text": "This attack also does 10 damage to 1 of your opponent's Benched Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Spark",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 1
+            }
+          ],
+          "damage": 20,
+          "text": "This attack also does 10 damage to 1 of your opponent's Benched Pokémon."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Saya Tsuruta",
+      "description": "Pawmo uses a unique fighting technique in which it uses its forepaws to strike foes and zap them with electricity from its paw pads simultaneously.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-015",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 15,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 16,
+      "cardNumber": 16,
+      "name": "Pawmot",
+      "type": "pokemon",
+      "stage": "Stage 2",
+      "hp": 130,
+      "health": 130,
+      "energyType": "Lightning",
+      "pokemonType": "Lightning",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Volt Wave",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 1
+            }
+          ],
+          "damage": 60,
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Volt Wave",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 1
+            }
+          ],
+          "damage": 60,
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "GIDORA",
+      "description": "Pawmot’s fluffy fur acts as a battery. It can store the same amount of electricity as an electric car.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-016",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 16,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 17,
+      "cardNumber": 17,
+      "name": "Iron Hands",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 120,
+      "health": 120,
+      "energyType": "Lightning",
+      "pokemonType": "Lightning",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Successive Slapping",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "70x",
+          "text": "Flip 2 coins. This attack does 70 damage for each heads."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Successive Slapping",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "70x",
+          "text": "Flip 2 coins. This attack does 70 damage for each heads."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 3
+        }
+      ],
+      "illustrator": "Nisota Niso",
+      "description": "This Pokémon shares many similarities with Iron Hands, an object mentioned in a certain expedition journal.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-017",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 17,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 18,
+      "cardNumber": 18,
+      "name": "Iron Thorns",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 110,
+      "health": 110,
+      "energyType": "Lightning",
+      "pokemonType": "Lightning",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Binary Thunder",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 2
+            }
+          ],
+          "damage": "40+",
+          "text": "If your opponent's Active Pokémon is a Pokémon ex, this attack does 40 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Binary Thunder",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 2
+            }
+          ],
+          "damage": "40+",
+          "text": "If your opponent's Active Pokémon is a Pokémon ex, this attack does 40 more damage."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 3
+        }
+      ],
+      "illustrator": "matazo",
+      "description": "Some of its notable features match those of an object named within a certain expedition journal as Iron Thorns.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-018",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 18,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 19,
+      "cardNumber": 19,
+      "name": "Miraidon ex",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 140,
+      "health": 140,
+      "energyType": "Lightning",
+      "pokemonType": "Lightning",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Hadron Ray",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "20+",
+          "text": "This attack does 20 more damage for each [L] Energy attached to this Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Hadron Ray",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "20+",
+          "text": "This attack does 20 more damage for each [L] Energy attached to this Pokémon."
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Legendary Drive",
+          "text": "Once during your turn, when you put this Pokémon from your hand onto your Bench, you may switch it with your Active Pokémon. If you do, move all of your Energy in play to this Pokémon."
+        }
+      ],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "5ban Graphics",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond4",
+      "rarityLabel": "Double Rare",
+      "costToCraft": 500,
+      "artGroupId": "B3a-019",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 19,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 20,
+      "cardNumber": 20,
+      "name": "Espeon",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 90,
+      "health": 90,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Hypnoblast",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            }
+          ],
+          "damage": 40,
+          "text": "Your opponent's Active Pokémon is now Asleep."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Hypnoblast",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            }
+          ],
+          "damage": 40,
+          "text": "Your opponent's Active Pokémon is now Asleep."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Darkness",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Mizue",
+      "description": "It uses the fine hair that covers its body to sense air currents and predict its enemy’s actions.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-020",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 20,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 21,
+      "cardNumber": 21,
+      "name": "Flittle",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 40,
+      "health": 40,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Psy Bolt",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            }
+          ],
+          "damage": 10,
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Psy Bolt",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            }
+          ],
+          "damage": 10,
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Darkness",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Tika Matsuno",
+      "description": "It spends its time running around wastelands. If anyone steals its beloved berries, it will chase them down and exact its revenge.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-021",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 21,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 22,
+      "cardNumber": 22,
+      "name": "Espathra",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Lumina Crash",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": 50,
+          "text": "During your next turn, the Defending Pokémon takes +50 damage from attacks."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Lumina Crash",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": 50,
+          "text": "During your next turn, the Defending Pokémon takes +50 damage from attacks."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Darkness",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Hitoshi Ariga",
+      "description": "It emits psychic power from the gaps between its multicolored frills and sprints at speeds greater than 120 mph.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-022",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 22,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 23,
+      "cardNumber": 23,
+      "name": "Greavard",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 70,
+      "health": 70,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Sharp Fang",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "moves": [
+        {
+          "name": "Sharp Fang",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Darkness",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "Shin Nagasawa",
+      "description": "This friendly Pokémon doesn’t like being alone. Pay it even the slightest bit of attention, and it will follow you forever.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-023",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 23,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 24,
+      "cardNumber": 24,
+      "name": "Houndstone",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 130,
+      "health": 130,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Spooky Shot",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 70
+        }
+      ],
+      "moves": [
+        {
+          "name": "Spooky Shot",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 70
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Darkness",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 3
+        }
+      ],
+      "illustrator": "Saya Tsuruta",
+      "description": "A lovingly mourned Pokémon was reborn as Houndstone. It doesn’t like anyone touching the protuberance atop its head.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-024",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 24,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 25,
+      "cardNumber": 25,
+      "name": "Scream Tail",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 70,
+      "health": 70,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Shooing Shout",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "text": "Flip 2 coins. If both of them are heads, discard your opponent's Active Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Shooing Shout",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "text": "Flip 2 coins. If both of them are heads, discard your opponent's Active Pokémon."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Darkness",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Ryota Murayama",
+      "description": "It resembles a mysterious Pokémon described in a paranormal magazine as a Jigglypuff from one billion years ago.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-025",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 25,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 26,
+      "cardNumber": 26,
+      "name": "Flutter Mane ex",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 130,
+      "health": 130,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Spellbinding Start",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": 70,
+          "text": "If this is the first time this Pokémon has used an attack after coming into play, during your opponent's next turn, they can't use any Trainer cards from their hand."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Spellbinding Start",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": 70,
+          "text": "If this is the first time this Pokémon has used an attack after coming into play, during your opponent's next turn, they can't use any Trainer cards from their hand."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Metal",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "PLANETA Igarashi",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond4",
+      "rarityLabel": "Double Rare",
+      "costToCraft": 500,
+      "artGroupId": "B3a-026",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 26,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 27,
+      "cardNumber": 27,
+      "name": "Iron Valiant",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Slicing Blade",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "moves": [
+        {
+          "name": "Slicing Blade",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Future System",
+          "text": "Attacks used by your Future Pokémon cost 1 less [C] Energy."
+        }
+      ],
+      "weakness": {
+        "type": "Metal",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "AKIRA EGAWA",
+      "description": "It’s possible that this is the object listed as Iron Valiant in a certain expedition journal.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B3a-027",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 27,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 28,
+      "cardNumber": 28,
+      "name": "Iron Leaves",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 90,
+      "health": 90,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Avenging Edge",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "50+",
+          "text": "If any of your Pokémon were Knocked Out by damage from an attack during your opponent's last turn, this attack does 50 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Avenging Edge",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "50+",
+          "text": "If any of your Pokémon were Knocked Out by damage from an attack during your opponent's last turn, this attack does 50 more damage."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Darkness",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Kazumasa Yasukuni",
+      "description": "According to the few eyewitness accounts that exist, it used its shining blades to julienne large trees and boulders.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B3a-028",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 28,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 29,
+      "cardNumber": 29,
+      "name": "Iron Boulder",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 120,
+      "health": 120,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Modular Axe",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "80+",
+          "text": "If this Pokémon has a Pokémon Tool attached, this attack does 40 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Modular Axe",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "80+",
+          "text": "If this Pokémon has a Pokémon Tool attached, this attack does 40 more damage."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Darkness",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 3
+        }
+      ],
+      "illustrator": "Tonji Matsuno",
+      "description": "It was named after a mysterious object recorded in an old book. Its body seems to be metallic.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B3a-029",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 29,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 30,
+      "cardNumber": 30,
+      "name": "Iron Crown",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Enumerating Blade",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "10+",
+          "text": "This attack does 20 more damage for each of your opponent's Benched Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Enumerating Blade",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "10+",
+          "text": "This attack does 20 more damage for each of your opponent's Benched Pokémon."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Darkness",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "Natsumi Miyanose",
+      "description": "There was supposedly an incident in which it launched shining blades to cut everything around it to pieces. Little else is known about it.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B3a-030",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 30,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 31,
+      "cardNumber": 31,
+      "name": "Nacli",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 70,
+      "health": 70,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Headbutt",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "moves": [
+        {
+          "name": "Headbutt",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "Ounishi",
+      "description": "The ground scrapes its body as it travels, causing it to leave salt behind. Salt is constantly being created and replenished inside Nacli’s body.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-031",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 31,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 32,
+      "cardNumber": 32,
+      "name": "Naclstack",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 110,
+      "health": 110,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Rock Throw",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 2
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "moves": [
+        {
+          "name": "Rock Throw",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 2
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 3
+        }
+      ],
+      "illustrator": "KEIICHIRO ITO",
+      "description": "It compresses rock salt inside its body and shoots out hardened salt pellets with enough force to perforate an iron sheet.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-032",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 32,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 33,
+      "cardNumber": 33,
+      "name": "Garganacl",
+      "type": "pokemon",
+      "stage": "Stage 2",
+      "hp": 150,
+      "health": 150,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Land Crush",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 3
+            }
+          ],
+          "damage": 90
+        }
+      ],
+      "moves": [
+        {
+          "name": "Land Crush",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 3
+            }
+          ],
+          "damage": 90
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Blessed Salt",
+          "text": "During Pokémon Checkup, heal 10 damage from each of your Pokémon."
+        }
+      ],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 3
+        }
+      ],
+      "illustrator": "Souichirou Gunjima",
+      "description": "Many Pokémon gather around Garganacl, hoping to lick at its mineral-rich salt.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B3a-033",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 33,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 34,
+      "cardNumber": 34,
+      "name": "Great Tusk",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 120,
+      "health": 120,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Shaking Stomp",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 2
+            }
+          ],
+          "damage": 80,
+          "text": "This attack also does 20 damage to each of your Benched Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Shaking Stomp",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 2
+            }
+          ],
+          "damage": 80,
+          "text": "This attack also does 20 damage to each of your Benched Pokémon."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Psychic",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 3
+        }
+      ],
+      "illustrator": "Tomoki Sone",
+      "description": "This creature resembles a mysterious Pokémon that, according to a paranormal magazine, has lived since ancient times.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-034",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 34,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 35,
+      "cardNumber": 35,
+      "name": "Sandy Shocks",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Pull In and Pound",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. If you do, this attack does 50 damage to the new Active Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Pull In and Pound",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. If you do, this attack does 50 damage to the new Active Pokémon."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "Shigenori Negishi",
+      "description": "It slightly resembles a Magneton that lived for 10,000 years and was featured in an article in a paranormal magazine.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-035",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 35,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 36,
+      "cardNumber": 36,
+      "name": "Koraidon ex",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 150,
+      "health": 150,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "World Wrecker",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 3
+            }
+          ],
+          "damage": 110,
+          "text": "Discard the top card of your deck."
+        }
+      ],
+      "moves": [
+        {
+          "name": "World Wrecker",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 3
+            }
+          ],
+          "damage": 110,
+          "text": "Discard the top card of your deck."
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Legendary Drive",
+          "text": "Once during your turn, when you put this Pokémon from your hand onto your Bench, you may switch it with your Active Pokémon. If you do, move all of your Energy in play to this Pokémon."
+        }
+      ],
+      "weakness": {
+        "type": "Psychic",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "aky CG Works",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond4",
+      "rarityLabel": "Double Rare",
+      "costToCraft": 500,
+      "artGroupId": "B3a-036",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 36,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 37,
+      "cardNumber": 37,
+      "name": "Umbreon",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Confuse Ray",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 50,
+          "text": "Your opponent's Active Pokémon is now Confused."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Confuse Ray",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 50,
+          "text": "Your opponent's Active Pokémon is now Confused."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "rika",
+      "description": "When darkness falls, the rings on the body begin to glow, striking fear in the hearts of anyone nearby.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-037",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 37,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 38,
+      "cardNumber": 38,
+      "name": "Sneasel",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 60,
+      "health": 60,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Quick Attack",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": "10+",
+          "text": "Flip a coin. If heads, this attack does 20 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Quick Attack",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": "10+",
+          "text": "Flip a coin. If heads, this attack does 20 more damage."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Kagemaru Himeno",
+      "description": "This is a smart and sneaky Pokémon. A pair may work together to steal eggs by having one lure the parents away.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-038",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 38,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 39,
+      "cardNumber": 39,
+      "name": "Weavile",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 90,
+      "health": 90,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Raid",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": "40+",
+          "text": "If this Pokémon evolved from Sneasel during this turn, this attack does 20 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Raid",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": "40+",
+          "text": "If this Pokémon evolved from Sneasel during this turn, this attack does 20 more damage."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Misa Tsutsui",
+      "description": "They travel in groups of four or five, leaving signs for one another on trees and rocks. They bring down their prey with coordinated attacks.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-039",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 39,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 40,
+      "cardNumber": 40,
+      "name": "Sableye",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 60,
+      "health": 60,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Jeweled Gift",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Take a random Energy from among [G], [R], [W], [L], [P], [F], [D], and [M] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Jeweled Gift",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Take a random Energy from among [G], [R], [W], [L], [P], [F], [D], and [M] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "KEIICHIRO ITO",
+      "description": "Materials from gems it has eaten float to the surface of its body and can form an infinite number of patterns among individuals.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-040",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 40,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 41,
+      "cardNumber": 41,
+      "name": "Pawniard",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 50,
+      "health": 50,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Slash",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "moves": [
+        {
+          "name": "Slash",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Sumiyoshi Kizuki",
+      "description": "A pack of these Pokémon forms to serve a Bisharp boss. Each Pawniard trains diligently, dreaming of one day taking the lead.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-041",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 41,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 42,
+      "cardNumber": 42,
+      "name": "Bisharp",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 80,
+      "health": 80,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Dark Cutter",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "moves": [
+        {
+          "name": "Dark Cutter",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Kouki Saitou",
+      "description": "It’s accompanied by a large retinue of Pawniard. Bisharp keeps a keen eye on its minions, ensuring none of them even think of double-crossing it.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-042",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 42,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 43,
+      "cardNumber": 43,
+      "name": "Kingambit",
+      "type": "pokemon",
+      "stage": "Stage 2",
+      "hp": 140,
+      "health": 140,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Overlord’s Blade",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 2
+            }
+          ],
+          "damage": "60+",
+          "text": "This attack does 40 more damage for each time your Pokémon have been Knocked Out during this game."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Overlord’s Blade",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 2
+            }
+          ],
+          "damage": "60+",
+          "text": "This attack does 40 more damage for each time your Pokémon have been Knocked Out during this game."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 3
+        }
+      ],
+      "illustrator": "Anesaki Dynamic",
+      "description": "Only a Bisharp that stands above all others in its vast army can evolve into Kingambit.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B3a-043",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 43,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 44,
+      "cardNumber": 44,
+      "name": "Glimmet",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 60,
+      "health": 60,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Hang Down",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "moves": [
+        {
+          "name": "Hang Down",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "sowsow",
+      "description": "Glimmet’s toxic mineral crystals look just like flower petals. This Pokémon scatters poisonous powder like pollen to protect itself.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-044",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 44,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 45,
+      "cardNumber": 45,
+      "name": "Glimmora",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 90,
+      "health": 90,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Venomous Hit",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": 30,
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Venomous Hit",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": 30,
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Shattering Crystal",
+          "text": "When this Pokémon is Knocked Out, flip a coin. If heads, your opponent can't get any points for it."
+        }
+      ],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "Shin Nagasawa",
+      "description": "Glimmora’s petals are made of crystallized poison energy. It has recently become evident that these petals resemble Tera Jewels.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B3a-045",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 45,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 46,
+      "cardNumber": 46,
+      "name": "Iron Jugulis",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Blasting Wind",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 70
+        }
+      ],
+      "moves": [
+        {
+          "name": "Blasting Wind",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 70
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Automated Combat",
+          "text": "If this Pokémon is in the Active Spot and is damaged by an attack from your opponent's Pokémon, do 20 damage to the Attacking Pokémon."
+        }
+      ],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "Souichirou Gunjima",
+      "description": "It’s possible that Iron Jugulis, an object described in an old book, may actually be this Pokémon.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-046",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 46,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 47,
+      "cardNumber": 47,
+      "name": "Roaring Moon",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Wind of Darkness",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 70
+        }
+      ],
+      "moves": [
+        {
+          "name": "Wind of Darkness",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 70
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Ancient Roar",
+          "text": "Once during your turn, when you put this Pokémon from your hand onto your Bench, you may switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)"
+        }
+      ],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Takeshi Nakamura",
+      "description": "According to an article in a dubious magazine, this Pokémon has some connection to a phenomenon that occurs in a certain region.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B3a-047",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 47,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 48,
+      "cardNumber": 48,
+      "name": "Corviknight",
+      "type": "pokemon",
+      "stage": "Stage 2",
+      "hp": 140,
+      "health": 140,
+      "energyType": "Metal",
+      "pokemonType": "Metal",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Metal Claw",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            }
+          ],
+          "damage": 90
+        }
+      ],
+      "moves": [
+        {
+          "name": "Metal Claw",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            }
+          ],
+          "damage": 90
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fire",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "Scav",
+      "description": "Although its wings have partly turned to steel and become heavy as a result, this Pokémon flies through the skies with ease.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-048",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 48,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 49,
+      "cardNumber": 49,
+      "name": "Cufant",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Metal",
+      "pokemonType": "Metal",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Strength",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 60
+        }
+      ],
+      "moves": [
+        {
+          "name": "Strength",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 60
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fire",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 3
+        }
+      ],
+      "illustrator": "Akira Komayama",
+      "description": "Cufant can lift loads weighing five tons. In the mornings, it heads into caves with its herd, in search of the ore on which these Pokémon feed.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-049",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 49,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 50,
+      "cardNumber": 50,
+      "name": "Copperajah",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 170,
+      "health": 170,
+      "energyType": "Metal",
+      "pokemonType": "Metal",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Iron Swing",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "100x",
+          "text": "Flip 2 coins. This attack does 100 damage for each heads."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Iron Swing",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "100x",
+          "text": "Flip 2 coins. This attack does 100 damage for each heads."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fire",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 4
+        }
+      ],
+      "illustrator": "Hitoshi Ariga",
+      "description": "Copperajah are prideful, cantankerous Pokémon. Specimens with vibrant green skin command the respect of others of their kind.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-050",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 50,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 51,
+      "cardNumber": 51,
+      "name": "Iron Treads",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Metal",
+      "pokemonType": "Metal",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Roll and Release",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "50+",
+          "text": "Flip a coin until you get tails. This attack does 30 more damage for each heads."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Roll and Release",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "50+",
+          "text": "Flip a coin until you get tails. This attack does 30 more damage for each heads."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fire",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "nagimiso",
+      "description": "Sightings of this Pokémon have occurred in recent years. It resembles a mysterious object described in an old expedition journal.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-051",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 51,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 52,
+      "cardNumber": 52,
+      "name": "Altaria",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Dragon",
+      "pokemonType": "Dragon",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Fly",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 50,
+          "text": "Flip a coin. If tails, this attack does nothing. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Fly",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 50,
+          "text": "Flip a coin. If tails, this attack does nothing. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "kurumitsu",
+      "description": "On sunny days, it flies freely through the sky and blends into the clouds. It sings in a beautiful soprano.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-052",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 52,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 53,
+      "cardNumber": 53,
+      "name": "Walking Wake",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 110,
+      "health": 110,
+      "energyType": "Dragon",
+      "pokemonType": "Dragon",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Sweeping Billow",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 1
+            },
+            {
+              "type": "Water",
+              "count": 1
+            }
+          ],
+          "damage": 60,
+          "text": "Discard an Energy from this Pokémon, and this attack also does 20 damage to each of your opponent's Benched Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Sweeping Billow",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 1
+            },
+            {
+              "type": "Water",
+              "count": 1
+            }
+          ],
+          "damage": 60,
+          "text": "Discard an Energy from this Pokémon, and this attack also does 20 damage to each of your opponent's Benched Pokémon."
+        }
+      ],
+      "abilities": [],
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "kawayoo",
+      "description": "It resembles an illustration published in a paranormal magazine, said to be a depiction of a super-ancient Suicune.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B3a-053",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 53,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 54,
+      "cardNumber": 54,
+      "name": "Gouging Fire",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 110,
+      "health": 110,
+      "energyType": "Dragon",
+      "pokemonType": "Dragon",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Scorching Interruption",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 1
+            },
+            {
+              "type": "Lightning",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 100,
+          "text": "Discard 2 Energy from this Pokémon. During your opponent's next turn, this Pokémon takes −30 damage from attacks."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Scorching Interruption",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 1
+            },
+            {
+              "type": "Lightning",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 100,
+          "text": "Discard 2 Energy from this Pokémon. During your opponent's next turn, this Pokémon takes −30 damage from attacks."
+        }
+      ],
+      "abilities": [],
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "Uninori",
+      "description": "It resembles an eerie Pokémon once shown in a paranormal magazine. That Pokémon was said to be an Entei regenerated from a fossil.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B3a-054",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 54,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 55,
+      "cardNumber": 55,
+      "name": "Raging Bolt",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 130,
+      "health": 130,
+      "energyType": "Dragon",
+      "pokemonType": "Dragon",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Baneful Boom",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Lightning",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Discard all Energy from this Pokémon. Knock Out your opponent's Active Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Baneful Boom",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Lightning",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Discard all Energy from this Pokémon. Knock Out your opponent's Active Pokémon."
+        }
+      ],
+      "abilities": [],
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 3
+        }
+      ],
+      "illustrator": "matazo",
+      "description": "It bears resemblance to a Pokémon that became a hot topic for a short while after a paranormal magazine touted it as Raikou’s ancestor.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B3a-055",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 55,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 56,
+      "cardNumber": 56,
+      "name": "Eevee",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 50,
+      "health": 50,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Tail Whip",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Flip a coin. If heads, the Defending Pokémon can't attack during your opponent's next turn."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Tail Whip",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Flip a coin. If heads, the Defending Pokémon can't attack during your opponent's next turn."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "saino misaki",
+      "description": "Its genetic code is irregular. It may mutate if it is exposed to radiation from element stones.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-056",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 56,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 57,
+      "cardNumber": 57,
+      "name": "Girafarig",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 70,
+      "health": 70,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Headbang",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "moves": [
+        {
+          "name": "Headbang",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Mina Nakai",
+      "description": "Girafarig’s tail has a small head. It instinctively bites at any foe that approaches the Pokémon from behind.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-057",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 57,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 58,
+      "cardNumber": 58,
+      "name": "Farigiraf",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 120,
+      "health": 120,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Double Hit",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "60x",
+          "text": "Flip 2 coins. This attack does 60 damage for each heads."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Double Hit",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "60x",
+          "text": "Flip 2 coins. This attack does 60 damage for each heads."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Ounishi",
+      "description": "The hardened head from the tail protects the head of the main body as Farigiraf whips its long neck around to headbutt enemies.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-058",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 58,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 59,
+      "cardNumber": 59,
+      "name": "Dunsparce",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 60,
+      "health": 60,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Rollout",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "moves": [
+        {
+          "name": "Rollout",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "ryoma uratsuka",
+      "description": "If spotted, it escapes by burrowing with its tail. It can float just slightly using its wings.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-059",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 59,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 60,
+      "cardNumber": 60,
+      "name": "Dudunsparce",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Sudden Drilling",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 60,
+          "text": "If this Pokémon evolved from Dunsparce during this turn, discard 2 random Energy from your opponent's Active Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Sudden Drilling",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 60,
+          "text": "If this Pokémon evolved from Dunsparce during this turn, discard 2 random Energy from your opponent's Active Pokémon."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 3
+        }
+      ],
+      "illustrator": "Ounishi",
+      "description": "It drives enemies out of its nest by sucking in enough air to fill its long, narrow lungs, then releasing the air in an intense blast.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond3",
+      "rarityLabel": "Rare",
+      "costToCraft": 150,
+      "artGroupId": "B3a-060",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 60,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 61,
+      "cardNumber": 61,
+      "name": "Swablu",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 50,
+      "health": 50,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Fury Attack",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "10x",
+          "text": "Flip 3 coins. This attack does 10 damage for each heads."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Fury Attack",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "10x",
+          "text": "Flip 3 coins. This attack does 10 damage for each heads."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Lee HyunJung",
+      "description": "It can’t relax if it or its surroundings are not clean. It wipes off dirt with its wings.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-061",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 61,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 62,
+      "cardNumber": 62,
+      "name": "Rufflet",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 70,
+      "health": 70,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Peck",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "moves": [
+        {
+          "name": "Peck",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Tomokazu Komiya",
+      "description": "With its sharp claws, this Pokémon pierces its prey, and then it pecks at them. Although it also consumes berries, it’s a carnivore at heart.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-062",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 62,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 63,
+      "cardNumber": 63,
+      "name": "Braviary",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 120,
+      "health": 120,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Brave Bird",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": 100,
+          "text": "This Pokémon also does 20 damage to itself."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Brave Bird",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": 100,
+          "text": "This Pokémon also does 20 damage to itself."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "match",
+      "description": "For the sake of its friends, this brave warrior of the sky will not stop battling, even if injured.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-063",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 63,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 64,
+      "cardNumber": 64,
+      "name": "Hawlucha",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 80,
+      "health": 80,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Acrobatics",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "10+",
+          "text": "Flip 2 coins. This attack does 20 more damage for each heads."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Acrobatics",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "10+",
+          "text": "Flip 2 coins. This attack does 20 more damage for each heads."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Miki Tanaka",
+      "description": "Hawlucha live quietly without flocking together. They fight constantly with their natural enemies: noisy groups of Primeape.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-064",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 64,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 65,
+      "cardNumber": 65,
+      "name": "Rookidee",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 60,
+      "health": 60,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Claw",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 40,
+          "text": "Flip a coin. If tails, this attack does nothing."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Claw",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 40,
+          "text": "Flip a coin. If tails, this attack does nothing."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Hitoshi Ariga",
+      "description": "The females are fussier than the males. If another creature dirties a female Rookidee’s wings, it’ll peck the offender relentlessly in a burning rage.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-065",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 65,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 66,
+      "cardNumber": 66,
+      "name": "Corvisquire",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 70,
+      "health": 70,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Flap",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 40
+        }
+      ],
+      "moves": [
+        {
+          "name": "Flap",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "kirisAki",
+      "description": "This intelligent Pokémon will quickly learn how to use any tool it can hold in its beak or its talons.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-066",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 66,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 67,
+      "cardNumber": 67,
+      "name": "Flamigo",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 90,
+      "health": 90,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Nosedive",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": 80,
+          "text": "This Pokémon also does 20 damage to itself."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Nosedive",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": 80,
+          "text": "This Pokémon also does 20 damage to itself."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Ounishi",
+      "description": "Thanks to a behavior of theirs known as “synchronizing,” an entire flock of these Pokémon can attack simultaneously in perfect harmony.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond1",
+      "rarityLabel": "Common",
+      "costToCraft": 35,
+      "artGroupId": "B3a-067",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 67,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 68,
+      "cardNumber": 68,
+      "name": "Terapagos ex",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 150,
+      "health": 150,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Prism Impact",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "80+",
+          "text": "This attack does 20 more damage for each type of Energy attached to this Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Prism Impact",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "80+",
+          "text": "This attack does 20 more damage for each type of Energy attached to this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "5ban Graphics",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond4",
+      "rarityLabel": "Double Rare",
+      "costToCraft": 500,
+      "artGroupId": "B3a-068",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 68,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 69,
+      "cardNumber": 69,
+      "name": "Ancient Booster Energy Capsule",
+      "type": "pokemontool",
+      "attacks": [],
+      "moves": [],
+      "abilities": [],
+      "illustrator": "5ban Graphics",
+      "description": "The Ancient Pokémon this card is attached to gets +40 HP.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-069",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 69,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 70,
+      "cardNumber": 70,
+      "name": "Future Booster Energy Capsule",
+      "type": "pokemontool",
+      "attacks": [],
+      "moves": [],
+      "abilities": [],
+      "illustrator": "5ban Graphics",
+      "description": "Attacks used by the Future Pokémon this card is attached to do +20 damage to your opponent's Active Pokémon.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-070",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 70,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 71,
+      "cardNumber": 71,
+      "name": "Juliana",
+      "type": "supporter",
+      "attacks": [],
+      "moves": [],
+      "abilities": [],
+      "illustrator": "Cona Nitanda",
+      "description": "Put a random Stage 2 Pokémon from your deck into your hand.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-071",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 71,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 72,
+      "cardNumber": 72,
+      "name": "Professor Sada",
+      "type": "supporter",
+      "attacks": [],
+      "moves": [],
+      "abilities": [],
+      "illustrator": "hncl",
+      "description": "Attach 3 different types of Energy from your discard pile to your Ancient Pokémon in any way you like.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-072",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 72,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 73,
+      "cardNumber": 73,
+      "name": "Professor Turo",
+      "type": "supporter",
+      "attacks": [],
+      "moves": [],
+      "abilities": [],
+      "illustrator": "akagi",
+      "description": "Shuffle 1 of your Future Pokémon in play into your deck.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-073",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 73,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 74,
+      "cardNumber": 74,
+      "name": "Area Zero",
+      "type": "item",
+      "attacks": [],
+      "moves": [],
+      "abilities": [],
+      "illustrator": "MARINA Chikazawa",
+      "description": "Once during each player's turn, that player may shuffle a Basic Pokémon from their hand into their deck. If they do, they draw a card.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "diamond2",
+      "rarityLabel": "Uncommon",
+      "costToCraft": 70,
+      "artGroupId": "B3a-074",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 74,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 75,
+      "cardNumber": 75,
+      "name": "Snom",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 50,
+      "health": 50,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Gnaw",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "moves": [
+        {
+          "name": "Gnaw",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 1
+            }
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Metal",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Shinya Komatsu",
+      "description": "Within its internal organs, Snom amplifies the frigid air it gets from eating snow and then uses this amplified air to create icicle-like spikes.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star1",
+      "rarityLabel": "Art Rare",
+      "costToCraft": 400,
+      "artGroupId": "B3a-075",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 75,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 76,
+      "cardNumber": 76,
+      "name": "Flittle",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 40,
+      "health": 40,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Psy Bolt",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            }
+          ],
+          "damage": 10,
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Psy Bolt",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 1
+            }
+          ],
+          "damage": 10,
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Darkness",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Kanami Ogata",
+      "description": "It spends its time running around wastelands. If anyone steals its beloved berries, it will chase them down and exact its revenge.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star1",
+      "rarityLabel": "Art Rare",
+      "costToCraft": 400,
+      "artGroupId": "B3a-076",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 76,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 77,
+      "cardNumber": 77,
+      "name": "Iron Boulder",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 120,
+      "health": 120,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Modular Axe",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "80+",
+          "text": "If this Pokémon has a Pokémon Tool attached, this attack does 40 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Modular Axe",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "80+",
+          "text": "If this Pokémon has a Pokémon Tool attached, this attack does 40 more damage."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Darkness",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 3
+        }
+      ],
+      "illustrator": "toriyufu",
+      "description": "It was named after a mysterious object recorded in an old book. Its body seems to be metallic.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star1",
+      "rarityLabel": "Art Rare",
+      "costToCraft": 400,
+      "artGroupId": "B3a-077",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 77,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 78,
+      "cardNumber": 78,
+      "name": "Glimmora",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 90,
+      "health": 90,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Venomous Hit",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": 30,
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Venomous Hit",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 1
+            }
+          ],
+          "damage": 30,
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Shattering Crystal",
+          "text": "When this Pokémon is Knocked Out, flip a coin. If heads, your opponent can't get any points for it."
+        }
+      ],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "takashi shiraishi",
+      "description": "Glimmora’s petals are made of crystallized poison energy. It has recently become evident that these petals resemble Tera Jewels.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star1",
+      "rarityLabel": "Art Rare",
+      "costToCraft": 400,
+      "artGroupId": "B3a-078",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 78,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 79,
+      "cardNumber": 79,
+      "name": "Raging Bolt",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 130,
+      "health": 130,
+      "energyType": "Dragon",
+      "pokemonType": "Dragon",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Baneful Boom",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Lightning",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Discard all Energy from this Pokémon. Knock Out your opponent's Active Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Baneful Boom",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Lightning",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Discard all Energy from this Pokémon. Knock Out your opponent's Active Pokémon."
+        }
+      ],
+      "abilities": [],
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 3
+        }
+      ],
+      "illustrator": "Kazumasa Yasukuni",
+      "description": "It bears resemblance to a Pokémon that became a hot topic for a short while after a paranormal magazine touted it as Raikou’s ancestor.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star1",
+      "rarityLabel": "Art Rare",
+      "costToCraft": 400,
+      "artGroupId": "B3a-079",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 79,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 80,
+      "cardNumber": 80,
+      "name": "Hawlucha",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 80,
+      "health": 80,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Acrobatics",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "10+",
+          "text": "Flip 2 coins. This attack does 20 more damage for each heads."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Acrobatics",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "10+",
+          "text": "Flip 2 coins. This attack does 20 more damage for each heads."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Shigenori Negishi",
+      "description": "Hawlucha live quietly without flocking together. They fight constantly with their natural enemies: noisy groups of Primeape.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star1",
+      "rarityLabel": "Art Rare",
+      "costToCraft": 400,
+      "artGroupId": "B3a-080",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 80,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 81,
+      "cardNumber": 81,
+      "name": "Iron Bundle ex",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 130,
+      "health": 130,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Cold Start",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "60+",
+          "text": "If this is the first time this Pokémon has used an attack after coming into play, this attack does 20 more damage, and your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Cold Start",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "60+",
+          "text": "If this is the first time this Pokémon has used an attack after coming into play, this attack does 20 more damage, and your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Ultimateinudog",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Super Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B3a-081",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 81,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 82,
+      "cardNumber": 82,
+      "name": "Miraidon ex",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 140,
+      "health": 140,
+      "energyType": "Lightning",
+      "pokemonType": "Lightning",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Hadron Ray",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "20+",
+          "text": "This attack does 20 more damage for each [L] Energy attached to this Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Hadron Ray",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "20+",
+          "text": "This attack does 20 more damage for each [L] Energy attached to this Pokémon."
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Legendary Drive",
+          "text": "Once during your turn, when you put this Pokémon from your hand onto your Bench, you may switch it with your Active Pokémon. If you do, move all of your Energy in play to this Pokémon."
+        }
+      ],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "5ban Graphics",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Super Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B3a-082",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 82,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 83,
+      "cardNumber": 83,
+      "name": "Flutter Mane ex",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 130,
+      "health": 130,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Spellbinding Start",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": 70,
+          "text": "If this is the first time this Pokémon has used an attack after coming into play, during your opponent's next turn, they can't use any Trainer cards from their hand."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Spellbinding Start",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": 70,
+          "text": "If this is the first time this Pokémon has used an attack after coming into play, during your opponent's next turn, they can't use any Trainer cards from their hand."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Metal",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "PLANETA Igarashi",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Super Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B3a-083",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 83,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 84,
+      "cardNumber": 84,
+      "name": "Koraidon ex",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 150,
+      "health": 150,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "World Wrecker",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 3
+            }
+          ],
+          "damage": 110,
+          "text": "Discard the top card of your deck."
+        }
+      ],
+      "moves": [
+        {
+          "name": "World Wrecker",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 3
+            }
+          ],
+          "damage": 110,
+          "text": "Discard the top card of your deck."
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Legendary Drive",
+          "text": "Once during your turn, when you put this Pokémon from your hand onto your Bench, you may switch it with your Active Pokémon. If you do, move all of your Energy in play to this Pokémon."
+        }
+      ],
+      "weakness": {
+        "type": "Psychic",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "aky CG Works",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Super Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B3a-084",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 84,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 85,
+      "cardNumber": 85,
+      "name": "Terapagos ex",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 150,
+      "health": 150,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Prism Impact",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "80+",
+          "text": "This attack does 20 more damage for each type of Energy attached to this Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Prism Impact",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "80+",
+          "text": "This attack does 20 more damage for each type of Energy attached to this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "5ban Graphics",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Super Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B3a-085",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 85,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 86,
+      "cardNumber": 86,
+      "name": "Juliana",
+      "type": "supporter",
+      "attacks": [],
+      "moves": [],
+      "abilities": [],
+      "illustrator": "Cona Nitanda",
+      "description": "Put a random Stage 2 Pokémon from your deck into your hand.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Super Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B3a-086",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 86,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 87,
+      "cardNumber": 87,
+      "name": "Professor Sada",
+      "type": "supporter",
+      "attacks": [],
+      "moves": [],
+      "abilities": [],
+      "illustrator": "hncl",
+      "description": "Attach 3 different types of Energy from your discard pile to your Ancient Pokémon in any way you like.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Super Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B3a-087",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 87,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 88,
+      "cardNumber": 88,
+      "name": "Professor Turo",
+      "type": "supporter",
+      "attacks": [],
+      "moves": [],
+      "abilities": [],
+      "illustrator": "akagi",
+      "description": "Shuffle 1 of your Future Pokémon in play into your deck.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Super Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B3a-088",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 88,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 89,
+      "cardNumber": 89,
+      "name": "Iron Bundle ex",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 130,
+      "health": 130,
+      "energyType": "Water",
+      "pokemonType": "Water",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Cold Start",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "60+",
+          "text": "If this is the first time this Pokémon has used an attack after coming into play, this attack does 20 more damage, and your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Cold Start",
+          "cost": [
+            {
+              "type": "Water",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "60+",
+          "text": "If this is the first time this Pokémon has used an attack after coming into play, this attack does 20 more damage, and your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Akira Komayama",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Special Art Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B3a-089",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 89,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 90,
+      "cardNumber": 90,
+      "name": "Miraidon ex",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 140,
+      "health": 140,
+      "energyType": "Lightning",
+      "pokemonType": "Lightning",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Hadron Ray",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "20+",
+          "text": "This attack does 20 more damage for each [L] Energy attached to this Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Hadron Ray",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "20+",
+          "text": "This attack does 20 more damage for each [L] Energy attached to this Pokémon."
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Legendary Drive",
+          "text": "Once during your turn, when you put this Pokémon from your hand onto your Bench, you may switch it with your Active Pokémon. If you do, move all of your Energy in play to this Pokémon."
+        }
+      ],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "Nurikabe",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Special Art Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B3a-090",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 90,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 91,
+      "cardNumber": 91,
+      "name": "Flutter Mane ex",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 130,
+      "health": 130,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Spellbinding Start",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": 70,
+          "text": "If this is the first time this Pokémon has used an attack after coming into play, during your opponent's next turn, they can't use any Trainer cards from their hand."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Spellbinding Start",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": 70,
+          "text": "If this is the first time this Pokémon has used an attack after coming into play, during your opponent's next turn, they can't use any Trainer cards from their hand."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Metal",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "matazo",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Special Art Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B3a-091",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 91,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 92,
+      "cardNumber": 92,
+      "name": "Koraidon ex",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 150,
+      "health": 150,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "World Wrecker",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 3
+            }
+          ],
+          "damage": 110,
+          "text": "Discard the top card of your deck."
+        }
+      ],
+      "moves": [
+        {
+          "name": "World Wrecker",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 3
+            }
+          ],
+          "damage": 110,
+          "text": "Discard the top card of your deck."
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Legendary Drive",
+          "text": "Once during your turn, when you put this Pokémon from your hand onto your Bench, you may switch it with your Active Pokémon. If you do, move all of your Energy in play to this Pokémon."
+        }
+      ],
+      "weakness": {
+        "type": "Psychic",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "Nurikabe",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star2",
+      "rarityLabel": "Special Art Rare",
+      "costToCraft": 1250,
+      "artGroupId": "B3a-092",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 92,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 93,
+      "cardNumber": 93,
+      "name": "Terapagos ex",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 150,
+      "health": 150,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Prism Impact",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "80+",
+          "text": "This attack does 20 more damage for each type of Energy attached to this Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Prism Impact",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 3
+            }
+          ],
+          "damage": "80+",
+          "text": "This attack does 20 more damage for each type of Energy attached to this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "KASSEN",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "star3",
+      "rarityLabel": "Immersive Rare",
+      "costToCraft": 1500,
+      "artGroupId": "B3a-093",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 93,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 94,
+      "cardNumber": 94,
+      "name": "Rellor",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 50,
+      "health": 50,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Ball Roll",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "20x",
+          "text": "Flip a coin until you get tails. This attack does 20 damage for each heads."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Ball Roll",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": "20x",
+          "text": "Flip a coin until you get tails. This attack does 20 damage for each heads."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fire",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Souichirou Gunjima",
+      "description": "It rolls its mud ball around while the energy it needs for evolution matures. Eventually the time comes for it to evolve.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B3a-094",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 94,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 95,
+      "cardNumber": 95,
+      "name": "Charcadet",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 60,
+      "health": 60,
+      "energyType": "Fire",
+      "pokemonType": "Fire",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Punch",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 10
+        }
+      ],
+      "moves": [
+        {
+          "name": "Punch",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 10
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Water",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "MAHOU",
+      "description": "Its firepower increases when it fights, reaching over 1,800 degrees Fahrenheit. It likes berries that are rich in fat.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B3a-095",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 95,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 96,
+      "cardNumber": 96,
+      "name": "Tadbulb",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 50,
+      "health": 50,
+      "energyType": "Lightning",
+      "pokemonType": "Lightning",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Charge",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Take a [L] Energy from your Energy Zone and attach it to this Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Charge",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Take a [L] Energy from your Energy Zone and attach it to this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Taiga Kasai",
+      "description": "It floats using the electricity stored in its body. When thunderclouds are around, Tadbulb will float higher off the ground.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B3a-096",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 96,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 97,
+      "cardNumber": 97,
+      "name": "Rabsca",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 70,
+      "health": 70,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Psybeam",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": 80,
+          "text": "Your opponent's Active Pokémon is now Confused."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Psybeam",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": 80,
+          "text": "Your opponent's Active Pokémon is now Confused."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Darkness",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Souichirou Gunjima",
+      "description": "An infant sleeps inside the ball. Rabsca rolls the ball soothingly with its legs to ensure the infant sleeps comfortably.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B3a-097",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 97,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 98,
+      "cardNumber": 98,
+      "name": "Diglett",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 60,
+      "health": 60,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Slight Intrusion",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 1
+            }
+          ],
+          "damage": 30,
+          "text": "This Pokémon also does 10 damage to itself."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Slight Intrusion",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 1
+            }
+          ],
+          "damage": 30,
+          "text": "This Pokémon also does 10 damage to itself."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "Taiga Kasai",
+      "description": "Its skin is very thin. If it is exposed to light, its blood heats up, causing it to grow weak.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B3a-098",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 98,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 99,
+      "cardNumber": 99,
+      "name": "Dugtrio",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 80,
+      "health": 80,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Mud Bomb",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 60
+        }
+      ],
+      "moves": [
+        {
+          "name": "Mud Bomb",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 60
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [],
+      "illustrator": "Taiga Kasai",
+      "description": "In battle, it digs through the ground and strikes the unsuspecting foe from an unexpected direction.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B3a-099",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 99,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 100,
+      "cardNumber": 100,
+      "name": "Klawf",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Fighting",
+      "pokemonType": "Fighting",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Adrenaline Hammer",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 2
+            }
+          ],
+          "damage": 70,
+          "text": "This Pokémon is now Confused."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Adrenaline Hammer",
+          "cost": [
+            {
+              "type": "Fighting",
+              "count": 2
+            }
+          ],
+          "damage": 70,
+          "text": "This Pokémon is now Confused."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 3
+        }
+      ],
+      "illustrator": "MAHOU",
+      "description": "This Pokémon lives on sheer cliffs. It sidesteps opponents’ attacks, then lunges for their weak spots with its claws.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B3a-100",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 100,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 101,
+      "cardNumber": 101,
+      "name": "Orthworm",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Metal",
+      "pokemonType": "Metal",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Iron Supply",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 1
+            }
+          ],
+          "damage": 10,
+          "text": "Take a [M] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Iron Supply",
+          "cost": [
+            {
+              "type": "Metal",
+              "count": 1
+            }
+          ],
+          "damage": 10,
+          "text": "Take a [M] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fire",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 3
+        }
+      ],
+      "illustrator": "Souichirou Gunjima",
+      "description": "This Pokémon lives in arid deserts. It maintains its metal body by consuming iron from the soil.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B3a-101",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 101,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 102,
+      "cardNumber": 102,
+      "name": "Swablu",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 50,
+      "health": 50,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Sing",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Your opponent's Active Pokémon is now Asleep."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Sing",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "text": "Your opponent's Active Pokémon is now Asleep."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "whomor Inc.",
+      "description": "It can’t relax if it or its surroundings are not clean. It wipes off dirt with its wings.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B3a-102",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 102,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 103,
+      "cardNumber": 103,
+      "name": "Altaria",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Colorless",
+      "pokemonType": "Colorless",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Do the Wave",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "20+",
+          "text": "This attack does 20 more damage for each of your Benched Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Do the Wave",
+          "cost": [
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": "20+",
+          "text": "This attack does 20 more damage for each of your Benched Pokémon."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Lightning",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "whomor Inc.",
+      "description": "On sunny days, it flies freely through the sky and blends into the clouds. It sings in a beautiful soprano.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "shiny1",
+      "rarityLabel": "Shiny Rare",
+      "costToCraft": 1000,
+      "artGroupId": "B3a-103",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 103,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 104,
+      "cardNumber": 104,
+      "name": "Meowscarada ex",
+      "type": "pokemon",
+      "stage": "Stage 2",
+      "hp": 160,
+      "health": 160,
+      "energyType": "Grass",
+      "pokemonType": "Grass",
+      "pokemonStage": "Stage 2",
+      "attacks": [
+        {
+          "name": "Flower Trick",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "text": "Choose a spot from among your opponent's Active Spot and Bench. At the end of your opponent's next turn, do 70 damage to the Pokémon in the spot you chose."
+        },
+        {
+          "name": "Solar Beam",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            }
+          ],
+          "damage": 80
+        }
+      ],
+      "moves": [
+        {
+          "name": "Flower Trick",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 1
+            }
+          ],
+          "text": "Choose a spot from among your opponent's Active Spot and Bench. At the end of your opponent's next turn, do 70 damage to the Pokémon in the spot you chose."
+        },
+        {
+          "name": "Solar Beam",
+          "cost": [
+            {
+              "type": "Grass",
+              "count": 2
+            }
+          ],
+          "damage": 80
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fire",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "5ban Graphics",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "shiny2",
+      "rarityLabel": "Double Shiny Rare",
+      "costToCraft": 1350,
+      "artGroupId": "B3a-104",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 104,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 105,
+      "cardNumber": 105,
+      "name": "Armarouge ex",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 140,
+      "health": 140,
+      "energyType": "Fire",
+      "pokemonType": "Fire",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Armor Cannon",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "Discard a [R] Energy from this Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Armor Cannon",
+          "cost": [
+            {
+              "type": "Fire",
+              "count": 1
+            },
+            {
+              "type": "Colorless",
+              "count": 2
+            }
+          ],
+          "damage": 120,
+          "text": "Discard a [R] Energy from this Pokémon."
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Armor",
+          "text": "This Pokémon takes −30 damage from attacks."
+        }
+      ],
+      "weakness": {
+        "type": "Water",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "takuyoa",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "shiny2",
+      "rarityLabel": "Double Shiny Rare",
+      "costToCraft": 1350,
+      "artGroupId": "B3a-105",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 105,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 106,
+      "cardNumber": 106,
+      "name": "Bellibolt ex",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 160,
+      "health": 160,
+      "energyType": "Lightning",
+      "pokemonType": "Lightning",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "High-Voltage Cannon",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 2
+            }
+          ],
+          "damage": "70+",
+          "text": "If you have 4 or more [L] Energy in play, this attack does 70 more damage."
+        }
+      ],
+      "moves": [
+        {
+          "name": "High-Voltage Cannon",
+          "cost": [
+            {
+              "type": "Lightning",
+              "count": 2
+            }
+          ],
+          "damage": "70+",
+          "text": "If you have 4 or more [L] Energy in play, this attack does 70 more damage."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Fighting",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 3
+        }
+      ],
+      "illustrator": "PLANETA Yamashita",
+      "exStatus": "ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "shiny2",
+      "rarityLabel": "Double Shiny Rare",
+      "costToCraft": 1350,
+      "artGroupId": "B3a-106",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 106,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 107,
+      "cardNumber": 107,
+      "name": "Mega Altaria ex",
+      "type": "pokemon",
+      "stage": "Stage 1",
+      "hp": 190,
+      "health": 190,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Stage 1",
+      "attacks": [
+        {
+          "name": "Mega Harmony",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": "40+",
+          "text": "This attack does 30 more damage for each of your Benched Pokémon."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Mega Harmony",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": "40+",
+          "text": "This attack does 30 more damage for each of your Benched Pokémon."
+        }
+      ],
+      "abilities": [],
+      "weakness": {
+        "type": "Metal",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "PLANETA Igarashi",
+      "exStatus": "mega-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "shiny2",
+      "rarityLabel": "Double Shiny Rare",
+      "costToCraft": 1350,
+      "artGroupId": "B3a-107",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 107,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 108,
+      "cardNumber": 108,
+      "name": "Iron Valiant",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Psychic",
+      "pokemonType": "Psychic",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Slicing Blade",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "moves": [
+        {
+          "name": "Slicing Blade",
+          "cost": [
+            {
+              "type": "Psychic",
+              "count": 2
+            }
+          ],
+          "damage": 50
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Future System",
+          "text": "Attacks used by your Future Pokémon cost 1 less [C] Energy."
+        }
+      ],
+      "weakness": {
+        "type": "Metal",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 2
+        }
+      ],
+      "illustrator": "PLANETA Igarashi",
+      "description": "It’s possible that this is the object listed as Iron Valiant in a certain expedition journal.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "crown",
+      "rarityLabel": "Crown Rare",
+      "costToCraft": 2500,
+      "artGroupId": "B3a-108",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 108,
+      "isCanonicalArt": true
+    },
+    {
+      "set": "B3a",
+      "number": 109,
+      "cardNumber": 109,
+      "name": "Roaring Moon",
+      "type": "pokemon",
+      "stage": "Basic",
+      "hp": 100,
+      "health": 100,
+      "energyType": "Darkness",
+      "pokemonType": "Darkness",
+      "pokemonStage": "Basic",
+      "attacks": [
+        {
+          "name": "Wind of Darkness",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 70
+        }
+      ],
+      "moves": [
+        {
+          "name": "Wind of Darkness",
+          "cost": [
+            {
+              "type": "Darkness",
+              "count": 2
+            },
+            {
+              "type": "Colorless",
+              "count": 1
+            }
+          ],
+          "damage": 70
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Ancient Roar",
+          "text": "Once during your turn, when you put this Pokémon from your hand onto your Bench, you may switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)"
+        }
+      ],
+      "weakness": {
+        "type": "Grass",
+        "value": 20
+      },
+      "retreatCost": [
+        {
+          "type": "Colorless",
+          "count": 1
+        }
+      ],
+      "illustrator": "PLANETA Mamiya",
+      "description": "According to an article in a dubious magazine, this Pokémon has some connection to a phenomenon that occurs in a certain region.",
+      "exStatus": "non-ex",
+      "boosterPacks": [
+        "paradox-drive"
+      ],
+      "raritySymbol": "crown",
+      "rarityLabel": "Crown Rare",
+      "costToCraft": 2500,
+      "artGroupId": "B3a-109",
+      "artSourceSet": "B3a",
+      "artSourceNumber": 109,
+      "isCanonicalArt": true
+    }
+  ]
+}
