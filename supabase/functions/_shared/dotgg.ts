@@ -1,4 +1,9 @@
-import { syncGame, verifyGameAccess } from "./gameSync.ts";
+import {
+  gameStatus,
+  signInDotGG,
+  syncGame,
+  verifyGameAccess,
+} from "./gameSync.ts";
 
 // Never forward an arbitrary URL or cookies. An export ticket alone can only read CSV.
 export const exportEndpoint = "https://api.dotgg.gg/cgfw/exportcollection";
@@ -32,7 +37,9 @@ const encode = new TextEncoder();
 type ExportRequest = {
   token?: string;
   ticket?: string;
-  action?: "connectGame" | "syncGame";
+  action?: "connectGame" | "gameStatus" | "syncGame" | "refresh";
+  email?: string;
+  password?: string;
   apiAuth?: string;
   gameTicket?: string;
 };
@@ -68,9 +75,7 @@ export async function readExport(
         ),
       );
     } catch {
-      throw Error(
-        "This connection has expired. Reconnect with your export link.",
-      );
+      throw Error("This connection has expired. Reconnect DotGG.");
     }
   }
   async function seal(value: string, scope: string) {
@@ -82,29 +87,44 @@ export async function readExport(
     );
     return btoa(String.fromCharCode(...iv, ...new Uint8Array(sealed)));
   }
+  // Existing export links stay account-bound. New connections use the
+  // authenticated CSV endpoint without creating a permanent export link.
   const token = body.ticket ? await open(body.ticket, owner) : body.token;
-  if (typeof token !== "string" || !tokenPattern.test(token))
+  if (
+    token !== undefined &&
+    (typeof token !== "string" || !tokenPattern.test(token))
+  )
     throw Error("Invalid export link.");
-  const ticket = body.ticket || (await seal(token, owner));
-  let unmapped = 0;
+  const ticket = body.ticket || (token ? await seal(token, owner) : undefined);
+  let csvAuth: string | undefined;
+  let game: Awaited<ReturnType<typeof syncGame>> | undefined;
   if (body.action) {
-    if (!body.ticket) throw Error("Connect your export link first.");
+    if (body.token !== undefined) throw Error("Invalid sync action.");
     const scope = JSON.stringify(["game", owner, ticket]);
-    if (body.action === "connectGame" && typeof body.apiAuth === "string") {
-      await verifyGameAccess(body.apiAuth, token, request);
-      return { gameTicket: await seal(body.apiAuth, scope) };
+    if (body.action === "connectGame") {
+      const auth =
+        token && typeof body.apiAuth === "string"
+          ? body.apiAuth
+          : await signInDotGG(body.email, body.password, request);
+      if (token) await verifyGameAccess(auth, token, request);
+      return { gameTicket: await seal(auth, scope) };
     }
-    if (body.action !== "syncGame" || !body.gameTicket)
-      throw Error("Connect the DotGG API before syncing the game.");
+    if (!body.gameTicket) throw Error("Connect DotGG before syncing the game.");
     const auth = await open(body.gameTicket, scope);
-    ({ unmapped } = await syncGame(auth, token, request));
+    if (body.action === "gameStatus") return gameStatus(auth, token, request);
+    if (body.action === "syncGame") game = await syncGame(auth, token, request);
+    else if (body.action !== "refresh") throw Error("Invalid sync action.");
+    if (!token) csvAuth = auth;
   }
+  if (!token && !csvAuth) throw Error("Invalid export link.");
+  const exportStarted = Date.now();
   const url = new URL(exportEndpoint);
   url.searchParams.set("game", "pokepocket");
-  url.searchParams.set("token", token);
+  if (token) url.searchParams.set("token", token);
   let result: Response;
   try {
     result = await request(url, {
+      headers: csvAuth ? { Dotgguserauth: csvAuth } : undefined,
       redirect: "error",
       credentials: "omit",
       cache: "no-store",
@@ -114,9 +134,7 @@ export async function readExport(
     throw Error("DotGG didn’t respond. Try again shortly.");
   }
   if (result.status === 403 || result.status === 401)
-    throw Error(
-      "DotGG rejected this link. Check or regenerate it in DotGG settings.",
-    );
+    throw Error("DotGG rejected this connection. Reconnect DotGG.");
   if (result.status === 429)
     throw Error("DotGG is rate limiting requests. Try again in a few minutes.");
   if (result.status !== 200)
@@ -126,10 +144,25 @@ export async function readExport(
     !csv.trim() ||
     csv.length > 2000000 ||
     /^[<{\[]/.test(csv.trim()) ||
-    csv.includes(token)
+    (token && csv.includes(token)) ||
+    (csvAuth && csv.includes(csvAuth.slice(csvAuth.indexOf(":") + 1)))
   )
     throw Error(
-      "DotGG didn’t return a collection. Check your export link and sync your game on DotGG first.",
+      "DotGG didn’t return a collection. Check your game connection on DotGG.",
     );
-  return { csv, ticket, unmapped };
+  // The CSV download can take several seconds. Return only the time still left.
+  const cooldown = game?.cooldown;
+  return {
+    csv,
+    ticket,
+    unmapped: game?.unmapped ?? 0,
+    gameSync: game?.gameSync ?? false,
+    cooldown:
+      cooldown == null
+        ? null
+        : Math.max(
+            0,
+            cooldown - Math.floor((Date.now() - exportStarted) / 1000),
+          ),
+  };
 }
