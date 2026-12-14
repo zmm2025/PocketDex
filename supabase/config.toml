@@ -2,3 +2,6 @@
 # Collection function verifies Clerk JWT itself; disable Supabase JWT check.
 [functions.collection]
 verify_jwt = false
+
+[functions.dotgg]
+verify_jwt = false
