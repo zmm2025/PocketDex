@@ -51,9 +51,13 @@ jobs:
           test -n "$PAGES_URL"
           npm run refresh
 
-      - name: Test catalog and recommendations
+      - name: Test assets, catalog and recommendations
         if: steps.refresh.outputs.deploy == 'true'
-        run: npm test
+        run: |
+          test -f scripts/assets/pipeline.test.mjs
+          test -f scripts/recommender.test.mjs
+          test -f scripts/refresh.test.mjs
+          npm test
 
       - name: Build
         if: steps.refresh.outputs.deploy == 'true'

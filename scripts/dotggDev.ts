@@ -1,7 +1,7 @@
 import type { Connect } from "vite";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { randomBytes } from "node:crypto";
-import { readExport } from "../supabase/functions/_shared/dotgg";
+import { readExport } from "../supabase/functions/_shared/dotgg.ts";
 
 export function dotggDev(server: { middlewares: Connect.Server }) {
   mkdirSync(".cache", { recursive: true });

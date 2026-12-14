@@ -1,5 +1,5 @@
 import { defineConfig } from "vite";
-import { dotggDev } from "./scripts/dotggDev";
+import { dotggDev } from "./scripts/dotggDev.ts";
 import react from "@vitejs/plugin-react";
 import { copyFileSync, cpSync } from "node:fs";
 export default defineConfig({
