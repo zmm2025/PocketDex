@@ -222,7 +222,7 @@ export default function App({ owner, token, user, account }: Props) {
       </header>
       <main className="wrap">
         <div className="toolbar">
-          <div className="status">
+          <div className="status" role="status">
             {!snap ? (
               <>
                 <span>Preview</span> Sample collection

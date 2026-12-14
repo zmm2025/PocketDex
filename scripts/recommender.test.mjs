@@ -204,13 +204,101 @@ test("export connection is read-only, encrypted, account-bound and fails safely"
   );
 });
 
+test("one DotGG sign-in supports game sync and cooldown refresh without an export link", async () => {
+  const email = "player+cards@example.com";
+  const password = " example & + ü % ";
+  const secret = "example-token-123";
+  const calls = [];
+  const mock = async (url, init) => {
+    calls.push(new URL(url).pathname);
+    assert.equal(init.redirect, "error");
+    assert.equal(init.credentials, "omit");
+    assert.equal(init.cache, "no-store");
+    if (url === "https://api.dotgg.gg/email-auth-mobile.php") {
+      assert.equal(init.method, "POST");
+      assert.deepEqual(Object.fromEntries(init.body), { email, password });
+      return Response.json({ DotGGUser: 123, DotGGUserToken: secret });
+    }
+    assert.equal(init.headers.Dotgguserauth, "123:" + secret);
+    assert.equal(init.body, undefined);
+    switch (String(url)) {
+      case "https://api.dotgg.gg/cgfw/pocketstatus?game=pokepocket":
+        return Response.json({
+          status: { connected: true, syncing: false, cooldown: 0 },
+        });
+      case "https://api.dotgg.gg/cgfw/pocketsync?game=pokepocket":
+        return Response.json({
+          error: false,
+          synced: 1,
+          status: { cooldown: 1798 },
+        });
+      case exportEndpoint + "?game=pokepocket":
+        return new Response("CardId,Normal,Foil\nA1-001,1,0");
+      default:
+        throw Error("Unexpected endpoint");
+    }
+  };
+  const call = (body, owner = "player") =>
+    readExport(body, owner, "key".repeat(16), mock);
+  const result = await call({ action: "connectGame", email, password });
+  assert.deepEqual(Object.keys(result), ["gameTicket"]);
+  for (const value of [email, password, secret])
+    assert(!JSON.stringify(result).includes(value));
+  assert.deepEqual(calls.splice(0), ["/email-auth-mobile.php"]);
+  const { gameTicket } = result;
+  const full = await call({ action: "syncGame", gameTicket });
+  assert.equal(full.gameSync, true);
+  assert.match(full.csv, /A1-001/);
+  assert.deepEqual(calls.splice(0), [
+    "/cgfw/pocketstatus",
+    "/cgfw/pocketsync",
+    "/cgfw/exportcollection",
+  ]);
+  const refresh = { action: "refresh", gameTicket };
+  assert.equal((await call(refresh)).gameSync, false);
+  assert.deepEqual(calls.splice(0), ["/cgfw/exportcollection"]);
+  await assert.rejects(call(refresh, "other"), /expired/);
+  await assert.rejects(call({ ticket: gameTicket }), /expired/);
+  await assert.rejects(call({ action: "refresh" }), /Connect/);
+  assert.equal(calls.length, 0);
+});
+
+test("failed DotGG sign-ins never echo credentials or authentication responses", async () => {
+  const login = {
+    action: "connectGame",
+    email: "example@example.com",
+    password: "private-password",
+  };
+  for (const mock of [
+    async () => {
+      throw Error(login.password);
+    },
+    async () => Response.json({ error: login.password }),
+    async () => Response.json({ DotGGUserToken: login.password }),
+    async () => new Response(login.email, { status: 429 }),
+    async () => new Response("bad response"),
+  ]) {
+    await assert.rejects(
+      readExport(login, "player", "key".repeat(16), mock),
+      (error) =>
+        !error.message.includes(login.password) &&
+        !error.message.includes(login.email),
+    );
+  }
+});
+
 test("Pocket game sync requires a separately authorized, matching account and an explicit request", async () => {
   const owner = "player";
   const key = "key".repeat(16);
   const apiAuth = "123:example-api-token";
   let currentToken = token;
   let status = { connected: true, syncing: false, cooldown: 0, fail_count: 0 };
-  let fail = false;
+  let syncResult = {
+    error: false,
+    synced: 1,
+    unmapped: 2,
+    status: { cooldown: 1797 },
+  };
   const calls = [];
   const mock = async (url, init) => {
     const endpoint = new URL(url).pathname.split("/").pop();
@@ -228,12 +316,7 @@ test("Pocket game sync requires a separately authorized, matching account and an
     if (endpoint === "exporttoken")
       return Response.json({ token: currentToken });
     if (endpoint === "pocketstatus") return Response.json({ status });
-    if (endpoint === "pocketsync")
-      return Response.json(
-        fail
-          ? { error: true, error_text: "Maintenance" }
-          : { error: false, synced: 1, unmapped: 2 },
-      );
+    if (endpoint === "pocketsync") return Response.json(syncResult);
     throw Error("Unexpected endpoint");
   };
   const call = (input) => readExport(input, owner, key, mock);
@@ -252,8 +335,35 @@ test("Pocket game sync requires a separately authorized, matching account and an
   assert.deepEqual(calls.splice(0), ["exportcollection"]);
   const sync = () =>
     call({ ticket, action: "syncGame", gameTicket: linked.gameTicket });
+  const check = () =>
+    call({ ticket, action: "gameStatus", gameTicket: linked.gameTicket });
+  await assert.rejects(call({ ticket, action: "gameStatus" }), /Connect/);
+  assert.deepEqual(await check(), { cooldown: 0 });
+  assert.deepEqual(calls.splice(0), ["exporttoken", "pocketstatus"]);
   const result = await sync();
   assert.equal(result.unmapped, 2);
+  assert.equal(result.cooldown, 1797);
+  assert.equal(result.gameSync, true);
+  assert.deepEqual(calls.splice(0), [
+    "exporttoken",
+    "pocketstatus",
+    "pocketsync",
+    "exportcollection",
+  ]);
+  status.cooldown = 62;
+  assert.deepEqual(await check(), { cooldown: 62 });
+  assert.deepEqual(calls.splice(0), ["exporttoken", "pocketstatus"]);
+  const fallback = await sync();
+  assert.equal(fallback.gameSync, false);
+  assert.equal(fallback.cooldown, 62);
+  assert.match(fallback.csv, /Bulbasaur/);
+  assert.deepEqual(calls.splice(0), [
+    "exporttoken",
+    "pocketstatus",
+    "exportcollection",
+  ]);
+  status.cooldown = 0;
+  assert.equal((await sync()).gameSync, true);
   assert.deepEqual(calls.splice(0), [
     "exporttoken",
     "pocketstatus",
@@ -261,8 +371,11 @@ test("Pocket game sync requires a separately authorized, matching account and an
     "exportcollection",
   ]);
   for (const change of [
-    { cooldown: 1 },
     { cooldown: undefined },
+    { cooldown: -1 },
+    { cooldown: "60" },
+    { cooldown: 60, fail_count: 1 },
+    { cooldown: 60, connected: false },
     { connected: false },
     { syncing: true },
     { fail_count: 1 },
@@ -282,7 +395,21 @@ test("Pocket game sync requires a separately authorized, matching account and an
   );
   assert(!calls.includes("pocketsync"));
   currentToken = token;
-  fail = true;
+  syncResult = {
+    error: true,
+    error_text: "Your collection was synced recently",
+    status: { ...status, status: "linked", cooldown: 1799 },
+  };
+  const raced = await sync();
+  assert.equal(raced.gameSync, false);
+  assert.equal(raced.cooldown, 1799);
+  assert.match(raced.csv, /Bulbasaur/);
+  calls.length = 0;
+  syncResult = {
+    error: true,
+    error_text: "Maintenance",
+    status: { ...status, status: "error", cooldown: 300 },
+  };
   await assert.rejects(sync(), /Maintenance/);
   assert.equal(calls.filter((c) => c === "pocketsync").length, 1);
   assert(!calls.includes("exportcollection"));
