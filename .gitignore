@@ -25,3 +25,5 @@ supabase/.temp/
 *.sln
 *.sw?
 .cursor/
+
+public/packs/

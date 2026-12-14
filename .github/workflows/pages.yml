@@ -1,6 +1,10 @@
 name: Deploy GitHub Pages
 
 on:
+  schedule:
+    - cron: "15 5 * * *"
+      timezone: "America/New_York"
+  workflow_dispatch:
   push:
     branches:
       - main
@@ -16,6 +20,8 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.ref == 'refs/heads/main'
+    timeout-minutes: 30
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -33,12 +39,28 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Run tests
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Refresh catalog and validate against the deployed version
+        id: refresh
+        env:
+          PAGES_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          test -n "$PAGES_URL"
+          npm run refresh
+
+      - name: Test assets, catalog and recommendations
+        if: steps.refresh.outputs.deploy == 'true'
         run: |
           test -f scripts/assets/pipeline.test.mjs
+          test -f scripts/recommender.test.mjs
+          test -f scripts/refresh.test.mjs
           npm test
 
       - name: Build
+        if: steps.refresh.outputs.deploy == 'true'
         env:
           VITE_CLERK_PUBLISHABLE_KEY: ${{ secrets.VITE_CLERK_PUBLISHABLE_KEY }}
           VITE_GOOGLE_CLIENT_ID: ${{ secrets.VITE_GOOGLE_CLIENT_ID }}
@@ -46,20 +68,21 @@ jobs:
           VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
         run: npm run build
 
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-
       - name: Verify build output
+        if: steps.refresh.outputs.deploy == 'true'
         run: |
           test -f dist/index.html || (echo "Missing dist/index.html" && exit 1)
           test -n "$(find dist/assets -maxdepth 1 -name 'index-*.js' -print -quit)" || (echo "Missing dist/assets/index-*.js" && exit 1)
+          test -s dist/catalog-state.json
           echo "Build output OK"
 
       - name: Upload Pages artifact
+        if: steps.refresh.outputs.deploy == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
 
       - name: Deploy to GitHub Pages
+        if: steps.refresh.outputs.deploy == 'true'
         id: deployment
         uses: actions/deploy-pages@v4
