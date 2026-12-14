@@ -4,7 +4,7 @@ Internal notes for building, deploying, and configuring [PocketDex](https://pock
 
 ## Prerequisites
 
-- Node.js (v18 or later recommended)
+- Node.js 24 (matches the GitHub Pages workflow)
 - npm
 
 ## Getting Started
