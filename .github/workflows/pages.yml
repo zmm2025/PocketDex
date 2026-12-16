@@ -47,6 +47,7 @@ jobs:
       - name: Refresh catalog and validate against the deployed version
         id: refresh
         env:
+          GITHUB_TOKEN: ${{ github.token }}
           PAGES_URL: ${{ steps.pages.outputs.base_url }}
         run: |
           test -n "$PAGES_URL"
