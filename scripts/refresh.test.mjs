@@ -1,11 +1,56 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { buildCatalog } from "./catalog.mjs";
-import { inventory, checkPrevious, wrapper, stageArt } from "./refresh.mjs";
+import {
+  get as fetchBytes,
+  inventory,
+  checkPrevious,
+  wrapper,
+  stageArt,
+} from "./refresh.mjs";
 import { offerings } from "./odds.mjs";
 import { hasOdds } from "../src/odds.ts";
 import snapshot from "../src/catalog.json" with { type: "json" };
 import rates from "../src/offerings.json" with { type: "json" };
+
+const apiUrl = "https://api.github.com/repos/owner/repo/commits/main";
+
+test("refresh sends the token only to the GitHub API and works without it", async (t) => {
+  t.mock.property(process, "env", { ...process.env, GITHUB_TOKEN: "test-token" });
+  const auth = [];
+  t.mock.method(globalThis, "fetch", async (_, { headers }) => {
+    auth.push(new Headers(headers).get("authorization"));
+    return new Response("ok");
+  });
+
+  await fetchBytes(apiUrl);
+  await fetchBytes("https://raw.githubusercontent.com/owner/repo/main/data");
+  await fetchBytes("https://api.github.com.example.org/");
+  await fetchBytes("http://api.github.com/");
+  delete process.env.GITHUB_TOKEN;
+  await fetchBytes(apiUrl);
+  assert.deepEqual(auth, ["Bearer test-token", null, null, null, null]);
+});
+
+test("GitHub failures show rate limits without leaking credentials or retrying immediately", async (t) => {
+  t.mock.property(process, "env", { ...process.env, GITHUB_TOKEN: "test-token" });
+  const fetch = t.mock.method(globalThis, "fetch", async () =>
+    new Response("private body", {
+      status: 403,
+      headers: {
+        "x-ratelimit-limit": "1000",
+        "x-ratelimit-remaining": "0",
+        "x-ratelimit-reset": "1800000000",
+        "retry-after": "60",
+        "set-cookie": "private cookie",
+      },
+    }),
+  );
+  await assert.rejects(fetchBytes(apiUrl), {
+    message: apiUrl + " returned 403 (x-ratelimit-limit: 1000, x-ratelimit-remaining: 0, x-ratelimit-reset: 1800000000, retry-after: 60)",
+  });
+  assert.equal(fetch.mock.callCount(), 1);
+});
 
 const release = {
   code: "D1",

@@ -22,18 +22,42 @@ import {
 } from "./assets/providers/bulbagarden.mjs";
 import { USER_AGENT, slugify, toLimitlessSetId } from "./assets/config.mjs";
 
-async function get(url, optional = false) {
+function rateLimitDetails(headers) {
+  const fields = [
+    "x-ratelimit-limit",
+    "x-ratelimit-remaining",
+    "x-ratelimit-reset",
+    "x-ratelimit-resource",
+    "retry-after",
+  ]
+    .filter((name) => headers.has(name))
+    .map((name) => name + ": " + headers.get(name));
+  return fields.length ? " (" + fields.join(", ") + ")" : "";
+}
+
+export async function get(url, optional = false) {
+  const github = new URL(url).origin === "https://api.github.com";
+  const headers = { "User-Agent": USER_AGENT };
+  if (github && process.env.GITHUB_TOKEN)
+    headers.Authorization = "Bearer " + process.env.GITHUB_TOKEN;
+
   for (let attempt = 0; ; attempt++) {
+    let response;
     try {
-      const r = await fetch(url, {
+      response = await fetch(url, {
         signal: AbortSignal.timeout(30000),
-        headers: { "User-Agent": USER_AGENT },
+        headers,
       });
-      if (optional && r.status === 404) return null;
-      if (!r.ok) throw Error(url + " returned " + r.status);
-      return Buffer.from(await r.arrayBuffer());
+      if (optional && response.status === 404) return null;
+      if (!response.ok) {
+        const details = github ? rateLimitDetails(response.headers) : "";
+        throw Error(url + " returned " + response.status + details);
+      }
+      return Buffer.from(await response.arrayBuffer());
     } catch (error) {
-      if (attempt >= 2) throw error;
+      // Short retries cannot resolve a GitHub permission or rate limit error.
+      if (attempt >= 2 || (github && [403, 429].includes(response?.status)))
+        throw error;
       await delay(1000 * 2 ** attempt);
     }
   }
