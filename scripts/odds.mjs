@@ -88,8 +88,30 @@ export async function offerings(data, revision, get, lookup) {
       }
 
       assert(Math.abs(total - 1) < 1e-12);
-      const cards = rows.filter((r) => r[3] & (1 << index));
-      assert.deepEqual(seen, new Set(cards.map((r) => r[0])));
+      const bit = 1 << index;
+      const listed = rows.filter((r) => r[3] & bit);
+      assert.deepEqual(
+        [...seen].filter((n) => !listed.some((r) => r[0] === n)),
+        [],
+        "Odds include cards outside " + set + "/" + key,
+      );
+      // Every slot above adds up to 100%, so a card without odds cannot be
+      // pulled here. The card list sometimes places cards that are earned
+      // another way in a pack.
+      const cards = listed.filter((r) => seen.has(r[0]));
+      const unlisted = listed.filter((r) => !seen.has(r[0]));
+      for (const row of unlisted) row[3] &= ~bit;
+      if (unlisted.length)
+        console.warn(
+          (process.env.GITHUB_ACTIONS ? "::warning::" : "") +
+            "No odds for " +
+            unlisted
+              .map((r) => set + "-" + String(r[0]).padStart(3, "0"))
+              .join(", ") +
+            " in " +
+            title +
+            ". Treating as not pullable from that pack.",
+        );
       assert.equal(new Set(cards.map((r) => r[4] || r[0])).size, cards.length);
       tables[set + "/" + key] = {
         variants,
