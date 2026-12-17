@@ -120,6 +120,39 @@ test("missing odds never enter a release, incomplete slots and incorrect card po
     );
   }
 });
+test("a card without odds leaves the pack only when the listed odds are complete", async (t) => {
+  const warn = t.mock.method(console, "warn", () => {});
+  const build = () =>
+    buildCatalog(
+      [card, { ...card, name: "Mew", number: 2, image: "other" }],
+      { new: [{ ...release, count: 2 }] },
+      [{ id: "D1-001" }],
+      "2026-01-02",
+    ).data;
+  const source = (card_rates) => async (path) =>
+    path === "LICENSE"
+      ? rates.license
+      : JSON.stringify({
+          set: "D1",
+          variants: { normal: { ...normal, card_rates } },
+        });
+  const data = build();
+  const next = await offerings(data, "rev", source(normal.card_rates));
+  assert.deepEqual(
+    data.catalog[0].rows.map((r) => r[3]),
+    [1, 0],
+  );
+  assert.deepEqual(next.tables["D1/new-horizons-pikachu"].slots, [
+    [[1, 1, [1]]],
+  ]);
+  assert.match(warn.mock.calls[0].arguments[0], /No odds for D1-002 in /);
+  const half = Array(5).fill({ ...one, denominator: 2 });
+  await assert.rejects(offerings(build(), "rev", source({ "001": half })));
+  await assert.rejects(
+    offerings(build(), "rev", source({ "001": half, "003": half })),
+    /Odds include cards outside/,
+  );
+});
 test("deployed catalog cannot lose a set, card, pack, alias or existing print identity", () => {
   const old = inventory(snapshot, rates);
   checkPrevious(old, snapshot, rates, true);
